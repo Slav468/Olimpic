@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+	@@include('html/_head.htm',{})
+	<body>
+		<div id="top"></div>
+
+		<div class="wrapper">
+			@@include('html/_header-white.htm',{})
+
+			<div class="bread">
+				<div class="container">
+					<ul>
+						<li><a href="#">Главная</a></li>
+						<li>Блог руководителя</li>
+					</ul>
+
+					<h1>Блог руководителя</h1>
+				</div>
+			</div>
+
+			@@include('html/_blog.htm',{}) @@include('html/_footer-current.htm',{})
+		</div>
+
+		@@include('html/_dialogs.htm',{}) @@include('html/_js.htm',{})
+	</body>
+</html>

@@ -1,0 +1,140 @@
+.trainer-card {
+	display: none;
+	max-width: rem(1115);
+	border-radius: 5px;
+	box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+	background: rgb(255, 255, 255);
+
+	&__content {
+		position: relative;
+		display: flex;
+		gap: rem(30);
+		padding: rem(30);
+		@media (max-width: rem(768)) {
+			flex-direction: column;
+			gap: rem(100);
+		}
+		@media (max-width: rem(450)) {
+			padding: 0;
+		}
+	}
+	&__img {
+		position: relative;
+		max-width: rem(290);
+		box-sizing: border-box;
+		border-radius: rem(8);
+
+		display: flex;
+		& picture {
+			img {
+				border: 1px solid rgb(234, 234, 234);
+				border-radius: rem(8);
+			}
+		}
+	}
+
+	&__description {
+		display: flex;
+		flex-direction: column;
+		gap: rem(30);
+		&-wrap {
+			display: flex;
+			flex-direction: column;
+			gap: rem(24);
+		}
+	}
+	&__specialization {
+		display: flex;
+		flex-direction: column;
+		gap: rem(7);
+	}
+
+	&__study {
+		display: flex;
+		flex-direction: column;
+		gap: rem(7);
+	}
+	&__expirience {
+		display: flex;
+		flex-direction: column;
+		gap: rem(7);
+	}
+	&__achievement {
+		display: flex;
+		flex-direction: column;
+		gap: rem(7);
+	}
+	&__title {
+		color: rgb(51, 51, 51);
+		font-size: rem(16);
+		font-weight: 600;
+		line-height: rem(20);
+		letter-spacing: 0px;
+		text-align: left;
+		text-transform: uppercase;
+		margin: 0;
+	}
+	&__subtitle {
+		color: rgb(162, 162, 162);
+		font-size: rem(13);
+		font-weight: 600;
+		line-height: rem(16);
+		letter-spacing: 0px;
+		margin: 0;
+	}
+
+	&__text {
+		color: rgb(51, 51, 51);
+
+		font-size: rem(16);
+		font-weight: 500;
+		line-height: rem(20);
+		letter-spacing: 0px;
+	}
+	&__btn {
+		padding: 13px 30px 13px 30px;
+		position: absolute;
+		bottom: rem(60);
+		left: 50%;
+		transform: translateX(-50%);
+		box-sizing: border-box;
+		border: 1px solid rgb(237, 0, 6);
+		border-radius: 5px;
+		background: rgb(237, 0, 6);
+		color: var(--c-white);
+		text-wrap: nowrap;
+		@media (max-width: rem(768)) {
+			bottom: rem(-70);
+			left: 50%;
+			transform: translateX(-50%);
+			text-wrap: nowrap;
+		}
+	}
+
+	&__nav {
+		position: absolute;
+		top: rem(20);
+		left: 50%;
+		transform: translateX(-50%);
+		width: 93%;
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+		& svg {
+			cursor: pointer;
+		}
+	}
+
+	&__arrow {
+		display: none;
+	}
+
+	&__close {
+		cursor: pointer;
+	}
+}
+
+#trainer {
+	max-width: none;
+	width: fit-content;
+}

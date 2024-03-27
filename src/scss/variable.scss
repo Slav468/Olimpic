@@ -1,0 +1,88 @@
+// FONTS
+$font: 'Montserrat', sans-serif;
+// $font2: 'Roboto', sans-serif;
+
+// PATH TO IMAGES
+$imgpath: '../img';
+
+// responsive breackpoints
+$w_mob_s: 450px;
+$w_mob: 768px;
+$w_mob_tbl: 991px;
+$w_tab: 1200px;
+$w_laptop: 1500px;
+
+$w_min: 320px;
+$w_max: 2560px;
+$header-main-back-color: rgba(255, 255, 255, 0.2);
+$header-white-back: rgb(51, 51, 51);
+$swiperBtnBack: rgba(255, 255, 255, 0.3);
+$header-li-border: #ed0006;
+
+$borderCard: #eaeaea;
+
+$shadow: rgba(0, 0, 0, 0.15);
+
+html {
+	--doc-padding: 40px;
+	--doc-font-size: 16px;
+
+	@media (max-width: $w_mob_tbl) {
+		--doc-padding: 20px;
+		--doc-font-size: 14px !important;
+	}
+
+	// colors of project
+
+	--c-white: #ffffff;
+	--c-black: #000000;
+
+	--color-white: #ffffff;
+	--color-main: #555555;
+	--color-text: #333333;
+	--color-text2: #666666;
+	--color-text-bloq: #a1a1a1;
+
+	--color-bred: #929292;
+
+	--color-border: #1d386a;
+	--color-border2: #f2f2f2;
+	--color-border3: #dadada;
+	--color-bul: #1536c9;
+
+	--color-btn: #ed0006;
+	--color-hov: #000000;
+
+	--color-hov-bg: #ed0006;
+	--color-bg: #f9f9fa;
+	--color-bg2: #eeeeee;
+	--color-footer: #373a3e;
+	--color-ic: #2f3338;
+
+	--pagination: #d9d9d9;
+
+	--font12: 12px;
+	--font13: 13px;
+	--font14: 14px;
+	--font15: 15px;
+	--font16: 16px;
+	--font17: 17px;
+	--font18: 18px;
+	--font20: 20px;
+	--font21: 21px;
+	--font22: 22px;
+	--font23: 23px;
+	--font24: 24px;
+	--font28: 28px;
+	--font30: 30px;
+	--font32: 32px;
+	--font40: 40px;
+	--font48: 48px;
+	--font50: 50px;
+	--font62: 62px;
+
+	--radius3: 3px;
+	--radius5: 5px;
+	--radius6: 6px;
+	--radius8: 8px;
+}

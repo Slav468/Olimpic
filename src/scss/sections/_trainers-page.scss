@@ -1,0 +1,157 @@
+.trainers-page {
+	color: var(--color-text);
+
+	&__item {
+		& + .admin__item {
+			margin-top: 85px;
+
+			@media (max-width: $w_mob_tbl) {
+				margin-top: 40px;
+			}
+		}
+		&:not(:first-child) {
+			padding-top: rem(60);
+			@media (max-width: $w_mob) {
+				padding-top: rem(30);
+			}
+		}
+	}
+
+	&__row {
+		display: flex;
+		flex-wrap: wrap;
+		margin: 32px -10px 0;
+
+		@media (max-width: $w_mob_tbl) {
+			overflow: auto;
+			flex-wrap: inherit;
+			padding-bottom: 10px;
+
+			&::-webkit-scrollbar {
+				width: 0;
+			}
+		}
+	}
+
+	&__cell {
+		width: rem(320);
+		padding: 0 10px;
+		margin-bottom: 20px;
+
+		box-sizing: border-box;
+
+		@media (max-width: 1350px) {
+			width: 50%;
+		}
+
+		@media (max-width: 640px) {
+			width: 100%;
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			width: 284px;
+			flex: 0 0 284px;
+		}
+	}
+
+	&__it {
+		height: rem(420);
+		display: flex;
+		align-items: flex-end;
+		justify-content: flex-end;
+
+		position: relative;
+
+		transition: 0.3s;
+		border-radius: var(--radius8);
+		overflow: hidden;
+		border: 1px solid var(--color-border3);
+
+		&:hover {
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+			.admin__it {
+				&-content {
+					margin-top: 20px;
+					height: auto;
+				}
+			}
+		}
+
+		&-img {
+			width: 100%;
+			position: absolute;
+			top: 0;
+			left: 0;
+			z-index: 2;
+
+			img {
+				width: 100%;
+			}
+		}
+
+		&-bottom {
+			padding: 15px 15px 25px;
+			box-sizing: border-box;
+			width: 100%;
+			max-height: fit-content;
+			position: relative;
+			bottom: 0;
+			left: 0;
+			z-index: 3;
+
+			transition: 0.3s;
+			color: var(--color-text);
+			background: var(--c-white);
+			border-radius: var(--radius8);
+
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+			gap: rem(10);
+		}
+
+		&-pos {
+			font-size: var(--font13);
+			font-weight: 600;
+			color: var(--color-text-bloq);
+		}
+
+		&-name {
+			font-size: var(--font18);
+
+			@media (max-width: $w_mob_tbl) {
+				font-size: var(--font16);
+			}
+		}
+
+		&-content {
+			height: 0;
+			overflow: hidden;
+			transition: 0.3s;
+
+			.button {
+				display: table;
+				margin: 30px auto 0;
+			}
+		}
+
+		&-tt {
+			margin-bottom: 5px;
+			font-size: var(--font12);
+			font-weight: 500;
+		}
+
+		&-link {
+			display: table;
+			font-weight: 600;
+
+			color: var(--color-text);
+			font-size: var(--font16);
+
+			& + .admin__it-tt {
+				margin-top: 17px;
+			}
+		}
+	}
+}

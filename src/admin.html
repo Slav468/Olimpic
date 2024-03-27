@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+	@@include('html/_head.htm',{})
+	<body>
+		<div id="top"></div>
+
+		<div class="wrapper">
+			@@include('html/_header-white.htm',{})
+
+			<div class="bread">
+				<div class="container">
+					<ul>
+						<li><a href="#">Главная</a></li>
+						<li><a href="#">О клубе</a></li>
+						<li>Администрация</li>
+					</ul>
+
+					<h1>Администрация</h1>
+				</div>
+			</div>
+
+			<section class="main">
+				<div class="container">
+					<div class="main__inner">
+						<div class="main__menu">
+							<div class="menu">
+								<a href="#" class="menu__link">Наш центр</a>
+								<a href="#" class="menu__link">Тренеры</a>
+								<a href="#" class="menu__link active">Администрация</a>
+								<a href="#" class="menu__link">Правила клуба</a>
+								<a href="#" class="menu__link">Публичный договор</a>
+								<a href="#" class="menu__link">Политика конфиденциальности</a>
+							</div>
+						</div>
+
+						<div class="main__content">@@include('html/_admin.htm',{})</div>
+					</div>
+				</div>
+			</section>
+
+			@@include('html/_footer-current.htm',{})
+		</div>
+
+		@@include('html/_dialogs.htm',{}) @@include('html/_js.htm',{})
+	</body>
+</html>

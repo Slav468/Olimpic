@@ -1,0 +1,86 @@
+.description {
+	padding: rem(60) 0;
+	&__inner {
+		@media (max-width: rem(360)) {
+			padding-top: rem(30);
+		}
+	}
+
+	&__row {
+		display: flex;
+		align-items: flex-start;
+
+		position: relative;
+
+		@media (max-width: $w_mob_tbl) {
+			display: flex;
+			flex-direction: column;
+			padding-bottom: 70px;
+			& a {
+				align-self: center;
+			}
+		}
+	}
+
+	&__tx {
+		width: 37%;
+		padding-right: 20px;
+
+		box-sizing: border-box;
+		color: var(--color-main);
+
+		@media (max-width: $w_mob_tbl) {
+			width: 100%;
+			padding-right: 0;
+		}
+
+		p {
+			& + p {
+				margin-top: 20px;
+
+				@media (max-width: $w_mob_tbl) {
+					margin-top: 15px;
+				}
+			}
+		}
+
+		.button {
+			margin-top: 35px;
+
+			@media (max-width: $w_mob_tbl) {
+				margin-top: 15px;
+				width: max-content;
+				position: absolute;
+				left: 50%;
+				transform: translateX(-50%);
+				bottom: 0;
+			}
+		}
+	}
+
+	&__blq {
+		font-size: var(--font18);
+		font-weight: 500;
+
+		& + p {
+			margin-top: 20px;
+
+			@media (max-width: $w_mob_tbl) {
+				margin-top: 15px;
+			}
+		}
+	}
+
+	&__img {
+		width: 63%;
+
+		@media (max-width: $w_mob_tbl) {
+			width: 100%;
+			margin-top: 30px;
+		}
+
+		img {
+			border-radius: var(--radius8);
+		}
+	}
+}

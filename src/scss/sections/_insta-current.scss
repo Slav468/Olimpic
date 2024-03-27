@@ -1,0 +1,61 @@
+.insta {
+	padding: rem(60) 0;
+
+	&__content {
+		position: relative;
+
+		.swiper-button-pagination {
+			display: none;
+
+			@media (max-width: $w_mob_tbl) {
+				display: block;
+			}
+		}
+	}
+
+	&__row {
+		display: flex;
+		margin: 0 -10px;
+
+		@media (max-width: $w_mob_tbl) {
+			overflow: auto;
+			flex-wrap: inherit;
+			padding-bottom: 10px;
+
+			&::-webkit-scrollbar {
+				width: 0;
+			}
+		}
+	}
+
+	&__cell {
+		width: 25%;
+		padding: 0 10px;
+
+		box-sizing: border-box;
+
+		@media (max-width: $w_mob_tbl) {
+			width: 284px;
+			flex: 0 0 284px;
+		}
+	}
+
+	&__item {
+		height: 401px;
+
+		position: relative;
+		overflow: hidden;
+		border-radius: var(--radius8);
+
+		@media (max-width: $w_mob_tbl) {
+			height: 230px;
+		}
+
+		img {
+			width: 100%;
+			height: 100%;
+
+			object-fit: cover;
+		}
+	}
+}

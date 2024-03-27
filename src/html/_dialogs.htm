@@ -1,0 +1,328 @@
+<div class="dialogs">
+	<div class="close-bg"></div>
+	<div class="flex">
+		<div class="popup" id="call">
+			<svg class="close ico">
+				<use xlink:href="@img/sprite.svg#ico-close"></use>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">Заказать звонок</div>
+
+				<form>
+					<div class="form">
+						<div class="form__cell">
+							<label>Ваше имя*</label>
+							<input type="text" />
+						</div>
+						<div class="form__cell">
+							<label>Ваш телефон*</label>
+							<input
+								type="text"
+								class="js-tel"
+								placeholder="+375 (__)___-__-__"
+							/>
+						</div>
+
+						<div class="form__cell form__cell-check">
+							<input type="checkbox" id="checkP1" checked />
+							<label for="checkP1"
+								>я согласен(а) на <a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Отправить
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="popup" id="call4">
+			<div class="popup__nav">
+				<svg
+					class="popup__arrow"
+					width="21"
+					height="16"
+					viewBox="0 0 21 16"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M0.292892 7.29289C-0.0976315 7.68342 -0.0976315 8.31658 0.292892 8.70711L6.65685 15.0711C7.04738 15.4616 7.68054 15.4616 8.07107 15.0711C8.46159 14.6805 8.46159 14.0474 8.07107 13.6569L2.41421 8L8.07107 2.34315C8.46159 1.95262 8.46159 1.31946 8.07107 0.928932C7.68054 0.538408 7.04738 0.538408 6.65685 0.928932L0.292892 7.29289ZM21 7L1 7V9L21 9V7Z"
+						fill="#929292"
+					/>
+				</svg>
+				<svg
+					id="close"
+					class="popup__close"
+					width="22"
+					height="22"
+					viewBox="0 0 22 22"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<rect width="22" height="22" fill="white" />
+					<path
+						d="M5.34766 5.34717L16.6532 16.6527"
+						stroke="#929292"
+						stroke-width="2"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+					<path
+						d="M16.6532 5.34717L5.34766 16.6527"
+						stroke="#929292"
+						stroke-width="2"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+				</svg>
+			</div>
+			<div class="popup__inner">
+				<div class="popup__title">Записаться к тренеру</div>
+
+				<form>
+					<div class="form">
+						<div class="form__cell">
+							<label>Ваше имя*</label>
+							<input type="text" />
+						</div>
+						<div class="form__cell">
+							<label>Телефон*</label>
+							<input type="text" class="js-tel" />
+						</div>
+						<div class="form__cell">
+							<label>Тренер</label>
+							<div class="select">
+								<select name="trainer">
+									<option selected value="0">Сергей Петрович Иванов</option>
+									<option value="1">Сергей Петрович Иванов</option>
+									<option value="2">Сергей Петрович Иванов</option>
+								</select>
+							</div>
+						</div>
+						<div class="form__cell">
+							<label>Выбрать направление*</label>
+							<div class="select">
+								<select>
+									<option value="0">Персональные занятия с тренером</option>
+									<option value="1">Персональные занятия с тренером</option>
+									<option value="2">Персональные занятия с тренером</option>
+								</select>
+							</div>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Записаться
+							</button>
+
+							<div class="form__cell form__cell-check">
+								<input checked type="checkbox" id="checkP2" />
+								<label for="checkP2"
+									>я согласен(а) на
+									<a href="#">обработку персональных данных</a>
+								</label>
+							</div>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="popup" id="call2">
+			<svg class="close ico">
+				<use xlink:href="@img/sprite.svg#ico-close"></use>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">Стать членом клуба Олимпик</div>
+
+				<form>
+					<div class="form">
+						<div class="form__tx">
+							Приобрести общеклубную карту можно, вступив в клуб
+						</div>
+
+						<div class="form__cell">
+							<label>Ваше имя*</label>
+							<input type="text" />
+						</div>
+						<div class="form__cell">
+							<label>Телефон*</label>
+							<input type="text" class="js-tel" />
+						</div>
+						<div class="form__cell">
+							<label>Выбрать центр*</label>
+							<div class="select">
+								<select>
+									<option value="0">
+										Минск, ул. Неманская, 22, м. Каменная горка
+									</option>
+									<option value="1">
+										Минск, ул. Неманская, 22, м. Каменная горка
+									</option>
+									<option value="2">
+										Минск, ул. Неманская, 22, м. Каменная горка
+									</option>
+								</select>
+							</div>
+						</div>
+						<div class="form__cell">
+							<label>Дата рождения*</label>
+							<input type="text" placeholder="__.__.____(день.месяц.год)" />
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Вступить в клуб
+							</button>
+
+							<div class="form__cell form__cell-check">
+								<input type="checkbox" id="checkP2" />
+								<label for="checkP2"
+									>я согласен(а) на
+									<a href="#">обработку персональных данных</a>
+								</label>
+							</div>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="popup" id="letter">
+			<svg class="close ico">
+				<use xlink:href="@img/sprite.svg#ico-close"></use>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">Написать письмо руководителю</div>
+
+				<form>
+					<div class="form">
+						<div class="form__cell">
+							<label>Ваше имя*</label>
+							<input type="text" />
+						</div>
+						<div class="form__cell">
+							<label>Ваш телефон*</label>
+							<input
+								type="text"
+								class="js-tel"
+								placeholder="+375 (__)___-__-__"
+							/>
+						</div>
+						<div class="form__cell">
+							<label>Текст сообщения*</label>
+							<textarea></textarea>
+						</div>
+
+						<div class="form__cell form__cell-check">
+							<input type="checkbox" id="checkP3" checked />
+							<label for="checkP3"
+								>я согласен(а) на <a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Отправить
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+
+		<div class="popup trainer-card" id="trainer">
+			<div class="trainer-card__nav">
+				<svg
+					class="trainer-card__arrow"
+					width="21"
+					height="16"
+					viewBox="0 0 21 16"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M0.292892 7.29289C-0.0976315 7.68342 -0.0976315 8.31658 0.292892 8.70711L6.65685 15.0711C7.04738 15.4616 7.68054 15.4616 8.07107 15.0711C8.46159 14.6805 8.46159 14.0474 8.07107 13.6569L2.41421 8L8.07107 2.34315C8.46159 1.95262 8.46159 1.31946 8.07107 0.928932C7.68054 0.538408 7.04738 0.538408 6.65685 0.928932L0.292892 7.29289ZM21 7L1 7V9L21 9V7Z"
+						fill="#929292"
+					/>
+				</svg>
+				<svg
+					id="close"
+					class="trainer-card__close"
+					width="22"
+					height="22"
+					viewBox="0 0 22 22"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<rect width="22" height="22" fill="white" />
+					<path
+						d="M5.34766 5.34717L16.6532 16.6527"
+						stroke="#929292"
+						stroke-width="2"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+					<path
+						d="M16.6532 5.34717L5.34766 16.6527"
+						stroke="#929292"
+						stroke-width="2"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+				</svg>
+			</div>
+			<div class="trainer-card__content">
+				<div class="trainer-card__img">
+					<picture>
+						<img src="@img/content/trainerCard1.jpg" alt="trainer" />
+					</picture>
+					<a href="#call4" class="trainer-card__btn open-modal"
+						>Записаться к тренеру</a
+					>
+				</div>
+
+				<div class="trainer-card__description">
+					<h1 class="trainer-card__title">Сергей Петрович Иванов</h1>
+					<div class="trainer-card__description-wrap">
+						<div class="trainer-card__specialization">
+							<h3 class="trainer-card__subtitle">Специальность</h3>
+							<p class="trainer-card__text">Индивидуальный тренер</p>
+							<p class="trainer-card__text">Коррекция фигуры</p>
+							<p class="trainer-card__text">Набор мышечной массы</p>
+							<p class="trainer-card__text">Силовой тренинг</p>
+						</div>
+						<div class="trainer-card__study">
+							<h3 class="trainer-card__subtitle">Образование</h3>
+							<p class="trainer-card__text">
+								УО "БЕЛОРУССКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ ФИЗИЧЕСКОЙ КУЛЬТУРЫ"
+							</p>
+							<p class="trainer-card__text">
+								Школа бодибилдинга и фитнеса Павла Ершова "Персональный тренер"
+							</p>
+							<p class="trainer-card__text">Курс диетологии и нутрициологии</p>
+						</div>
+
+						<div class="trainer-card__achievement">
+							<h3 class="trainer-card__subtitle">Достижения</h3>
+							<div class="trainer-card__text">Мастер спорта</div>
+						</div>
+						<div class="trainer-card__expirience">
+							<h3 class="trainer-card__subtitle">Стаж работы</h3>
+							<div class="trainer-card__text">14 лет</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,64 @@
+.partners {
+	padding-top: rem(60);
+	p {
+		font-size: var(--font18);
+		color: var(--color-main);
+
+		@media (max-width: $w_mob_tbl) {
+			font-size: var(--font14);
+		}
+	}
+
+	&__holder {
+		margin-top: 50px;
+		position: relative;
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-button-next,
+			.swiper-button-prev {
+				display: none;
+			}
+		}
+	}
+
+	&__slider {
+		position: relative;
+		overflow: hidden;
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-slide {
+				width: 130px;
+			}
+		}
+
+		&-item {
+			position: relative;
+			text-align: center;
+
+			&:after {
+				content: '';
+				width: 1px;
+				height: 47px;
+				display: block;
+
+				position: absolute;
+				right: 0;
+				top: 0;
+				bottom: 0;
+				margin: auto;
+
+				background: var(--color-border2);
+			}
+
+			img {
+				max-width: 150px;
+				max-height: 100px;
+
+				@media (max-width: $w_mob_tbl) {
+					max-width: 80px;
+					max-height: 45px;
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,89 @@
+.club {
+	color: var(--color-text2);
+	padding: rem(60) 0;
+
+	&__item {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: space-around;
+
+		border: 1px solid $borderCard;
+		border-radius: var(--radius8);
+		width: rem(324);
+		height: rem(348);
+		padding: rem(7) rem(6) 0 rem(6);
+
+		background: var(--c-white);
+		margin: 0;
+	}
+
+	&__inner {
+		& + .club__card {
+			margin-top: 65px;
+
+			@media (max-width: $w_mob_tbl) {
+				margin-top: 35px;
+			}
+		}
+
+		p {
+			& + p {
+				margin-top: 30px;
+			}
+		}
+	}
+
+	&__banner {
+		margin-bottom: 23px;
+
+		img {
+			border-radius: var(--radius8);
+		}
+	}
+
+	&__holder {
+		position: relative;
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-button-next,
+			.swiper-button-prev {
+				display: none;
+			}
+		}
+	}
+
+	&__slider {
+		overflow: hidden;
+
+		&-item {
+			height: 100%;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: rem(15);
+
+			img {
+				box-shadow: 0 4px 10px 0 $shadow;
+			}
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-slide {
+				width: 290px;
+			}
+		}
+
+		&-title {
+			margin-top: 5px;
+
+			font-weight: 600;
+			font-size: var(--font20);
+			color: var(--color-text);
+
+			@media (max-width: $w_tab) {
+				font-size: var(--font16);
+			}
+		}
+	}
+}
