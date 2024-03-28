@@ -162,8 +162,8 @@ body {
 
 // Подключение стилей общих элементов проекта
 //  ===================================================================
-// @import 'common';
-@import 'common-concept';
+@import 'common';
+// @import 'common-concept';
 
 // Подключение стилей отдельных блоков
 //  ===================================================================
@@ -177,7 +177,7 @@ body {
 @import 'swiper';
 @import 'sections/index';
 // @import 'modules';
-// @import 'modules-current';
-@import 'module-concept';
+@import 'modules-current';
+// @import 'module-concept';
 
 @import 'someMediaQueries';
