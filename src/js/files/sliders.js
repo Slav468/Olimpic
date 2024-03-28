@@ -215,6 +215,48 @@ function initSliders() {
 				},
 			},
 		});
+
+		const swiper11 = new Swiper('.projects__swiper', {
+			modules: [Navigation, Pagination],
+			// slidesPerView: 'auto',
+			slidesPerView: 1,
+			spaceBetween: 22,
+			breakpoints: {
+				991: {
+					spaceBetween: 20,
+					slidesPerView: 3,
+				},
+				600: {
+					spaceBetween: 20,
+					slidesPerView: 2,
+				},
+			},
+
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
+		const swiper12 = new Swiper('.directions__swiper', {
+			modules: [Navigation, Pagination],
+			spaceBetween: 22,
+			slidesPerView: 1,
+			// slidesPerView: 'auto',
+			breakpoints: {
+				991: {
+					spaceBetween: 20,
+					slidesPerView: 3,
+				},
+				600: {
+					spaceBetween: 20,
+					slidesPerView: 2,
+				},
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+		});
 	}
 }
 // Скролл на базе слайдера (по классу swiper_scroll для оболочки слайдера)

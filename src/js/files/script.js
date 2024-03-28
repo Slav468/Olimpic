@@ -132,23 +132,23 @@ Fancybox.bind('[data-fancybox]', {
 	// Your custom options
 });
 
-const menuButton = document.querySelector('.header-main__toggle');
-const menu = document.querySelector('.mobile-menu');
-const body = document.querySelector('body');
-const mobileClose = document.querySelector('.mobile-menu__close');
-let openMenu = false;
-menuButton.addEventListener('click', () => {
-	menu.classList.add('mobile-menu__open');
-	body.classList.add('lock');
-	openMenu = !openMenu;
-});
+// const menuButton = document.querySelector('.header-main__toggle');
+// const menu = document.querySelector('.mobile-menu');
+// const body = document.querySelector('body');
+// const mobileClose = document.querySelector('.mobile-menu__close');
+// let openMenu = false;
+// menuButton.addEventListener('click', () => {
+// 	menu.classList.add('mobile-menu__open');
+// 	body.classList.add('lock');
+// 	openMenu = !openMenu;
+// });
 
-mobileClose.addEventListener('click', () => {
-	menu.classList.remove('mobile-menu__open');
-	body.classList.remove('lock');
-});
+// mobileClose.addEventListener('click', () => {
+// 	menu.classList.remove('mobile-menu__open');
+// 	body.classList.remove('lock');
+// });
 
-const btnClubChoose = document.querySelector('.mobile-menu__menu-gym');
-btnClubChoose.addEventListener('click', () => {
-	btnClubChoose.querySelector('#submenu').classList.toggle('open');
-});
+// const btnClubChoose = document.querySelector('.mobile-menu__menu-gym');
+// btnClubChoose.addEventListener('click', () => {
+// 	btnClubChoose.querySelector('#submenu').classList.toggle('open');
+// });

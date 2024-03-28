@@ -57,6 +57,10 @@
 			background: rgba(255, 62, 158, 1);
 		}
 
+		@media (max-width: rem(1440)) {
+			padding: rem(10) rem(15);
+			font-size: rem(13);
+		}
 		@media (max-width: $w_tab) {
 			padding: rem(10) rem(15);
 			font-size: rem(13);

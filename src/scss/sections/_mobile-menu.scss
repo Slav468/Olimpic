@@ -307,3 +307,37 @@
 		display: flex;
 	}
 }
+
+.second-menu {
+	position: absolute;
+	top: 0;
+	right: 0;
+	z-index: 111;
+	background-color: #fff;
+	height: 100vh;
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	& svg:first-child {
+		max-width: rem(40);
+		display: flex;
+	}
+
+	& svg:last-child {
+		max-width: rem(30);
+	}
+
+	&__nav-wrap {
+		width: 90%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding-top: rem(20);
+	}
+
+	&__title {
+		margin: 0;
+		padding-top: rem(40);
+		padding-bottom: rem(20);
+	}
+}
