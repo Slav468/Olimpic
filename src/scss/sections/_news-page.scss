@@ -2,6 +2,7 @@
 	padding: rem(60) 0;
 
 	&__content {
+		width: 100%;
 		position: relative;
 		display: flex;
 		flex-wrap: wrap;
@@ -36,6 +37,8 @@
 
 	&__cell {
 		max-width: max(rem(400));
+		max-height: rem(535);
+		aspect-ratio: 410 / 535;
 
 		box-sizing: border-box;
 	}
@@ -85,10 +88,21 @@
 		}
 	}
 
+	&__ab {
+		width: 100%;
+	}
+
 	&__tab {
 		@media (max-width: rem(520)) {
 			align-items: center;
 			justify-content: center;
+		}
+
+		@media (max-width: rem(412)) {
+			width: 100%;
+			justify-content: flex-start;
+			flex-wrap: nowrap !important;
+			overflow: auto;
 		}
 	}
 

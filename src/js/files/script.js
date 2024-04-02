@@ -14,6 +14,7 @@ $(document).ready(function () {
 		$('.mobile-menu').addClass('open');
 		$('body').addClass('overfl');
 	});
+
 	$('.js-close-menu').on('click', function () {
 		$('.header').removeClass('open');
 		$('body').removeClass('overfl');
@@ -23,6 +24,7 @@ $(document).ready(function () {
 		$(this).parent().addClass('op');
 		$('.header').addClass('drp');
 	});
+
 	$('.js-back-menu').on('click', function () {
 		$('.header__menu ul li.drop').removeClass('op');
 		$('.header').removeClass('drp');
@@ -34,13 +36,13 @@ $(document).ready(function () {
 	});
 
 	$(
-		'.header__tel, .header-main__tel, .header-white__tel, .mobile-menu__tel, .footer__contacts_th'
+		'.header__tel, .header-main__tel, .header-white__tel, .mobile-menu__tel'
 	).on('click', function () {
 		$(this).parent().toggleClass('op');
 	});
-	$(' .footer__contacts_on').on('click', function () {
-		$(this).parent().toggleClass('opn');
-	});
+	// $(' .footer__contacts_on').on('click', function () {
+	// 	$(this).parent().toggleClass('opn');
+	// });
 
 	$('.menu__tt').on('click', function () {
 		$(this).parent().parent().toggleClass('active');
@@ -132,23 +134,97 @@ Fancybox.bind('[data-fancybox]', {
 	// Your custom options
 });
 
-// const menuButton = document.querySelector('.header-main__toggle');
-// const menu = document.querySelector('.mobile-menu');
-// const body = document.querySelector('body');
-// const mobileClose = document.querySelector('.mobile-menu__close');
-// let openMenu = false;
-// menuButton.addEventListener('click', () => {
-// 	menu.classList.add('mobile-menu__open');
-// 	body.classList.add('lock');
-// 	openMenu = !openMenu;
-// });
+document.addEventListener('DOMContentLoaded', () => {
+	const menu = document.querySelector('.mobile-menu');
+	const body = document.querySelector('body');
+	let openMenu = false;
 
-// mobileClose.addEventListener('click', () => {
-// 	menu.classList.remove('mobile-menu__open');
-// 	body.classList.remove('lock');
-// });
+	function openMobileMenu(toggle) {
+		const menuButton = document.querySelector(toggle);
 
-// const btnClubChoose = document.querySelector('.mobile-menu__menu-gym');
-// btnClubChoose.addEventListener('click', () => {
-// 	btnClubChoose.querySelector('#submenu').classList.toggle('open');
-// });
+		menuButton.addEventListener('click', () => {
+			menu.classList.add('mobile-menu__open');
+			body.classList.add('lock');
+			openMenu = !openMenu;
+		});
+	}
+
+	openMobileMenu('.menu-toggle');
+
+	function closeMobileMenu(selector) {
+		const mobileClose = document.querySelector(selector);
+		mobileClose.addEventListener('click', () => {
+			menu.classList.remove('mobile-menu__open');
+			body.classList.remove('lock');
+		});
+	}
+
+	closeMobileMenu('.mobile-menu__close');
+
+	const mobileArrowTo = document.querySelectorAll('.mobile-menu__list-img');
+
+	mobileArrowTo.forEach(item => {
+		item.addEventListener('click', e => {
+			const currentElementId = e.currentTarget.id;
+			const currentElement = document.querySelector(`.${currentElementId}`);
+			const generalMenu = document.querySelector('.general-menu');
+			currentElement.style.display = 'flex';
+			currentElement.style.right = '0';
+			generalMenu.style.right = `-100%`;
+
+			const arrow = currentElement.querySelector('#arrow');
+			arrow.addEventListener('click', () => {
+				currentElement.style.right = `-100%`;
+				currentElement.style.display = 'none';
+				generalMenu.style.right = `0`;
+			});
+
+			const close = currentElement.querySelector('#close');
+			close.addEventListener('click', () => {
+				currentElement.style.right = `-100%`;
+				generalMenu.style.right = `0`;
+				menu.classList.remove('mobile-menu__open');
+				body.classList.remove('lock');
+				openMenu = !openMenu;
+			});
+		});
+	});
+
+	const btnClubChoose = document.querySelector('.mobile-menu__menu-gym');
+	btnClubChoose.addEventListener('click', () => {
+		btnClubChoose.querySelector('#submenu').classList.toggle('open');
+	});
+
+	function openDropInclude(selector) {
+		const element = document.querySelector(selector);
+		element.addEventListener('click', e => {
+			const target = e.currentTarget;
+			const childs = target.children;
+			for (let child of childs) {
+				if (child.className.includes('drop')) {
+					child.classList.toggle('open');
+				}
+			}
+		});
+	}
+
+	openDropInclude('.mobile-menu__contacts');
+	openDropInclude('.footer__contacts_on');
+
+	function openDropOnLevel(selector) {
+		const nodeItem = document.querySelector(selector);
+		nodeItem.addEventListener('click', e => {
+			const target = e.currentTarget;
+			const children = target.parentNode.children;
+
+			for (let child of children) {
+				if (child.className.includes('drop')) {
+					child.classList.toggle('open');
+				}
+			}
+		});
+	}
+
+	openDropOnLevel('.mobile-menu__footer-tel');
+	openDropOnLevel('.footer__contacts-tel');
+});

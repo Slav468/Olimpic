@@ -11,6 +11,24 @@
 		}
 	}
 
+	&__main {
+		display: flex;
+		& .container {
+			padding-left: rem(90);
+			@include adaptiveValue('padding-left', 90, 0);
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			& .container {
+				display: none;
+			}
+		}
+	}
+
+	&__slider {
+		padding-left: rem(20);
+	}
+
 	&__row {
 		display: flex;
 		gap: rem(30);
@@ -20,6 +38,7 @@
 			overflow: auto;
 			flex-wrap: inherit;
 			padding-bottom: 10px;
+			gap: rem(20);
 
 			&::-webkit-scrollbar {
 				width: 0;
@@ -28,14 +47,17 @@
 	}
 
 	&__cell {
-		max-width: rem(410);
-
+		@include adaptiveValue('width', 410, 280);
+		border-radius: var(--radius8);
+		border: 1px solid $borderCard;
 		box-sizing: border-box;
 
+		@media (max-width: rem(1200)) {
+			flex: 0 0 300px;
+		}
+
 		@media (max-width: $w_mob_tbl) {
-			width: 284px;
-			width: rem(275);
-			flex: 0 0 284px;
+			flex: 0 0 280px;
 		}
 	}
 
@@ -45,8 +67,7 @@
 
 		position: relative;
 		overflow: hidden;
-		border-radius: var(--radius8);
-		border: 1px solid $borderCard;
+
 		cursor: pointer;
 		box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.15);
 		img {
@@ -129,5 +150,9 @@
 		@media (max-width: $w_mob_tbl) {
 			height: 230px;
 		}
+	}
+
+	&__descr {
+		@include adaptiveValue('padding', 30, 10);
 	}
 }

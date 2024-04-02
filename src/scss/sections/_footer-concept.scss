@@ -4,7 +4,7 @@
 	&__social-wrap {
 		padding-top: rem(10);
 		display: flex;
-		align-items: start;
+		align-items: flex-start;
 		@media (max-width: $w_mob_s) {
 			align-self: center;
 		}
@@ -425,6 +425,9 @@
 				@media (max-width: $w_mob_tbl) {
 					font-size: var(--font14);
 				}
+			}
+			&.open {
+				flex-direction: column;
 			}
 		}
 	}

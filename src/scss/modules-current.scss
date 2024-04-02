@@ -162,9 +162,7 @@
 		&-next {
 			width: 52px;
 			height: 52px;
-
 			z-index: 3;
-
 			border-radius: 1000px;
 			background: rgba(146, 146, 146, 0.2);
 
@@ -200,10 +198,11 @@
 		&-prev {
 			left: -75px;
 
+			background: rgba(218, 218, 218, 1);
 			transform: rotate(180deg);
 
 			@media (max-width: 1860px) {
-				// left: -20px;
+				left: -20px;
 			}
 
 			.text & {
@@ -224,8 +223,10 @@
 		&-next {
 			right: -75px;
 
+			background: rgba(218, 218, 218, 1);
+
 			@media (max-width: 1860px) {
-				// right: -20px;
+				right: -20px;
 			}
 
 			.text & {
@@ -423,12 +424,12 @@
 			color: var(--color-white);
 		}
 
-		// & + .menu__link {
-		// 	border-top: 1px solid var(--color-border2);
-		// }
+		& + .menu__link {
+			border-top: 1px solid var(--color-border2);
+		}
 	}
 	&__img {
-		display: flex;
+		display: none;
 		align-items: center;
 		justify-content: center;
 		width: 20%;
@@ -1226,4 +1227,9 @@ img {
 
 .lock {
 	overflow: hidden;
+}
+
+.js-club-slider-prev,
+.js-club-slider-next {
+	display: none;
 }

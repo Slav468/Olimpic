@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru">
-	@@include('html/_head.htm',{ "title":"HomePage" })
+	@@include('html/_head.htm',{ "title":"Index" })
 	<body>
 		<div class="wrapper">
 			@@include('html/_header-white.htm',{})
@@ -62,7 +62,7 @@
 								>Клубные карты детально (Сделано)</a
 							>
 						</li>
-						<li>
+						<!-- <li>
 							<a href="./home-concept.html" class="link">Главная (Концепт)</a>
 						</li>
 						<li>
@@ -74,13 +74,14 @@
 							<a href="./project-all-concept.html" class="link"
 								>Проекты общая (концепт)</a
 							>
-						</li>
+						</li> -->
 					</ul>
 				</div>
 			</section>
 			<main class="page"></main>
-			@@include('html/_footer-current.htm',{})
+			@@include('html/_footer.htm',{})
 		</div>
-		@@include('html/_dialogs.htm',{}) @@include('html/_js.htm',{})
+		@@include('html/_mobile-menu.htm',{}) @@include('html/_dialogs.htm',{})
+		@@include('html/_js.htm',{})
 	</body>
 </html>

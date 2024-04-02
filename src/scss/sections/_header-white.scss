@@ -892,18 +892,18 @@
 	&__submenu {
 		display: none;
 		flex-direction: column;
-		align-items: start;
+		align-items: flex-start;
 		gap: rem(14);
-		left: -35px !important;
+
 		& h4 {
 			padding-top: rem(14);
-			font-size: var(--font16);
-			font-weight: bold;
+			font-size: rem(16);
+			font-weight: 700;
 			margin: 0;
 		}
 		p {
 			font-size: var(--font13);
-			font-weight: regular;
+			font-weight: 400;
 			margin: 0;
 		}
 	}

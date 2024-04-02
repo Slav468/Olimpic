@@ -81,6 +81,7 @@
 			align-items: center;
 			gap: rem(50);
 			background-color: #fff;
+			@include adaptiveValue('padding-right', 20, 10);
 			@media (max-width: rem(1396)) {
 				gap: rem(10);
 			}
@@ -906,7 +907,7 @@
 	&__submenu {
 		display: none;
 		flex-direction: column;
-		align-items: start;
+		align-items: flex-start;
 		gap: rem(14);
 		left: -35px !important;
 		& h4 {

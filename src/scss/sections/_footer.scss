@@ -1,5 +1,5 @@
 .footer {
-	padding-top: rem(50);
+	padding-top: rem(20);
 
 	background: var(--color-footer);
 
@@ -53,7 +53,7 @@
 		display: flex;
 		justify-content: space-between;
 
-		padding: 50px 0;
+		@include adaptiveValue('padding-top', 30, 15);
 
 		box-sizing: border-box;
 

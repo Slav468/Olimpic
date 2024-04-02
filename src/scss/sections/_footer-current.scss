@@ -4,7 +4,7 @@
 	&__social-wrap {
 		padding-top: rem(10);
 		display: flex;
-		align-items: start;
+		align-items: flex-start;
 		@media (max-width: $w_mob_s) {
 			align-self: center;
 		}
@@ -62,8 +62,8 @@
 	&__main {
 		display: flex;
 		justify-content: space-between;
-		gap: rem(100);
-		padding: 50px 0;
+		@include adaptiveValue('gap', 60, 20);
+		@include adaptiveValue('padding-top', 50, 20);
 
 		box-sizing: border-box;
 
@@ -71,24 +71,28 @@
 			gap: rem(30);
 			flex-wrap: wrap;
 		}
-		@media (max-width: rem(690)) {
+		@media (max-width: rem(730)) {
 			flex-direction: column;
 		}
 
 		&-left {
 			display: flex;
-
-			gap: rem(85);
+			justify-content: space-between;
+			flex: 1 0 auto;
+			@include adaptiveValue('gap', 50, 20);
 			box-sizing: border-box;
 
 			@media (max-width: $w_mob_tbl) {
 				display: flex;
 				padding-right: 0;
 			}
-			@media (max-width: $w_mob_s) {
-				display: flex;
+			@media (max-width: rem(730)) {
 				flex-direction: column;
+				justify-content: center;
 				align-items: center;
+			}
+
+			@media (max-width: $w_mob_s) {
 				gap: rem(40);
 			}
 		}
@@ -124,7 +128,15 @@
 	}
 
 	&__logo {
-		display: table;
+		display: flex;
+		flex-direction: column;
+		@media (max-width: rem(730)) {
+			align-self: flex-start;
+		}
+
+		& img {
+			max-width: rem(90);
+		}
 
 		span {
 			margin-top: 5px;
@@ -146,24 +158,11 @@
 
 	&__menu {
 		display: flex;
+		@include adaptiveValue('gap', 40, 20);
 
 		@media (max-width: $w_mob_tbl) {
 			flex: 1 0 30%;
 			flex-wrap: wrap;
-		}
-
-		&-col {
-			& + .footer__menu-col {
-				margin-left: 130px;
-
-				@media (max-width: 1200px) {
-					margin-left: 50px;
-				}
-
-				@media (max-width: $w_mob_tbl) {
-					margin-left: 0;
-				}
-			}
 		}
 
 		&-title {
@@ -385,6 +384,10 @@
 				display: block;
 			}
 
+			&.open {
+				flex-direction: column;
+			}
+
 			&:before {
 				content: '';
 				width: 100%;
@@ -513,6 +516,14 @@
 		width: 100%;
 		&__menu {
 			display: none;
+			width: 20rem;
+			@media (max-width: rem(759)) {
+				width: rem(280);
+			}
+			@media (max-width: rem(500)) {
+				width: 80%;
+			}
+
 			&-gym {
 				padding: rem(12) rem(32);
 				border: 1px $header-li-border solid;
@@ -528,9 +539,6 @@
 				border-bottom: 1px solid var(--color-border2);
 			}
 
-			@media (max-width: rem(690)) {
-				width: 40%;
-			}
 			@media (max-width: rem(450)) {
 				width: 80%;
 			}
@@ -542,6 +550,9 @@
 
 				@media (max-width: $w_mob_tbl) {
 					display: block;
+				}
+				@media (max-width: rem(500)) {
+					width: 90%;
 				}
 
 				li {
