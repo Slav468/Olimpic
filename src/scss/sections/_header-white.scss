@@ -8,6 +8,12 @@
 		position: static;
 	}
 
+	&__club-link {
+		color: #000000 !important;
+		& + .ar {
+			filter: brightness(0);
+		}
+	}
 	&-top {
 		box-sizing: border-box;
 
@@ -52,7 +58,7 @@
 				width: 40px;
 
 				position: relative;
-				z-index: 999;
+				z-index: 99;
 
 				.open & {
 				}
@@ -833,6 +839,16 @@
 			border: 1px solid var(--c-black);
 			border-radius: var(--radius3);
 			filter: brightness(0);
+		}
+	}
+
+	&__user {
+		&:hover {
+			& svg {
+				& path {
+					fill: var(--color-btn);
+				}
+			}
 		}
 	}
 

@@ -9,46 +9,6 @@
 		}
 	}
 
-	&__top {
-		width: 50px;
-		height: 50px;
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-
-		position: absolute;
-		top: -25px;
-		right: 20px;
-		z-index: 3;
-
-		background: var(--color-bul);
-		box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.25);
-
-		border-radius: 1000px;
-
-		&:before {
-			content: '';
-			width: 41px;
-			height: 16px;
-			display: block;
-
-			position: absolute;
-			top: 0;
-			bottom: 0;
-			left: 0;
-			right: 0;
-			z-index: 2;
-			margin: auto;
-
-			background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDEiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCA0MSAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQwLjcwNzEgOC43MDcxMUM0MS4wOTc2IDguMzE2NTggNDEuMDk3NiA3LjY4MzQyIDQwLjcwNzEgNy4yOTI4OUwzNC4zNDMxIDAuOTI4OTMyQzMzLjk1MjYgMC41Mzg0MDggMzMuMzE5NSAwLjUzODQwOCAzMi45Mjg5IDAuOTI4OTMyQzMyLjUzODQgMS4zMTk0NiAzMi41Mzg0IDEuOTUyNjIgMzIuOTI4OSAyLjM0MzE1TDM4LjU4NTggOEwzMi45Mjg5IDEzLjY1NjlDMzIuNTM4NCAxNC4wNDc0IDMyLjUzODQgMTQuNjgwNSAzMi45Mjg5IDE1LjA3MTFDMzMuMzE5NSAxNS40NjE2IDMzLjk1MjYgMTUuNDYxNiAzNC4zNDMxIDE1LjA3MTFMNDAuNzA3MSA4LjcwNzExWk0wIDlINDBWN0wwIDdMMCA5WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==');
-			background-repeat: no-repeat;
-			background-position: center;
-			background-size: 75%;
-
-			transform: rotate(-90deg);
-		}
-	}
-
 	&__main {
 		display: flex;
 		justify-content: space-between;
@@ -339,6 +299,11 @@
 			.op &,
 			.opn & {
 				display: block;
+			}
+
+			&.open {
+				display: flex;
+				flex-direction: column;
 			}
 
 			&:before {

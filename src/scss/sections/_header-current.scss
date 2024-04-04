@@ -858,6 +858,15 @@
 			filter: brightness(0);
 		}
 	}
+	&__user {
+		&:hover {
+			& svg {
+				& path {
+					fill: var(--color-btn);
+				}
+			}
+		}
+	}
 
 	&__close {
 		width: 24px;
@@ -918,7 +927,6 @@
 		width: rem(220) !important;
 		flex-direction: column;
 		align-items: flex-start;
-		gap: rem(14);
 		left: -40px !important;
 
 		& li {
@@ -945,9 +953,12 @@
 		&.open {
 			display: flex !important;
 			height: auto !important;
-			top: 0 !important;
+			top: 30px !important;
 			z-index: 11;
 			background: var(--color-white) !important;
+			& .menu-gym__title {
+				font-size: rem(14);
+			}
 		}
 	}
 }

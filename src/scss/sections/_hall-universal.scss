@@ -13,8 +13,6 @@
 	}
 
 	&__swiper-wrap {
-		padding: rem(40) 0 rem(100) 0;
-		width: 100%;
 		display: flex;
 		align-items: center;
 		justify-content: center;
@@ -29,6 +27,7 @@
 	}
 	&__slider {
 		max-width: rem(1100);
+		max-height: rem(500);
 		border-radius: rem(8);
 		display: flex;
 		overflow: hidden;
@@ -39,7 +38,7 @@
 			transform: translateY(-50%);
 			left: rem(100);
 			width: 3.25rem;
-			background-color: rgba(255, 255, 255, 0.3) !important;
+			background: rgba(146, 146, 146, 0.2) !important;
 			z-index: 20;
 			display: flex;
 			align-items: center;
@@ -61,7 +60,7 @@
 			transform: translateY(-50%);
 			right: rem(100);
 			width: 3.25rem;
-			background-color: rgba(255, 255, 255, 0.3) !important;
+			background: rgba(146, 146, 146, 0.2) !important;
 			z-index: 20;
 			display: flex;
 			align-items: center;

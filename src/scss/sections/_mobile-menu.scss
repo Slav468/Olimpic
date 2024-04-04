@@ -14,6 +14,10 @@
 		width: 100%;
 		position: relative;
 		z-index: 99;
+		background-color: rgba(0, 0, 0, 0.5);
+		@media (max-width: rem(490)) {
+			width: 50%;
+		}
 		@media (max-width: rem(440)) {
 			display: none;
 		}
@@ -81,6 +85,7 @@
 			display: flex;
 			align-items: center;
 			justify-content: center;
+			transform: rotate(90deg);
 		}
 	}
 	&__button-wrap {
@@ -137,6 +142,10 @@
 				}
 			}
 		}
+	}
+
+	&__arrow-menu {
+		transform: rotate(90deg) !important;
 	}
 	&__al {
 		margin-right: 20px;
@@ -297,6 +306,9 @@
 	&__social-wrap {
 		padding: 0;
 		padding-bottom: rem(35);
+		display: flex;
+		flex-direction: column;
+		align-items: center;
 		.footer__soc {
 			margin: 0;
 			a {
@@ -312,65 +324,28 @@
 
 .general-menu {
 	overflow-y: scroll;
-}
-
-.about-menu {
-	display: none;
-	padding-top: rem(20);
-	position: absolute;
-	top: 0;
-	right: -100%;
-	z-index: 111;
-	background-color: #fff;
-	height: 100vh;
-	width: 50%;
-	flex-direction: column;
-	align-items: center;
-	@media (max-width: rem(440)) {
-		width: 100%;
-	}
-	& .mobile-menu__nav-wrap {
-		position: static;
-		display: flex;
-		width: 90%;
-		max-width: none;
-		justify-content: space-between;
-		& svg:first-child {
-			display: flex;
-		}
-
-		& svg {
-			width: rem(30);
-		}
-	}
-
-	& .mobile-menu__title {
-		margin: 0;
-		align-self: flex-start;
-		@include adaptiveValue('padding-left', 40, 20);
-	}
-
-	& .mobile-menu__list {
-		display: flex;
-		flex-direction: column;
-		@include adaptiveValue('padding-left', 40, 20);
+	& .mobile-menu__list-img {
+		transform: rotate(0deg);
 	}
 }
 
+.about-menu,
+.halls-menu,
 .directions-menu {
-	overflow: visible;
 	display: none;
 	padding-top: rem(20);
 	position: absolute;
 	top: 0;
-	right: -100%;
+	right: 0;
 	z-index: 111;
 	background-color: #fff;
 	height: 100vh;
 	width: 50%;
 	flex-direction: column;
 	align-items: center;
-
+	@media (max-width: rem(490)) {
+		width: 70%;
+	}
 	@media (max-width: rem(440)) {
 		width: 100%;
 	}
