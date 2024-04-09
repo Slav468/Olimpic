@@ -8,16 +8,18 @@
 
 	&__inner {
 		display: flex;
-		margin: -10px;
-
+		gap: 20px;
+		@media (max-width: rem(1440)) {
+			max-height: rem(453);
+		}
 		@media (max-width: $w_mob_tbl) {
-			display: block;
+			flex-direction: column;
+			gap: rem(20);
 		}
 	}
 
 	&__l {
 		width: 66%;
-		padding: 10px;
 		box-sizing: border-box;
 
 		@media (max-width: $w_mob_tbl) {
@@ -27,10 +29,17 @@
 
 	&__r {
 		width: 34%;
-		padding: 10px;
 		box-sizing: border-box;
 
+		@media (max-width: rem(1300)) {
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+			gap: rem(20px);
+		}
 		@media (max-width: $w_mob_tbl) {
+			flex-direction: row;
+			gap: rem(15);
 			width: 100%;
 		}
 	}
@@ -39,6 +48,9 @@
 		border-radius: var(--radius8);
 		overflow: hidden;
 		position: relative;
+		@media (max-width: rem(1300)) {
+			height: 100%;
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			.swiper-slide {
@@ -53,6 +65,9 @@
 			position: absolute;
 			bottom: 25px;
 			z-index: 5;
+			@media (max-width: rem(1300)) {
+				bottom: 15px;
+			}
 		}
 
 		&-item {
@@ -60,6 +75,14 @@
 
 			position: relative;
 			overflow: hidden;
+			@media (max-width: rem(1440)) {
+				min-height: 100px;
+				max-height: rem(453);
+			}
+			@media (max-width: rem(1300)) {
+				min-height: 100px;
+				max-height: rem(389);
+			}
 
 			@media (max-width: $w_mob_tbl) {
 				height: 100%;
@@ -114,6 +137,14 @@
 			p {
 				font-weight: 500;
 			}
+			@media (max-width: rem(1440)) {
+				padding-top: rem(35);
+				padding-bottom: rem(150);
+				padding-left: rem(40);
+				& .button {
+					margin-top: rem(25) !important;
+				}
+			}
 
 			@media (max-width: $w_tab) {
 				padding: 44px 45px;
@@ -163,6 +194,9 @@
 
 		& + .banner-main__bn {
 			margin-top: 20px;
+			@media (max-width: $w_mob_tbl) {
+				margin-top: 0;
+			}
 		}
 
 		@media (max-width: $w_mob_tbl) {
@@ -237,4 +271,9 @@
 			line-height: 24px;
 		}
 	}
+}
+
+.banner-main.section {
+	margin-top: 30px;
+	margin-bottom: 30px;
 }

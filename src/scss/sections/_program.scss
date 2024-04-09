@@ -1,96 +1,105 @@
 .program {
-  &__inner {
-    padding: 20px 65px;
-    display: flex;
-    align-items: center;
-    min-height: 470px;
-    position: relative;
-    overflow: hidden;
+	&__inner {
+		padding: 20px 65px;
+		display: flex;
+		align-items: center;
+		min-height: 470px;
+		position: relative;
+		overflow: hidden;
 
-    box-sizing: border-box;
-    border-radius: var(--radius8);
+		box-sizing: border-box;
+		border-radius: var(--radius8);
 
-    @media (max-width: $w_mob_tbl) {
-      padding: 20px;
-      min-height: 413px;
-    }
-  }
+		@media (max-width: $w_mob_tbl) {
+			padding: 20px;
+			min-height: 413px;
+		}
+	}
 
-  &__bg {
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1;
+	&__bg {
+		width: 100%;
+		height: 100%;
+		position: absolute;
+		top: 0;
+		left: 0;
+		z-index: 1;
 
-    img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
 
-      &.mob {
-        display: none;
-      }
+			&.mob {
+				display: none;
+			}
 
-      @media (max-width: $w_mob) {
-        display: none;
+			@media (max-width: $w_mob) {
+				display: none;
 
-        &.mob {
-          display: block!important;
-        }
-      }
-    }
-  }
+				&.mob {
+					display: block !important;
+				}
+			}
+		}
+	}
 
-  &__content {
-    color: var(--c-white);
-    max-width: 770px;
+	&__content {
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+		color: var(--c-white);
+		// max-width: 770px;
+		width: fit-content;
 
-    position: relative;
-    z-index: 3;
-  }
+		position: relative;
+		z-index: 3;
+		& a {
+			max-width: rem(170);
+		}
+	}
 
+	&__tt {
+		font-weight: 600;
+	}
 
-  &__tt {
-    margin-bottom: 15px;
+	&__tx {
+		line-height: 118%;
+		font-size: vaR(--font24);
+		font-weight: 500;
 
-    font-weight: 600;
-  }
+		& + .button {
+			margin-top: 30px;
+		}
 
-  &__tx {
-    line-height: 118%;
-    font-size: vaR(--font24);
-    font-weight: 500;
+		@media (max-width: $w_mob_tbl) {
+			font-size: vaR(--font16);
+		}
+	}
 
-    & + .button {
-      margin-top: 30px;
-    }
+	&__btn {
+		display: flex;
+		align-items: center;
+		gap: rem(20);
 
-    @media (max-width: $w_mob_tbl) {
-      font-size: vaR(--font16);
-    }
-  }
+		@media (max-width: $w_mob_tbl) {
+			display: block;
+		}
 
-  &__btn {
-    display: flex;
-    align-items: center;
-    margin-top: 30px;
+		.button {
+			display: flex;
+			max-width: none;
+			width: rem(211);
+			margin: 0;
+			padding: 0;
+			text-align: center;
 
-    @media (max-width: $w_mob_tbl) {
-      display: block;
-    }
-
-    .button {
-      & + .button {
-        margin-left: 20px;
-
-        @media (max-width: $w_mob_tbl) {
-          margin-top: 15px;
-          margin-left: 0;
-          display: table;
-        }
-      }
-    }
-  }
+			& + .button {
+				@media (max-width: $w_mob_tbl) {
+					margin-top: 15px;
+					margin-left: 0;
+					display: flex;
+				}
+			}
+		}
+	}
 }

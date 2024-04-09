@@ -290,7 +290,6 @@
 }
 
 .reviews-main {
-	padding: rem(60) 0;
 	&__holder {
 		position: relative;
 
@@ -343,7 +342,7 @@
 		.button {
 			margin-top: 25px;
 			max-width: rem(250);
-			align-self: center;
+			align-self: flex-start;
 		}
 	}
 

@@ -1,91 +1,95 @@
 .management {
-  &__inner {
-    color: var( --color-text);
-  }
+	&.section {
+		margin-top: rem(77);
+	}
+	&__inner {
+		color: var(--color-text);
+	}
 
-  &__row {
-    display: flex;
+	&__row {
+		display: flex;
 
-    @media (max-width: $w_mob) {
-      display: block;
-    }
-  }
+		@media (max-width: $w_mob) {
+			display: block;
+		}
+	}
 
-  &__img {
-    width: 270px;
-    height: 273px;
-    position: relative;
-    overflow: hidden;
-    flex-shrink: 0;
+	&__img {
+		width: 270px;
+		height: 273px;
+		position: relative;
+		overflow: hidden;
+		flex-shrink: 0;
 
+		@media (max-width: $w_mob_tbl) {
+			width: 106px;
+			height: 106px;
+		}
 
-    @media (max-width: $w_mob_tbl) {
-      width: 106px;
-      height: 106px;
-    }
+		img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+	}
 
-    img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-  }
+	&__content {
+		width: 100%;
+		padding-left: 40px;
 
-  &__content {
-    width: 100%;
-    padding-left: 40px;
+		@media (max-width: $w_mob) {
+			padding-left: 0;
+			margin-top: 20px;
+		}
 
-    @media (max-width: $w_mob) {
-      padding-left: 0;
-      margin-top: 20px;
-    }
+		p {
+			b {
+				font-weight: 600;
+			}
+		}
 
-    p {
-      b {
-        font-weight: 600;
-      }
-    }
+		&-blq {
+			margin-top: 25px;
 
-    &-blq {
-      margin-top: 25px;
+			font-weight: 600;
+			font-size: var(--font17);
+			color: var(--color-bul);
+			font-style: italic;
 
-      font-weight: 600;
-      font-size: var(--font17);
-      color: var(--color-bul);
-      font-style: italic;
+			@media (max-width: $w_mob) {
+				margin-top: 15px;
+			}
+		}
 
-      @media (max-width: $w_mob) {
-        margin-top: 15px;
-      }
-    }
+		.button {
+			margin-top: 60px;
 
-    .button {
-      margin-top: 60px;
+			@media (max-width: $w_mob) {
+				margin-top: 30px;
+			}
+		}
+	}
 
-      @media (max-width: $w_mob) {
-        margin-top: 30px;
-      }
-    }
-  }
+	&__blog {
+		margin-top: 35px;
 
-  &__blog {
-    margin-top: 35px;
+		.rw {
+			@media (max-width: $w_mob_tbl) {
+				padding-bottom: 10px;
+				overflow: auto;
+				flex-wrap: inherit;
 
-    .rw {
-      @media (max-width: $w_mob_tbl) {
-        padding-bottom: 10px;
-        overflow: auto;
-        flex-wrap: inherit;
+				&::-webkit-scrollbar {
+					width: 0;
+				}
+			}
+		}
 
-        &::-webkit-scrollbar { width: 0; }
-      }
-    }
-
-    .cl-4 {
-      @media (max-width: $w_mob_tbl) {
-        width: 290px;
-        flex: 0 0 290px;
-      }
-    }
-  }
+		.cl-4 {
+			@media (max-width: $w_mob_tbl) {
+				width: 290px;
+				flex: 0 0 290px;
+			}
+		}
+	}
 }

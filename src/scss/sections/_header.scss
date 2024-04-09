@@ -16,7 +16,6 @@
 			display: flex;
 			align-items: center;
 			justify-content: space-between;
-
 			position: relative;
 		}
 	}
@@ -80,7 +79,7 @@
 		&-holder {
 			display: flex;
 
-			@media screen and (min-width: $w_mob_tbl) and (max-width: 1360px) {
+			@media screen and (min-width: $w_mob_tbl) and (max-width: 1200px) {
 				display: none;
 
 				.opn & {
@@ -150,7 +149,7 @@
 				}
 			}
 
-			@media screen and (min-width: $w_mob_tbl) and (max-width: 1360px) {
+			@media screen and (min-width: $w_mob_tbl) and (max-width: 1200px) {
 				display: block;
 			}
 		}
@@ -207,6 +206,13 @@
 			border: 2px solid var(--color-border);
 			border-radius: var(--radius6);
 
+			@media (max-width: rem(1300)) {
+				padding: 10px 10px 10px 20px;
+				max-width: rem(170);
+				&:last-child {
+					max-width: rem(145);
+				}
+			}
 			@media (max-width: $w_mob_tbl) {
 				border: none;
 				padding-bottom: 0;
@@ -234,6 +240,10 @@
 
 				background-repeat: no-repeat;
 				background-position: center;
+				@media (max-width: rem(1300)) {
+					left: rem(3);
+					top: rem(9);
+				}
 			}
 
 			&_address {
@@ -288,11 +298,21 @@
 
 			font-size: var(--font14);
 			font-weight: 500;
+			@media (max-width: rem(1440)) {
+				font-size: 12px;
+				font-weight: 500;
+				line-height: 14.63px;
+			}
 		}
 
 		&-tx {
 			font-size: var(--font14);
 			font-weight: 700;
+			@media (max-width: rem(1440)) {
+				font-size: 12px;
+				font-weight: 700;
+				line-height: 14.63px;
+			}
 		}
 	}
 
@@ -305,6 +325,12 @@
 
 			.button {
 				display: none;
+			}
+		}
+
+		@media (max-width: rem(1300)) {
+			.button {
+				padding: 12px 20px;
 			}
 		}
 	}
@@ -344,6 +370,11 @@
 			color: var(--color-text);
 			cursor: pointer;
 
+			@media (max-width: rem(1300)) {
+				font-size: 16px;
+				font-weight: 700;
+				line-height: 19.5px;
+			}
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
 			}
@@ -516,6 +547,13 @@
 
 				&.mob {
 					display: none;
+				}
+
+				@media (max-width: 1440px) {
+					margin-right: rem(42);
+				}
+				@media (max-width: 1300px) {
+					margin-right: rem(30);
 				}
 
 				@media (max-width: $w_tab) {
@@ -718,6 +756,9 @@
 	}
 
 	&__user {
+		@media (max-width: rem(1300)) {
+			max-width: rem(22);
+		}
 	}
 
 	&__back {

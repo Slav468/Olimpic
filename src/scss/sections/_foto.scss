@@ -1,6 +1,4 @@
 .foto {
-	padding: rem(60) 0;
-
 	&__content {
 		position: relative;
 
@@ -52,4 +50,8 @@
 			}
 		}
 	}
+}
+
+.foto.section {
+	margin-bottom: 0;
 }

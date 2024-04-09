@@ -41,7 +41,7 @@ $maxWidth: 1920;
 $maxWidthContainer: 1700;
 // Общий отступ у контейнера
 // (30 = по 15px слева и справа, 0 = нет отступа)
-$containerPadding: 20;
+$containerPadding: 16;
 
 // Ширина срабатывания первого брейкпоинта
 $containerWidth: $maxWidthContainer + $containerPadding;
@@ -88,6 +88,7 @@ body {
 	flex-direction: column;
 	overflow: hidden;
 	margin: 0 auto;
+	position: relative;
 	// Прижимаем footer
 	> main {
 		flex: 1 1 auto;
@@ -97,6 +98,7 @@ body {
 		min-width: 0;
 	}
 }
+
 // Ограничивающий контейнер
 //  ===================================================================
 
@@ -128,6 +130,12 @@ body {
 					15
 				);
 			}
+		}
+		@media (max-width: rem(1440)) {
+			padding: 0 rem(20);
+		}
+		@media (max-width: rem(1300)) {
+			padding: 0 rem(50);
 		}
 	}
 } @else {
@@ -177,8 +185,8 @@ body {
 @import 'variable';
 @import 'swiper';
 @import 'sections/index';
-// @import 'modules';
-@import 'modules-current';
+@import 'modules';
+// @import 'modules-current';
 // @import 'module-concept';
 
 @import 'someMediaQueries';

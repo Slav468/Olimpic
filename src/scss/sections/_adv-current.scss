@@ -1,6 +1,12 @@
 .adv {
 	padding: rem(60) 0;
 	background: var(--color-bg);
+	&__container {
+		@media (max-width: rem(991)) {
+			padding-right: 0;
+			padding-left: 10;
+		}
+	}
 
 	&__row {
 		display: flex;
@@ -59,4 +65,7 @@
 			font-size: var(--font16);
 		}
 	}
+}
+.adv.section {
+	margin: 0;
 }

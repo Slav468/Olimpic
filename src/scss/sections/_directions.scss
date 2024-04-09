@@ -1,5 +1,7 @@
 .directions {
-	padding: rem(60) 0;
+	&.section {
+		margin-top: rem(15);
+	}
 	&__holder {
 		position: relative;
 		& p {

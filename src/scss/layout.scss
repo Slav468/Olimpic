@@ -5,13 +5,7 @@
 .hidden {
 	display: none !important;
 }
-.container {
-	padding: 0 20px;
-	box-sizing: border-box;
-	max-width: 1740px;
-	margin: 0 auto;
-	position: relative;
-}
+
 section,
 .section,
 article,
@@ -24,10 +18,11 @@ footer {
 }
 
 .section {
-	margin-top: 60px;
-
+	margin-top: 50px;
+	margin-bottom: 50px;
 	@media (max-width: $w_mob_tbl) {
-		margin-top: 40px;
+		margin-top: 30px;
+		margin-bottom: 30px;
 	}
 }
 .content,
