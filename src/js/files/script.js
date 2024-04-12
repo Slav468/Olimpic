@@ -9,35 +9,59 @@ import '../jQuery371.js';
 
 console.log(isMobile, flsModules);
 
+const toggle = document.querySelector('.header__toggle');
+const header = document.querySelector('.header');
+const body = document.querySelector('body');
+const closeMenu = document.querySelector('.js-close-menu');
+const backMenu = document.querySelector('.js-back-menu');
+const listDrop = document.querySelectorAll('.header__menu ul li.drop');
+const ifoDrop = document.querySelector('.header__info-drp');
+
+toggle.addEventListener('click', () => {
+	header.classList.add('open');
+	body.classList.add('overfl');
+});
+
+closeMenu.addEventListener('click', () => {
+	header.classList.remove('open');
+	header.classList.remove('drp');
+	listDrop.forEach(drop => {
+		drop.classList.remove('op');
+	});
+	body.classList.remove('overfl');
+});
+
+const listDropBtn = document.querySelectorAll('.header__menu ul li .ar');
+
+listDropBtn.forEach(el => {
+	el.addEventListener('click', e => {
+		const target = e.currentTarget;
+		target.parentNode.classList.add('op');
+		header.classList.add('drp');
+	});
+});
+
+backMenu.addEventListener('click', e => {
+	listDrop.forEach(drop => {
+		drop.classList.remove('op');
+	});
+	header.classList.remove('drp');
+	ifoDrop.classList.remove('opn');
+});
+
 $(document).ready(function () {
-	$('.header__toggle').on('click', function () {
-		$('.header').addClass('open');
-		$('body').addClass('overfl');
-	});
-	$('.js-close-menu').on('click', function () {
-		$('.header').removeClass('open');
-		$('body').removeClass('overfl');
-	});
-
-	$('.header__menu ul li .ar').on('click', function () {
-		$(this).parent().addClass('op');
-		$('.header').addClass('drp');
-	});
-	$('.js-back-menu').on('click', function () {
-		$('.header__menu ul li.drop').removeClass('op');
-		$('.header').removeClass('drp');
-		$('.header__info-drp').removeClass('opn');
-	});
-
 	$('.header__info-tit').on('click', function () {
 		$(this).parent().toggleClass('opn');
 	});
 
-	$('.header__tel, .footer__contacts_th').on('click', function () {
+	$('.footer__contacts-tel .tel-ico').on('click', function () {
+		$(this).parent().parent().toggleClass('op');
+	});
+	$('.header__tel .tel-ico').on('click', function () {
 		$(this).parent().toggleClass('op');
 	});
 	$(' .footer__contacts_on').on('click', function () {
-		$(this).parent().toggleClass('opn');
+		$(this).toggleClass('opn');
 	});
 
 	$('.menu__tt').on('click', function () {
@@ -67,7 +91,7 @@ $(document).ready(function () {
 	$('ul.tabs li').click(function () {
 		var $this = $(this);
 		var $theTab = $(this).attr('id');
-		console.log($theTab);
+
 		if ($this.hasClass('active')) {
 			// do nothing
 		} else {
@@ -217,3 +241,26 @@ Fancybox.bind('[data-fancybox]', {
 // openDropOnLevel('.footer__contacts-tel');
 
 // console.log(openMenu);
+
+const dropDown = document.querySelectorAll('.drop__wrap .ar');
+
+dropDown.forEach(item => {
+	item.addEventListener('click', e => {
+		const target = e.currentTarget;
+		const dropUl = target.parentNode.nextElementSibling;
+
+		if (dropUl.matches('.open')) {
+			dropUl.classList.remove('open');
+		} else {
+			closeDrop();
+			dropUl.classList.add('open');
+		}
+	});
+});
+
+function closeDrop() {
+	const openDrop = document.querySelectorAll('.open');
+	openDrop.forEach(item => {
+		item.classList.remove('open');
+	});
+}

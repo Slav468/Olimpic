@@ -1,6 +1,18 @@
 .directions {
 	&.section {
-		margin-top: rem(15);
+		margin-top: rem(0);
+		@media (max-width: rem(1440)) {
+			margin-top: rem(10);
+		}
+		@media (max-width: rem(1200)) {
+			margin-top: rem(0);
+		}
+	}
+
+	&__container {
+		@media (max-width: rem(991)) {
+			padding-right: 0;
+		}
 	}
 	&__holder {
 		position: relative;
@@ -26,8 +38,17 @@
 
 	&__slider {
 		position: relative;
-
 		overflow: hidden;
+
+		&-item {
+			// width: percent(405, 1700);
+			height: auto;
+			min-height: 100%;
+			aspect-ratio: 415 / 485;
+			@media (max-width: $w_mob_tbl) {
+				aspect-ratio: 288 / 338;
+			}
+		}
 	}
 
 	&-item {

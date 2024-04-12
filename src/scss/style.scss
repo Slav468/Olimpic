@@ -137,6 +137,13 @@ body {
 		@media (max-width: rem(1300)) {
 			padding: 0 rem(50);
 		}
+
+		@media (max-width: rem(991)) {
+			padding: 0 rem(32);
+		}
+		@media (max-width: rem(598)) {
+			padding: 0 rem(16);
+		}
 	}
 } @else {
 	// По брейк-поинтам

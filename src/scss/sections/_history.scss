@@ -3,11 +3,20 @@
 	overflow: hidden;
 	background: url('@img/content/history-bg.jpg');
 
+	@media (max-width: rem(991)) {
+		background: #ffffff !important;
+	}
+	&.section {
+		margin-top: rem(60);
+		@media (max-width: rem(360)) {
+			margin: rem(45);
+		}
+	}
+
 	&__bg {
 		width: 100%;
 		height: 100%;
 		display: block;
-
 		position: absolute;
 		top: 0;
 		left: 0;
@@ -32,9 +41,17 @@
 		display: flex;
 		width: 100%;
 		justify-content: flex-end;
+		@media (max-width: rem(1440)) {
+			padding: 65px 0;
+		}
+
+		@media (max-width: rem(1300)) {
+			padding: rem(50) 0;
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			padding: 0;
+			width: 100%;
 		}
 	}
 
@@ -47,44 +64,104 @@
 		border-radius: var(--radius8);
 		color: var(--color-text);
 
+		@media (max-width: rem(1440)) {
+			max-width: rem(1045);
+		}
+		@media (max-width: rem(1300)) {
+			max-width: rem(1000);
+		}
+
 		@media (max-width: $w_mob_tbl) {
 			padding: 0;
+			width: 100%;
+			max-width: none !important;
 		}
 
 		h2 {
 			margin-bottom: 20px;
+			@media (max-width: rem(1440)) {
+				margin-bottom: rem(30);
+			}
+		}
+
+		p {
+			& a {
+				color: #427ae2;
+				text-decoration: underline;
+				@media (min-width: rem(1441)) {
+					display: none;
+				}
+				@media (max-width: rem(768)) {
+					display: none;
+				}
+			}
+			@media (max-width: rem(1300)) {
+				font-size: rem(15);
+				font-weight: 400;
+				line-height: 160%;
+			}
 		}
 
 		p + p {
 			margin-top: 20px;
-			a {
-				color: #427ae2;
-				text-decoration: underline;
+			@media (max-width: rem(1440)) {
+				display: none;
+			}
+			@media (max-width: rem(768)) {
+				display: flex;
 			}
 		}
 
 		.button-center {
-			margin-top: 20px;
+			margin: 0;
+			padding-top: rem(20);
+		}
+	}
+
+	&__content {
+		display: flex;
+		flex-direction: column;
+		gap: rem(25);
+		@media (max-width: rem(360)) {
+			gap: 0;
 		}
 	}
 
 	&__tx {
-		margin-bottom: 20px;
-
 		font-size: var(--font18);
 		font-weight: 500;
 
+		@media (max-width: rem(1300)) {
+			font-size: rem(16);
+		}
+
 		@media (max-width: $w_mob_tbl) {
 			font-size: var(--font16);
+		}
+		@media (max-width: rem(360)) {
+			font-size: 12px;
+			line-height: 133%;
 		}
 	}
 
 	&__slider {
 		width: 500px;
-		margin: 30px auto 0;
+		height: auto;
+		align-self: center;
 
 		overflow: hidden;
 		position: relative;
+		@media (max-width: rem(1440)) {
+			max-width: rem(405);
+		}
+		@media (max-width: rem(360)) {
+			padding-top: rem(20);
+		}
+
+		// @media (max-width: rem(1300)) {
+		// 	margin: 0 auto;
+		// 	padding-top: rem(25);
+		// }
 
 		@media (max-width: $w_mob_tbl) {
 			width: 300px;
@@ -102,5 +179,7 @@
 				width: 100%;
 			}
 		}
+	}
+	&__wrapper {
 	}
 }

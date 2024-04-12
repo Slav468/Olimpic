@@ -36,14 +36,19 @@
 		}
 
 		@media (max-width: $w_mob_tbl) {
+			max-width: rem(63);
+			margin: 0;
 			.drp & {
 				display: none;
 			}
 		}
+		@media (max-width: rem(360)) {
+			max-width: rem(63);
+		}
 
 		img {
 			@media (max-width: $w_mob_tbl) {
-				width: 40px;
+				max-width: rem(63);
 
 				position: relative;
 				z-index: 999;
@@ -321,7 +326,7 @@
 		align-items: center;
 
 		@media (max-width: $w_mob_tbl) {
-			padding-right: 30px;
+			padding-right: 40px;
 
 			.button {
 				display: none;
@@ -349,12 +354,22 @@
 		display: flex;
 		align-items: center;
 		position: relative;
-
 		white-space: nowrap;
+		gap: rem(10);
+
+		& .tel-ico {
+			width: rem(10);
+			height: rem(10);
+			transform: rotate(90deg);
+			transition: all 0.3s ease-in;
+		}
 
 		&.op {
 			& + .header__tel-drop {
 				display: block;
+			}
+			& .tel-ico {
+				transform: rotate(-90deg);
 			}
 		}
 
@@ -381,8 +396,8 @@
 
 			&:before {
 				content: '';
-				width: 15px;
-				height: 15px;
+				width: 30px;
+				height: 20px;
 				display: block;
 
 				position: absolute;
@@ -397,24 +412,24 @@
 				filter: brightness(0);
 			}
 
-			&:after {
-				content: '';
-				width: 10px;
-				height: 10px;
-				display: inline-block;
-				margin-left: 5px;
+			// &:after {
+			// 	content: '';
+			// 	width: 30px;
+			// 	height: 20px;
+			// 	display: inline-block;
+			// 	margin-left: 5px;
 
-				background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI2IiB2aWV3Qm94PSIwIDAgOCA2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNMi45MjE0IDUuNzc4NDdDMi44ODY2IDUuNzQ0NTcgMi43Mzc4IDUuNjE2NTYgMi42MTU0IDUuNDk3MzJDMS44NDU2IDQuNzk4MjUgMC41ODU2IDIuOTc0NTcgMC4yMDEgMi4wMjAwN0MwLjEzOTIgMS44NzUxMSAwLjAwODQgMS41MDg2MiAwIDEuMzEyODFDMCAxLjEyNTE4IDAuMDQzMiAwLjk0NjMyMyAwLjEzMDggMC43NzU2NDVDMC4yNTMyIDAuNTYyODg0IDAuNDQ1OCAwLjM5MjIwNyAwLjY3MzIgMC4yOTg2ODVDMC44MzEgMC4yMzg0OCAxLjMwMzIgMC4xNDQ5NTkgMS4zMTE2IDAuMTQ0OTU5QzEuODI4MiAwLjA1MTQzNjkgMi42Njc2IDAgMy41OTUyIDBDNC40NzkgMCA1LjI4NDIgMC4wNTE0MzY5IDUuODA4NiAwLjEyODAwOEM1LjgxNyAwLjEzNjc3NSA2LjQwMzggMC4yMzAyOTcgNi42MDQ4IDAuMzMyNTg2QzYuOTcyIDAuNTIwMjE0IDcuMiAwLjg4NjcwMiA3LjIgMS4yNzg5MVYxLjMxMjgxQzcuMTkxIDEuNTY4MjQgNi45NjMgMi4xMDU0MSA2Ljk1NDYgMi4xMDU0MUM2LjU2OTQgMy4wMDg0OCA1LjM3MTIgNC43OTAwNiA0LjU3NSA1LjUwNjA5QzQuNTc1IDUuNTA2MDkgNC4zNzA0IDUuNzA3NzUgNC4yNDI2IDUuNzk1NDJDNC4wNTkgNS45MzIyIDMuODMxNiA2IDMuNjA0MiA2QzMuMzUwNCA2IDMuMTE0IDUuOTIzNDMgMi45MjE0IDUuNzc4NDdaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K');
-				background-repeat: no-repeat;
-				background-position: center;
-				transition: 0.3s;
+			// 	background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI2IiB2aWV3Qm94PSIwIDAgOCA2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNMi45MjE0IDUuNzc4NDdDMi44ODY2IDUuNzQ0NTcgMi43Mzc4IDUuNjE2NTYgMi42MTU0IDUuNDk3MzJDMS44NDU2IDQuNzk4MjUgMC41ODU2IDIuOTc0NTcgMC4yMDEgMi4wMjAwN0MwLjEzOTIgMS44NzUxMSAwLjAwODQgMS41MDg2MiAwIDEuMzEyODFDMCAxLjEyNTE4IDAuMDQzMiAwLjk0NjMyMyAwLjEzMDggMC43NzU2NDVDMC4yNTMyIDAuNTYyODg0IDAuNDQ1OCAwLjM5MjIwNyAwLjY3MzIgMC4yOTg2ODVDMC44MzEgMC4yMzg0OCAxLjMwMzIgMC4xNDQ5NTkgMS4zMTE2IDAuMTQ0OTU5QzEuODI4MiAwLjA1MTQzNjkgMi42Njc2IDAgMy41OTUyIDBDNC40NzkgMCA1LjI4NDIgMC4wNTE0MzY5IDUuODA4NiAwLjEyODAwOEM1LjgxNyAwLjEzNjc3NSA2LjQwMzggMC4yMzAyOTcgNi42MDQ4IDAuMzMyNTg2QzYuOTcyIDAuNTIwMjE0IDcuMiAwLjg4NjcwMiA3LjIgMS4yNzg5MVYxLjMxMjgxQzcuMTkxIDEuNTY4MjQgNi45NjMgMi4xMDU0MSA2Ljk1NDYgMi4xMDU0MUM2LjU2OTQgMy4wMDg0OCA1LjM3MTIgNC43OTAwNiA0LjU3NSA1LjUwNjA5QzQuNTc1IDUuNTA2MDkgNC4zNzA0IDUuNzA3NzUgNC4yNDI2IDUuNzk1NDJDNC4wNTkgNS45MzIyIDMuODMxNiA2IDMuNjA0MiA2QzMuMzUwNCA2IDMuMTE0IDUuOTIzNDMgMi45MjE0IDUuNzc4NDdaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K');
+			// 	background-repeat: no-repeat;
+			// 	background-position: center;
+			// 	transition: 0.3s;
 
-				filter: brightness(0);
+			// 	filter: brightness(0);
 
-				.op & {
-					transform: rotate(180deg);
-				}
-			}
+			// 	.op & {
+			// 		transform: rotate(180deg);
+			// 	}
+			// }
 		}
 
 		&-drop {
@@ -507,7 +522,9 @@
 				position: fixed;
 				top: 0;
 				left: 0;
-				z-index: 4;
+				z-index: 5;
+
+				filter: drop-shadow(0px 2px 4px #404040);
 
 				background: var(--c-white);
 			}
@@ -526,6 +543,7 @@
 
 	&__menu {
 		@media (max-width: $w_mob_tbl) {
+			padding-top: rem(15);
 			padding-bottom: 30px;
 			border-bottom: 1px solid var(--color-border2);
 		}
@@ -558,6 +576,8 @@
 
 				@media (max-width: $w_tab) {
 					margin-right: 20px;
+					font-weight: 600;
+					font-size: 13px;
 				}
 
 				@media (max-width: $w_mob_tbl) {
@@ -664,6 +684,7 @@
 
 						& > ul {
 							display: block;
+							padding-top: rem(75);
 
 							&:before {
 								display: none;
@@ -690,12 +711,13 @@
 
 					@media (max-width: $w_mob_tbl) {
 						width: 100%;
-						height: 89vh;
+						height: 100vh;
+						min-height: 100%;
 						padding: 0 16px;
 						box-shadow: none;
 						margin: 0;
 
-						position: absolute;
+						position: fixed;
 						left: 0;
 						top: 0;
 						z-index: 5;
@@ -766,8 +788,8 @@
 		height: 20px;
 		display: none;
 
-		position: absolute;
-		top: -46px;
+		position: fixed;
+		top: 20px;
 		left: 16px;
 		z-index: 8;
 
@@ -791,19 +813,20 @@
 			display: block;
 
 			position: absolute;
-			top: 12px;
+			top: 50%;
+			transform: translateY(-50%);
 			right: 0;
 			z-index: 3;
 
 			span {
-				width: 20px;
-				height: 3px;
+				width: 25px;
+				height: 2px;
 				display: block;
 
 				background: var(--color-text);
 
 				& + span {
-					margin-top: 4px;
+					margin-top: 5px;
 				}
 			}
 		}
@@ -830,15 +853,14 @@
 		width: 24px;
 		height: 24px;
 
-		position: absolute;
-		top: -60px;
+		position: fixed;
+		top: 20px;
 		right: 10px;
 		z-index: 8;
 
-		background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDIwSDMwTTIwIDEwVjMwIiBzdHJva2U9IiM5MjkyOTIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=');
 		background-repeat: no-repeat;
 		background-position: center;
-		transform: rotate(45deg);
+		transform: rotate(0deg);
 	}
 
 	&__mob {
@@ -863,6 +885,7 @@
 
 					& + .header__info-item {
 						margin-top: 15px;
+						max-width: none;
 					}
 
 					&:before {

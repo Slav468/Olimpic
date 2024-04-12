@@ -87,7 +87,7 @@
 		text-align: center;
 
 		@media (max-width: $w_mob_tbl) {
-			margin-top: 40px;
+			margin-top: 20px;
 		}
 
 		&.mob {
@@ -198,8 +198,10 @@
 
 			.banner-main & {
 				left: 0;
-
 				background: transparent;
+				@media (max-width: rem(991)) {
+					display: none;
+				}
 			}
 
 			.history & {
@@ -220,8 +222,10 @@
 
 			.banner-main & {
 				right: 0;
-
 				background: transparent;
+				@media (max-width: rem(991)) {
+					display: none;
+				}
 			}
 
 			.history & {
@@ -252,6 +256,12 @@
 
 			opacity: 0.7;
 			background: var(--pagination);
+
+			@media (max-width: rem(360)) {
+				width: 5px;
+				height: 5px;
+				margin: 0 rem(3) !important;
+			}
 
 			&-active {
 				background: var(--color-bul);
@@ -589,9 +599,10 @@
 
 .rw {
 	display: flex;
-	flex-wrap: wrap;
+	// flex-wrap: wrap;
+	gap: rem(16);
 	//justify-content: center;
-	margin: 0 -11px;
+	// margin: 0 -11px;
 }
 
 .cl-3 {
@@ -610,7 +621,7 @@
 }
 
 .cl-4 {
-	padding: 0 11px;
+	// padding: 0 11px;
 	width: 25%;
 
 	box-sizing: border-box;
@@ -625,7 +636,7 @@
 }
 
 .cl-5 {
-	padding: 0 11px;
+	// padding: 0 11px;
 	width: 20%;
 
 	box-sizing: border-box;
@@ -651,20 +662,29 @@
 }
 
 .form {
+	@media (max-width: rem(1440)) {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		gap: rem(20);
+		gap: rem(10);
+	}
+
 	&__title {
-		margin-bottom: 30px;
+		margin-bottom: 10px;
 
 		font-size: var(--font28);
 		font-weight: 600;
 		color: var(--color-text);
 		text-align: center;
+		@media (max-width: rem(1440)) {
+			margin: rem(0);
+			font-size: rem(26);
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			font-size: var(--font20);
-		}
-
-		& + .form__tx {
-			margin-top: -15px;
 		}
 	}
 
@@ -673,6 +693,10 @@
 
 		color: var(--color-text2);
 		text-align: center;
+		@media (max-width: rem(1440)) {
+			margin: rem(0);
+			font-size: rem(14);
+		}
 	}
 
 	.file {
@@ -718,8 +742,18 @@
 	}
 
 	&__cell {
+		display: flex;
+		flex-direction: column;
+
+		@media (max-width: rem(1440)) {
+			margin: rem(0);
+			width: 80%;
+		}
 		& + .form__cell {
-			margin-top: 15px;
+			margin-top: 12px;
+			@media (max-width: rem(1440)) {
+				margin: rem(0);
+			}
 		}
 
 		&-check {
@@ -729,8 +763,11 @@
 		label {
 			margin-bottom: 5px;
 			display: block;
-
 			color: var(--color-text);
+
+			@media (max-width: rem(1440)) {
+				font-size: rem(13);
+			}
 
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
@@ -748,6 +785,15 @@
 			border: 1px solid var(--color-border3);
 			background: var(--c-white);
 			font-family: $font;
+
+			&::placeholder {
+				@media (max-width: rem(1440)) {
+					font-size: rem(11);
+				}
+			}
+			@media (max-width: rem(1440)) {
+				height: rem(36);
+			}
 
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
@@ -821,6 +867,21 @@
 			border: 1px solid var(--color-border3);
 			background: var(--c-white);
 		}
+
+		button {
+			@media (max-width: rem(1440)) {
+				padding: 10px 15px;
+				max-width: none;
+				max-height: none;
+				min-height: fit-content;
+				font-size: rem(14);
+				font-weight: 600;
+			}
+		}
+
+		&:last-child {
+			align-items: center;
+		}
 	}
 
 	.select {
@@ -836,11 +897,17 @@
 		background-repeat: no-repeat;
 		background-position: 98% center;
 
+		@media (max-width: rem(1440)) {
+			height: rem(36);
+		}
+
 		select {
+			display: flex;
+			align-items: center;
+			justify-content: center;
 			padding: 5px 10px;
 			width: 100%;
-			height: 44px;
-
+			height: 100%;
 			font-size: var(--font16);
 
 			background: transparent;
@@ -850,8 +917,15 @@
 			outline: none !important;
 			color: var(--color-text2);
 
+			@media (max-width: rem(1440)) {
+				font-size: rem(11);
+			}
+
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
+			}
+			@media (max-width: rem(798)) {
+				font-size: rem(11);
 			}
 		}
 	}
@@ -1004,4 +1078,14 @@ img {
 			display: none;
 		}
 	}
+}
+
+.open {
+	display: flex;
+	flex-direction: column;
+	height: auto;
+}
+
+.tel-ico {
+	cursor: pointer;
 }

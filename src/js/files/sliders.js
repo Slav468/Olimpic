@@ -106,16 +106,20 @@ function initSliders() {
 				prevEl: '.js-foto-prev',
 			},
 			breakpoints: {
-				1200: {
+				1301: {
 					spaceBetween: 20,
 					slidesPerView: 4,
+				},
+				1201: {
+					spaceBetween: 20,
+					slidesPerView: 3,
 				},
 				991: {
 					spaceBetween: 20,
 					slidesPerView: 3,
 				},
 				860: {
-					spaceBetween: 20,
+					spaceBetween: 10,
 					slidesPerView: 2,
 				},
 			},
@@ -123,8 +127,8 @@ function initSliders() {
 
 		const swiper4 = new Swiper('.js-history-slider', {
 			modules: [Navigation, Pagination, Autoplay],
-			infinite: false,
-			spaceBetween: 2,
+
+			spaceBetween: 20,
 			slidesPerView: 1,
 			navigation: {
 				nextEl: '.js-history-slider-next',
@@ -152,48 +156,68 @@ function initSliders() {
 				},
 			},
 		});
-		const swiper6 = new Swiper('.js-partners-slider', {
-			modules: [Navigation, Pagination, Autoplay],
-			infinite: false,
-			spaceBetween: 10,
-			slidesPerView: 'auto',
-			navigation: {
-				nextEl: '.js-partners-next',
-				prevEl: '.js-partners-prev',
-			},
-			breakpoints: {
-				1550: {
-					spaceBetween: 20,
-					slidesPerView: 6,
-				},
-				1200: {
-					spaceBetween: 20,
-					slidesPerView: 4,
-				},
-			},
-		});
+		// const swiper6 = new Swiper('.js-partners-slider', {
+		// 	modules: [Navigation, Pagination],
 
-		const swiper7 = new Swiper('.js-reviews-main-slider', {
-			modules: [Navigation, Pagination, Autoplay],
-			infinite: false,
-			spaceBetween: 20,
-			// slidesPerView: 'auto',
-			slidesPerView: 1,
-			navigation: {
-				nextEl: '.js-reviews-main-slider-next',
-				prevEl: '.js-reviews-main-slider-prev',
-			},
-			pagination: {
-				el: '.js-reviews-main-slider-pagination',
-				clickable: true,
-			},
-			breakpoints: {
-				991: {
-					spaceBetween: 20,
-					slidesPerView: 2,
-				},
-			},
-		});
+		// 	// spaceBetween: 10,
+		// 	slidesPerView: 1,
+		// 	navigation: {
+		// 		nextEl: '.js-partners-next',
+		// 		prevEl: '.js-partners-prev',
+		// 	},
+		// 	breakpoints: {
+		// 		1550: {
+		// 			spaceBetween: 20,
+		// 			slidesPerView: 7,
+		// 		},
+		// 		1200: {
+		// 			spaceBetween: 20,
+		// 			slidesPerView: 6,
+		// 		},
+		// 		991: {
+		// 			spaceBetween: 20,
+		// 			slidesPerView: 5,
+		// 		},
+		// 		768: {
+		// 			spaceBetween: 20,
+		// 			slidesPerView: 3,
+		// 		},
+		// 		568: {
+		// 			spaceBetween: 10,
+		// 			slidesPerView: 3,
+		// 		},
+		// 		450: {
+		// 			spaceBetween: 10,
+		// 			slidesPerView: 2,
+		// 		},
+		// 	},
+		// });
+
+		// const swiper7 = new Swiper('.js-reviews-main-slider', {
+		// 	modules: [Navigation, Pagination, Autoplay],
+		// 	infinite: false,
+		// 	spaceBetween: 20,
+		// 	slidesPerView: 1,
+		// 	// slidesPerView: 1,
+		// 	navigation: {
+		// 		nextEl: '.js-reviews-main-slider-next',
+		// 		prevEl: '.js-reviews-main-slider-prev',
+		// 	},
+		// 	pagination: {
+		// 		el: '.js-reviews-main-slider-pagination',
+		// 		clickable: true,
+		// 	},
+		// 	breakpoints: {
+		// 		991: {
+		// 			spaceBetween: 20,
+		// 			slidesPerView: 2,
+		// 		},
+		// 		798: {
+		// 			spaceBetween: 20,
+		// 			slidesPerView: 2,
+		// 		},
+		// 	},
+		// });
 
 		const swiper8 = new Swiper('.js-club-slider', {
 			modules: [Navigation, Pagination, Autoplay],

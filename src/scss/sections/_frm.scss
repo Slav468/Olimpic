@@ -1,4 +1,9 @@
 .frm {
+	&__container {
+		@media (max-width: rem(698)) {
+			padding: 0;
+		}
+	}
 	&.section {
 		// margin-top: rem(0);
 		margin-bottom: rem(0);
@@ -17,7 +22,7 @@
 		left: 0;
 		z-index: 1;
 
-		@media (max-width: $w_mob_tbl) {
+		@media (max-width: rem(698)) {
 			display: none;
 		}
 
@@ -34,8 +39,12 @@
 		overflow: hidden;
 		border-radius: var(--radius8);
 
+		@media (max-width: rem(1440)) {
+			padding: rem(45) 0;
+		}
+
 		@media (max-width: $w_mob_tbl) {
-			padding: 0;
+			padding: 15px 0;
 		}
 
 		.form {
@@ -49,11 +58,23 @@
 
 			background: var(--c-white);
 			border-radius: var(--radius8);
+			@media (max-width: rem(1440)) {
+				max-width: 550px;
+				padding: 25px 20px;
+			}
+			@media (max-width: rem(798)) {
+				max-width: 418px;
+			}
 
 			&__cell {
 				max-width: 500px;
 				margin-left: auto;
 				margin-right: auto;
+
+				@media (max-width: rem(1440)) {
+					margin: rem(0);
+					max-width: none;
+				}
 
 				&-check {
 					display: table;

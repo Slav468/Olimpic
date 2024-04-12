@@ -290,9 +290,20 @@
 }
 
 .reviews-main {
+	&.section {
+		margin-top: rem(75);
+	}
+
+	&__wrapper {
+		display: flex;
+		flex-wrap: nowrap;
+		gap: rem(16);
+		width: 100%;
+		overflow-x: auto;
+	}
+
 	&__holder {
 		position: relative;
-
 		@media (max-width: $w_mob_tbl) {
 			.swiper-button-prev,
 			.swiper-button-next,
@@ -319,36 +330,64 @@
 	}
 
 	&__item {
-		height: 100%;
+		min-height: 100%;
+		min-width: rem(500);
+		width: 100%;
 		padding: 56px;
 
 		display: flex;
 		flex-direction: column;
 		justify-content: space-between;
+		gap: rem(40);
 
 		box-sizing: border-box;
 
 		border: 1px solid var(--color-bg2);
 		border-radius: var(--radius8);
-		box-shadow: 0px 2px 15px 0px rgba(0, 0, 0, 0.1);
 		transition: 0.3s;
+		@media (max-width: rem(1440)) {
+			padding: rem(10);
+			gap: rem(0);
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			padding: 25px 40px;
 
 			box-shadow: none;
 		}
+		@media (max-width: rem(568)) {
+			min-width: rem(350);
+			padding: rem(25) rem(25);
+		}
+		@media (max-width: rem(360)) {
+			min-width: rem(288);
+			padding: rem(25) rem(25);
+		}
 
 		.button {
-			margin-top: 25px;
 			max-width: rem(250);
 			align-self: flex-start;
+			@media (max-width: rem(1440)) {
+				margin-top: rem(15);
+				margin-left: rem(30);
+			}
+			@media (max-width: rem(991)) {
+				padding: rem(12) rem(20);
+			}
+			@media (max-width: rem(360)) {
+				margin-left: 0;
+				font-weight: 600;
+				font-size: 12px;
+			}
 		}
 	}
 
 	&__top {
 		display: flex;
 		align-items: center;
+		@media (max-width: rem(1440)) {
+			padding-top: rem(20);
+		}
 	}
 
 	&__img {
@@ -384,6 +423,10 @@
 
 		box-sizing: border-box;
 
+		@media (max-width: rem(1440)) {
+			align-self: flex-start;
+		}
+
 		@media (max-width: $w_mob_tbl) {
 			padding-left: 10px;
 			width: calc(100% - 60px);
@@ -407,13 +450,20 @@
 	}
 
 	&__tx {
-		margin-top: 45px;
-
 		position: relative;
+		flex: 1 0 auto;
 
 		line-height: 20px;
 		font-style: italic;
 		color: var(--color-text);
+		@media (max-width: rem(1440)) {
+			margin-top: rem(20);
+			padding-left: rem(30);
+			flex: 1 0 auto;
+		}
+		@media (max-width: rem(1300)) {
+			font-size: rem(14);
+		}
 
 		&:before {
 			content: '';
@@ -429,10 +479,13 @@
 			background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTkiIHZpZXdCb3g9IjAgMCAxOCAxOSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzc3XzEwNDcpIj4KPHBhdGggZD0iTTMuMTU0MTEgMTQuMDUxOEMyLjQwMzE3IDEzLjE3MTkgMiAxMi4xODUxIDIgMTAuNTg1NEMyIDcuNzcwNDIgMy43OTEzMiA1LjI0NzQyIDYuMzk2MjggNEw3LjA0NzMzIDUuMTA4MjhDNC42MTU4OSA2LjU1OTE5IDQuMTQwNTQgOC40NDE5OCAzLjk1MDk4IDkuNjI5MDhDNC4zNDI0OSA5LjQwNTUgNC44NTUwMyA5LjMyNzQ4IDUuMzU3MzYgOS4zNzg5NkM2LjY3MjU5IDkuNTEzMjcgNy43MDkzMyAxMC43MDQ0IDcuNzA5MzMgMTIuMTg1MUM3LjcwOTMzIDEyLjkzMTYgNy40NDA0OCAxMy42NDc2IDYuOTYxOTQgMTQuMTc1NUM2LjQ4MzQgMTQuNzAzNCA1LjgzNDM1IDE1IDUuMTU3NTkgMTVDNC4zNzUzIDE1IDMuNjI3MjggMTQuNjA1OSAzLjE1NDExIDE0LjA1MThaTTEwLjQ0NDggMTQuMDUxOEM5LjY5Mzg1IDEzLjE3MTkgOS4yOTA2NyAxMi4xODUxIDkuMjkwNjcgMTAuNTg1NEM5LjI5MDY3IDcuNzcwNDIgMTEuMDgyIDUuMjQ3NDIgMTMuNjg3IDRMMTQuMzM4IDUuMTA4MjhDMTEuOTA2NiA2LjU1OTE5IDExLjQzMTIgOC40NDE5OCAxMS4yNDE3IDkuNjI5MDhDMTEuNjMzMiA5LjQwNTUgMTIuMTQ1NyA5LjMyNzQ4IDEyLjY0OCA5LjM3ODk2QzEzLjk2MzMgOS41MTMyNyAxNSAxMC43MDQ0IDE1IDEyLjE4NTFDMTUgMTIuOTMxNiAxNC43MzEyIDEzLjY0NzYgMTQuMjUyNiAxNC4xNzU1QzEzLjc3NDEgMTQuNzAzNCAxMy4xMjUgMTUgMTIuNDQ4MyAxNUMxMS42NjYgMTUgMTAuOTE4IDE0LjYwNTkgMTAuNDQ0OCAxNC4wNTE4WiIgZmlsbD0iIzE1MzZDOSIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzc3XzEwNDciPgo8cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTkiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==');
 			background-repeat: no-repeat;
 			background-position: center;
+
+			@media (max-width: rem(1440)) {
+				left: 10px;
+			}
 		}
 
 		@media (max-width: $w_mob_tbl) {
-			height: 243px;
 			overflow: hidden;
 			padding-left: 20px;
 			margin-left: -20px;

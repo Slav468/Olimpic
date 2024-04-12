@@ -1,4 +1,9 @@
 .program {
+	&__container {
+		@media (max-width: rem(360)) {
+			padding: 0;
+		}
+	}
 	&__inner {
 		padding: 20px 65px;
 		display: flex;
@@ -10,9 +15,39 @@
 		box-sizing: border-box;
 		border-radius: var(--radius8);
 
+		&_second {
+			align-items: center;
+			& .program__content {
+				align-self: center;
+			}
+
+			& .program__btn {
+				display: flex;
+				align-items: flex-start;
+				@media (max-width: rem(768)) {
+					flex-direction: column;
+				}
+				& .button {
+					margin: 0;
+				}
+			}
+		}
+
+		@media (max-width: rem(1440)) {
+			padding-left: rem(35);
+			min-height: 385px;
+			align-self: center;
+		}
+		@media (max-width: rem(1300)) {
+			min-height: 330px;
+		}
+
 		@media (max-width: $w_mob_tbl) {
 			padding: 20px;
-			min-height: 413px;
+			min-height: 305px;
+		}
+		@media (max-width: rem(360)) {
+			border-radius: initial;
 		}
 	}
 
@@ -48,11 +83,21 @@
 		flex-direction: column;
 		gap: 10px;
 		color: var(--c-white);
-		// max-width: 770px;
-		width: fit-content;
+
+		width: 49%;
 
 		position: relative;
 		z-index: 3;
+
+		@media (max-width: rem(1440)) {
+			width: 60%;
+			align-self: center;
+			gap: rem(15);
+		}
+		@media (max-width: rem(360)) {
+			width: 72%;
+		}
+
 		& a {
 			max-width: rem(170);
 		}
@@ -60,6 +105,9 @@
 
 	&__tt {
 		font-weight: 600;
+		@media (max-width: $w_mob_tbl) {
+			font-size: rem(12);
+		}
 	}
 
 	&__tx {
@@ -70,9 +118,13 @@
 		& + .button {
 			margin-top: 30px;
 		}
+		@media (max-width: rem(1300)) {
+			font-size: rem(22);
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			font-size: vaR(--font16);
+			line-height: 137%;
 		}
 	}
 
@@ -95,7 +147,6 @@
 
 			& + .button {
 				@media (max-width: $w_mob_tbl) {
-					margin-top: 15px;
 					margin-left: 0;
 					display: flex;
 				}

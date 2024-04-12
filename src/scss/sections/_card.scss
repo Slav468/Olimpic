@@ -1,48 +1,51 @@
 .card {
 	&.section {
-		margin-top: rem(70);
+		margin-top: rem(55);
+		@media (max-width: rem(1440)) {
+			margin-top: rem(80);
+		}
+		@media (max-width: rem(1300)) {
+			margin-top: rem(60);
+		}
+	}
+
+	&__container {
+		@media (max-width: rem(991)) {
+			padding-right: 0;
+		}
 	}
 	&__inner {
-		gap: rem(30);
+		gap: 3.5rem;
 	}
 
 	&__row {
 		display: flex;
-		flex-wrap: wrap;
-		margin: 0 -10px;
+		justify-content: space-between;
 
-		@media (max-width: $w_tab) {
-			padding-bottom: 10px;
-			overflow: auto;
-			flex-wrap: inherit;
-
-			&::-webkit-scrollbar {
-				width: 0;
-			}
+		@media (max-width: rem(991)) {
+			overflow-x: scroll;
+			width: 100%;
+			gap: rem(16);
 		}
 	}
 
 	&__cell {
-		width: 25%;
+		width: percent(405, 1700);
 		height: auto;
-		padding: 0 10px;
-		aspect-ratio: 288 / 338;
+		min-height: 100%;
+		aspect-ratio: 415 / 485;
 
-		box-sizing: border-box;
-		@media (max-width: rem(1440)) {
-			height: rem(393);
-		}
-
-		@media (max-width: $w_tab) {
-			width: 284px;
-			flex: 0 0 284px;
+		@media (max-width: rem(991)) {
+			width: 288px;
+			height: 338px;
+			aspect-ratio: 288 / 338;
 		}
 	}
 
 	&__item {
 		padding: 20px 30px 43px;
-		height: 100%;
-		max-height: rem(338);
+		height: auto;
+		min-height: 100%;
 		display: flex;
 		align-items: flex-end;
 
@@ -56,10 +59,6 @@
 		@media (max-width: rem(1440)) {
 			padding: rem(20) rem(20);
 			max-height: none;
-		}
-		@media (max-width: $w_mob_tbl) {
-			height: 350px;
-			padding: 15px;
 		}
 
 		&:after {

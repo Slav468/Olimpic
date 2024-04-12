@@ -1,6 +1,16 @@
 .management {
 	&.section {
 		margin-top: rem(77);
+		@media (max-width: rem(1440)) {
+			margin-top: rem(60);
+		}
+		@media (max-width: rem(991)) {
+			margin-top: rem(30);
+			margin-bottom: rem(30);
+		}
+	}
+
+	&__container {
 	}
 	&__inner {
 		color: var(--color-text);
@@ -15,15 +25,21 @@
 	}
 
 	&__img {
-		width: 270px;
-		height: 273px;
+		max-width: 270px;
+		max-height: 273px;
 		position: relative;
 		overflow: hidden;
 		flex-shrink: 0;
+		border-radius: rem(8);
+
+		@media (max-width: rem(1440)) {
+			max-width: rem(220);
+			max-height: rem(200);
+		}
 
 		@media (max-width: $w_mob_tbl) {
-			width: 106px;
-			height: 106px;
+			width: 154px;
+			height: 157px;
 		}
 
 		img {
@@ -36,6 +52,9 @@
 	&__content {
 		width: 100%;
 		padding-left: 40px;
+		@media (max-width: rem(1440)) {
+			padding-left: rem(20);
+		}
 
 		@media (max-width: $w_mob) {
 			padding-left: 0;
@@ -56,6 +75,10 @@
 			color: var(--color-bul);
 			font-style: italic;
 
+			@media (max-width: rem(1440)) {
+				margin-top: rem(15);
+			}
+
 			@media (max-width: $w_mob) {
 				margin-top: 15px;
 			}
@@ -63,6 +86,9 @@
 
 		.button {
 			margin-top: 60px;
+			@media (max-width: rem(1440)) {
+				margin-top: rem(15);
+			}
 
 			@media (max-width: $w_mob) {
 				margin-top: 30px;
@@ -72,6 +98,12 @@
 
 	&__blog {
 		margin-top: 35px;
+
+		&__container {
+			@media (max-width: $w_mob_tbl) {
+				padding-right: 0;
+			}
+		}
 
 		.rw {
 			@media (max-width: $w_mob_tbl) {
@@ -86,9 +118,15 @@
 		}
 
 		.cl-4 {
+			aspect-ratio: 330 / 340;
+			width: 25%;
+			height: auto;
+
 			@media (max-width: $w_mob_tbl) {
-				width: 290px;
-				flex: 0 0 290px;
+				flex: 0 0 272px;
+			}
+			@media (max-width: $w_mob) {
+				flex: 0 0 272px;
 			}
 		}
 	}

@@ -1,6 +1,10 @@
 .adv {
 	padding: rem(60) 0;
 	background: var(--color-bg);
+
+	@media (max-width: rem(991)) {
+		padding: 26px 0 45px 0;
+	}
 	&__container {
 		@media (max-width: rem(991)) {
 			padding-right: 0;
@@ -45,12 +49,26 @@
 		gap: rem(15);
 		& p {
 			text-align: center;
+			@media (max-width: rem(1300)) {
+				font-size: rem(15);
+			}
+			@media (max-width: rem(991)) {
+				font-size: rem(14);
+			}
 		}
 	}
 
 	&__ic {
 		width: rem(50);
 		align-self: center;
+		@media (max-width: rem(1440)) {
+			max-width: rem(45);
+			max-height: rem(45);
+		}
+		@media (max-width: rem(991)) {
+			max-width: rem(30);
+			max-height: rem(30);
+		}
 	}
 
 	&__tx {
@@ -61,8 +79,15 @@
 		font-size: var(--font18);
 		color: var(--color-text);
 
+		@media (max-width: rem(1440)) {
+			font-size: rem(16);
+		}
+
 		@media (max-width: $w_mob_tbl) {
 			font-size: var(--font16);
+		}
+		@media (max-width: rem(991)) {
+			font-size: rem(15);
 		}
 	}
 }

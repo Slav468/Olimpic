@@ -7,7 +7,7 @@
 
 	&__item {
 		height: 100%;
-		padding: 20px;
+		// padding: 20px;
 
 		box-sizing: inherit;
 		border-radius: var(--radius8);
@@ -17,12 +17,17 @@
 			display: flex;
 			align-items: center;
 			justify-content: center;
+			padding: rem(20) rem(26) 0 rem(26);
 		}
 
 		&-title {
 			margin-top: 18px;
-
 			font-weight: 500;
+			padding-left: rem(8);
+			padding-bottom: rem(12);
+			@media (max-width: rem(1300)) {
+				font-size: rem(15);
+			}
 		}
 
 		&-tx {
@@ -38,6 +43,13 @@
 .certificates-main {
 	&.section {
 		margin-top: rem(70);
+		@media (max-width: rem(1440)) {
+			margin-top: rem(80);
+		}
+		@media (max-width: rem(991)) {
+			margin-top: rem(60);
+			margin-bottom: rem(30);
+		}
 	}
 	.rw {
 		@media (max-width: $w_mob_tbl) {
@@ -53,8 +65,7 @@
 
 	.cl-5 {
 		@media (max-width: $w_mob_tbl) {
-			width: 290px;
-			flex: 0 0 290px;
+			flex: 0 0 272px;
 		}
 	}
 }
