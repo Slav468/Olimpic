@@ -6,13 +6,13 @@
 		padding-top: 0;
 	}
 	&.section {
-		margin-top: 30px;
-		margin-bottom: 30px;
-		@media (max-width: rem(1300)) {
-			margin-top: 45px;
-		}
+		margin-top: rem(35);
+		// margin-bottom: 30px;
+		// @media (max-width: rem(1300)) {
+		// 	margin-top: 45px;
+		// }
 		@media (max-width: $w_mob_tbl) {
-			margin: 0;
+			margin-top: 0;
 		}
 	}
 
@@ -99,12 +99,12 @@
 
 		&-item {
 			min-height: 550px;
-
 			position: relative;
 			overflow: hidden;
+			display: flex;
+
 			@media (max-width: rem(1440)) {
-				min-height: 100px;
-				max-height: rem(453);
+				min-height: rem(453);
 			}
 			@media (max-width: rem(1300)) {
 				min-height: 100px;
@@ -113,7 +113,7 @@
 
 			@media (max-width: $w_mob_tbl) {
 				height: 100%;
-				min-height: 400px;
+				min-height: 374px;
 				display: flex;
 			}
 			@media (max-width: rem(360)) {
@@ -192,6 +192,10 @@
 				padding: 0 0 0 rem(32);
 				align-self: center;
 			}
+			@media (max-width: rem(530)) {
+				align-self: flex-start;
+				padding-top: rem(30);
+			}
 
 			@media (max-width: rem(360)) {
 				width: 100%;
@@ -243,10 +247,37 @@
 
 		.button {
 			margin-top: 38px;
+			position: absolute;
+			bottom: rem(161);
+			left: rem(62);
+			z-index: 5;
+			@media (max-width: rem(1440)) {
+				left: rem(35);
+				bottom: rem(155);
+			}
+
+			@media (max-width: rem(1300)) {
+				bottom: 20%;
+			}
+			@media (max-width: rem(1097)) {
+				bottom: 15%;
+			}
+			@media (max-width: rem(530)) {
+				bottom: 25%;
+			}
+			@media (max-width: rem(360)) {
+				padding: rem(5) rem(15);
+				font-weight: 700;
+				font-size: 14px;
+				line-height: 129%;
+				bottom: 15%;
+				left: 4%;
+			}
 		}
 	}
 
 	&__bn {
+		display: flex;
 		height: 48%;
 		width: 100%;
 		position: relative;

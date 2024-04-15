@@ -113,6 +113,7 @@ body {
 	[class*='__container'] {
 		@if ($maxWidthContainer>0) {
 			max-width: rem($containerWidth);
+			width: 100%;
 			margin: 0 auto;
 		}
 		@if ($containerPadding>0) {

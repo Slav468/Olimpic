@@ -1,13 +1,5 @@
 .foto {
 	&.section {
-		margin-top: 45px;
-		@media (max-width: rem(1440)) {
-			margin-top: 64px;
-		}
-		@media (max-width: rem(360)) {
-			margin: 0;
-			padding: 0;
-		}
 	}
 	&__content {
 		position: relative;
@@ -72,13 +64,13 @@
 	}
 }
 
-.foto.section {
-	margin-bottom: 0;
-	@media (max-width: rem(1300)) {
-		margin-top: rem(40);
-	}
-	@media (max-width: rem(991)) {
-		margin-top: rem(30);
-		margin-bottom: rem(30);
-	}
-}
+// .foto.section {
+// 	margin-bottom: 0;
+// 	@media (max-width: rem(1300)) {
+// 		margin-top: rem(40);
+// 	}
+// 	@media (max-width: rem(991)) {
+// 		margin-top: rem(30);
+// 		margin-bottom: rem(30);
+// 	}
+// }

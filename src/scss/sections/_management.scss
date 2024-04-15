@@ -1,13 +1,13 @@
 .management {
 	&.section {
-		margin-top: rem(77);
-		@media (max-width: rem(1440)) {
-			margin-top: rem(60);
-		}
-		@media (max-width: rem(991)) {
-			margin-top: rem(30);
-			margin-bottom: rem(30);
-		}
+		// margin-top: rem(77);
+		// @media (max-width: rem(1440)) {
+		// 	margin-top: rem(60);
+		// }
+		// @media (max-width: rem(991)) {
+		// 	margin-top: rem(30);
+		// 	margin-bottom: rem(30);
+		// }
 	}
 
 	&__container {
@@ -97,7 +97,7 @@
 	}
 
 	&__blog {
-		margin-top: 35px;
+		width: 100%;
 
 		&__container {
 			@media (max-width: $w_mob_tbl) {
@@ -107,9 +107,9 @@
 
 		.rw {
 			@media (max-width: $w_mob_tbl) {
-				padding-bottom: 10px;
 				overflow: auto;
 				flex-wrap: inherit;
+				padding: 0;
 
 				&::-webkit-scrollbar {
 					width: 0;

@@ -88,10 +88,11 @@
 				display: none;
 
 				.opn & {
-					display: block;
+					display: flex;
+					flex-direction: column;
 				}
 
-				width: 100%;
+				width: 95%;
 				padding: 15px;
 
 				position: absolute;
@@ -122,7 +123,7 @@
 		&-tit {
 			display: none;
 			padding: 10px 40px 10px 20px;
-			font-size: 16px;
+			font-size: 14px;
 			font-weight: 600;
 
 			position: relative;
@@ -130,6 +131,8 @@
 
 			border: 2px solid var(--color-btn);
 			border-radius: var(--radius8);
+
+			cursor: pointer;
 
 			&:after {
 				content: '';

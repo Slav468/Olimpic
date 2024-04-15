@@ -2,8 +2,12 @@
 	padding: rem(60) 0;
 	background: var(--color-bg);
 
+	&.section {
+		margin: 0 !important;
+	}
+
 	@media (max-width: rem(991)) {
-		padding: 26px 0 45px 0;
+		padding: rem(30) 0;
 	}
 	&__container {
 		@media (max-width: rem(991)) {
@@ -49,8 +53,12 @@
 		gap: rem(15);
 		& p {
 			text-align: center;
+			height: rem(62);
+			overflow: hidden;
+			text-overflow: ellipsis;
 			@media (max-width: rem(1300)) {
 				font-size: rem(15);
+				height: rem(58);
 			}
 			@media (max-width: rem(991)) {
 				font-size: rem(14);
@@ -73,7 +81,9 @@
 
 	&__tx {
 		margin-top: 0;
-		height: rem(50);
+		height: rem(47);
+		overflow: hidden;
+		text-overflow: ellipsis;
 
 		font-weight: 600;
 		font-size: var(--font18);
@@ -90,7 +100,4 @@
 			font-size: rem(15);
 		}
 	}
-}
-.adv.section {
-	margin: 0;
 }

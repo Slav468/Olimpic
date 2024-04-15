@@ -12,6 +12,7 @@
 		justify-content: space-between;
 
 		padding-top: 50px;
+		padding-bottom: rem(20);
 
 		box-sizing: border-box;
 		@media (max-width: rem(1440)) {
@@ -26,6 +27,10 @@
 			flex-direction: column;
 			gap: rem(40);
 			align-items: center;
+		}
+		@media (max-width: rem(450)) {
+			padding-top: rem(0);
+			gap: rem(30);
 		}
 
 		&-left {
@@ -50,9 +55,10 @@
 
 		&-right {
 			width: 25%;
+			position: relative;
 
 			@media (max-width: $w_mob_tbl) {
-				width: 30%;
+				width: 36%;
 				margin: 0;
 				display: flex;
 				flex-direction: column;
@@ -65,10 +71,31 @@
 				// align-self: center;
 			}
 
+			@media (max-width: rem(710)) {
+				&::before {
+					content: '';
+					display: flex;
+					position: absolute;
+					top: rem(-15);
+					left: 50%;
+					transform: translateX(-50%);
+					width: 100%;
+					height: rem(1);
+					background-color: #fff;
+				}
+			}
+
 			.button {
 				margin-top: 15px;
 				@media (max-width: rem(991)) {
 					margin: 0;
+					max-width: 200px;
+				}
+				@media (max-width: rem(710)) {
+					order: -2;
+					align-self: center;
+					margin-top: rem(15);
+					margin-bottom: rem(15);
 				}
 			}
 		}
@@ -210,6 +237,7 @@
 
 		@media (max-width: rem(991)) {
 			margin: 0;
+			display: none;
 		}
 	}
 
@@ -306,6 +334,22 @@
 			// 		transform: rotate(180deg);
 			// 	}
 			// }
+
+			@media (max-width: rem(710)) {
+				order: -1;
+			}
+		}
+
+		&_email {
+			position: relative;
+			display: flex;
+			align-items: center;
+			width: fit-content;
+			cursor: pointer;
+
+			&:before {
+				background-image: url('@img/svg/email.svg');
+			}
 		}
 
 		&-tp {
@@ -350,6 +394,12 @@
 				height: rem(10);
 				transform: rotate(90deg);
 			}
+		}
+
+		&-email {
+			font-size: var(--font14);
+			font-weight: 600;
+			color: var(--c-white) !important;
 		}
 
 		&-drop {
@@ -515,6 +565,9 @@
 		}
 		@media (max-width: rem(798)) {
 			// align-self: center;
+		}
+		@media (max-width: rem(450)) {
+			padding-bottom: rem(15);
 		}
 	}
 

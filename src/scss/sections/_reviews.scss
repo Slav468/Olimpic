@@ -290,9 +290,9 @@
 }
 
 .reviews-main {
-	&.section {
-		margin-top: rem(75);
-	}
+	// &.section {
+	// 	margin-top: rem(75);
+	// }
 
 	&__wrapper {
 		display: flex;
@@ -334,6 +334,7 @@
 		min-width: rem(500);
 		width: 100%;
 		padding: 56px;
+		margin-bottom: 10px;
 
 		display: flex;
 		flex-direction: column;

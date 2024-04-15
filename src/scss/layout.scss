@@ -18,10 +18,20 @@ footer {
 }
 
 .section {
-	margin-top: 50px;
-	margin-bottom: 50px;
-	
+	margin-top: 60px;
+	margin-bottom: 60px;
+
+	@media (max-width: rem(1440)) {
+		margin-top: 50px;
+		margin-bottom: 50px;
+	}
+
 	@media (max-width: $w_mob_tbl) {
+		margin-top: 40px;
+		margin-bottom: 40px;
+	}
+
+	@media (max-width: rem(360)) {
 		margin-top: 30px;
 		margin-bottom: 30px;
 	}

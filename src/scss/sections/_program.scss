@@ -17,15 +17,18 @@
 
 		&_second {
 			align-items: center;
+			width: 100%;
 			& .program__content {
 				align-self: center;
+				width: 100%;
 			}
 
 			& .program__btn {
+				width: 100%;
 				display: flex;
 				align-items: flex-start;
 				@media (max-width: rem(768)) {
-					flex-direction: column;
+					flex-wrap: wrap;
 				}
 				& .button {
 					margin: 0;
