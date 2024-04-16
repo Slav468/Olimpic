@@ -64,8 +64,8 @@ $(document).ready(function () {
 		$(this).toggleClass('opn');
 	});
 
-	$('.menu__tt').on('click', function () {
-		$(this).parent().toggleClass('active');
+	$('.menu__tt, .submenu__tt').on('click', function () {
+		$(this).parent().parent().toggleClass('active');
 	});
 
 	$('.header__info-item_cont').on('click', function () {

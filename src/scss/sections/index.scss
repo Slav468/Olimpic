@@ -19,6 +19,10 @@
 @import '_footer';
 @import '_dialogs';
 
+// Some Pages
+@import '../pages/all-pages';
+
+
 // @import '_footer-current';
 // @import '_trainer';
 // @import '_trainer-card';
@@ -31,14 +35,13 @@
 // @import '_hall-universal';
 // @import '_vacancies';
 // @import '_contacts';
-
 // @import '_corporate';
 // @import '_schedule';
 // @import '_club';
 // @import '_club-current';
 // @import '_club-card';
 // @import '_club-details';
-// @import '_services';
+
 // @import '_admin';
 // @import '_description-current';
 // @import '_insta-current';
@@ -48,6 +51,7 @@
 // @import '_header-current';
 
 // Olimpic 2
+
 // @import '_banner-main-current';
 @import '_adv-current';
 
@@ -64,3 +68,4 @@
 // General Scss
 @import '_mobile-menu';
 @import '_button-link';
+@import '_aside-menu';

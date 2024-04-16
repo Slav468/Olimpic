@@ -486,7 +486,7 @@
 	}
 
 	&-bottom {
-		padding: 20px 0;
+		padding: 15px 0;
 
 		box-sizing: border-box;
 		background: var(--color-text);
@@ -781,8 +781,19 @@
 	}
 
 	&__user {
-		@media (max-width: rem(1300)) {
+		&:hover {
+			& svg {
+				& path {
+					transition: all 0.5s ease;
+					fill: var(--color-btn) !important;
+				}
+			}
+		}
+		@media (max-width: rem(1440)) {
 			max-width: rem(22);
+			& svg {
+				width: 100%;
+			}
 		}
 	}
 
