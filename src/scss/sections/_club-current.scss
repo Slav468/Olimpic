@@ -21,7 +21,9 @@
 	}
 
 	&__inner {
-		@include adaptiveValue('padding-top', 60, 30);
+		display: flex;
+		flex-direction: column;
+		gap: rem(30);
 		& + .club__card {
 			margin-top: 65px;
 
@@ -41,6 +43,7 @@
 		margin-bottom: 23px;
 
 		img {
+			width: 100%;
 			border-radius: var(--radius8);
 		}
 	}
@@ -49,10 +52,10 @@
 		position: relative;
 
 		@media (max-width: $w_mob_tbl) {
-			.swiper-button-next,
-			.swiper-button-prev {
-				display: none;
-			}
+			// .swiper-button-next,
+			// .swiper-button-prev {
+			// 	display: none;
+			// }
 		}
 	}
 
@@ -61,8 +64,6 @@
 	}
 
 	&__slider {
-		overflow: hidden;
-
 		&-item {
 			height: 100%;
 			display: flex;
@@ -73,6 +74,7 @@
 			img {
 				border-radius: 8px;
 				box-shadow: 0 4px 10px 0 $shadow;
+				width: 100%;
 			}
 		}
 
@@ -86,12 +88,34 @@
 			margin-top: 5px;
 			align-self: flex-start;
 			font-weight: 600;
-			@include adaptiveValue('font-size', 18, 16);
+			font-size: var(--font20);
 			color: var(--color-text);
+			padding-left: rem(16);
 
 			@media (max-width: $w_tab) {
 				font-size: var(--font16);
 			}
 		}
+	}
+
+	& .js-club-slider-prev,
+	.js-club-slider-next {
+		&:hover {
+			& svg {
+				& path {
+					fill: none;
+				}
+			}
+		}
+	}
+
+	& .js-club-slider-prev {
+		transform: rotate(180deg);
+	}
+	& .js-club-slider-next {
+		transform: rotate(0deg);
+	}
+	& .button-card {
+		align-self: center;
 	}
 }

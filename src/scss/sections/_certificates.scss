@@ -1,6 +1,10 @@
 .certificates {
 	padding-top: 0;
 
+	&__slider {
+		position: relative;
+	}
+
 	.cl-4 {
 		margin-bottom: 20px;
 	}
@@ -26,7 +30,7 @@
 			font-weight: 500;
 			padding-left: rem(8);
 			padding-bottom: rem(12);
-			max-height: 65px;
+			height: 65px;
 			overflow: hidden;
 			text-overflow: ellipsis;
 			@media (max-width: rem(1300)) {
@@ -60,6 +64,7 @@
 		// 	margin-bottom: rem(30);
 		// }
 	}
+
 	.rw {
 		gap: percent(10, 1700);
 		width: 100%;

@@ -3,8 +3,13 @@
 
 	&__inner {
 		padding-right: 40px;
+		width: 100%;
 
 		box-sizing: border-box;
+
+		@media (max-width: rem(1200)) {
+			padding-right: 20px;
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			padding-right: 0;
@@ -12,11 +17,20 @@
 		}
 
 		.cl-3 {
-			margin-bottom: 20px;
+			padding: 0;
+			width: calc((100% - 32px) / 3);
+			@media (max-width: rem(798)) {
+				min-width: rem(288);
+			}
 		}
 
 		.rw {
-			margin-bottom: -20px;
+			flex-wrap: wrap;
+			@media (max-width: rem(798)) {
+				flex-wrap: nowrap;
+				// width: 100%;
+				overflow: auto;
+			}
 		}
 	}
 
@@ -132,14 +146,14 @@
 	}
 
 	&__menu {
-		width: 410px;
+		width: 305px;
 
 		flex-shrink: 0;
 		border: 1px solid var(--color-border2);
 		border-radius: var(--radius8);
 
 		@media (max-width: $w_tab) {
-			width: 220px;
+			width: 205px;
 		}
 
 		@media (max-width: $w_mob_tbl) {
@@ -209,14 +223,18 @@
 	}
 
 	&__article {
+		padding-bottom: rem(60);
 		&-img {
 			width: 100%;
 
 			border-radius: var(--radius8);
+			& img {
+				width: 100%;
+			}
 		}
 
 		&-info {
-			margin-top: 5px;
+			padding-top: rem(20);
 			display: flex;
 			align-items: center;
 		}
@@ -262,5 +280,13 @@
 				}
 			}
 		}
+	}
+
+	& .button-center {
+		margin-top: rem(30);
+	}
+
+	& .tab_content {
+		padding-bottom: rem(50);
 	}
 }

@@ -10,6 +10,9 @@
 		}
 	}
 
+	.bread {
+	}
+
 	.card__row {
 		flex-wrap: wrap;
 		justify-content: flex-start;
@@ -25,15 +28,52 @@
 		}
 	}
 
+	.main__inner {
+		gap: rem(30);
+	}
+
+	.main__menu {
+		@media (max-width: rem(1300)) {
+			min-width: 285px;
+		}
+
+		& .menu {
+			width: 100%;
+		}
+	}
+
+	.main__content {
+		@media (max-width: rem(360)) {
+			padding-bottom: rem(50);
+		}
+	}
+
 	.card__cell {
 		width: calc((100% - 40px) / 3);
+		max-width: rem(410);
 		margin: 0;
-		@media (max-width: rem(1200)) {
-			width: calc((100% - 32px) / 3);
+		@media (max-width: rem(1440)) {
+			width: calc((100% - 60px) / 3);
+		}
+		@media (max-width: rem(1300)) {
+			width: calc((100% - 40px) / 3);
 		}
 		@media (max-width: rem(991)) {
 			width: rem(288);
 			margin-bottom: rem(10);
+		}
+		@media (max-width: rem(360)) {
+			min-width: rem(330);
+			width: rem(288);
+			max-width: none;
+		}
+	}
+
+	.text__main {
+		@media (max-width: rem(360)) {
+			font-weight: 400;
+			font-size: var(--font12);
+			line-height: 150%;
 		}
 	}
 }

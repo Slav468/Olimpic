@@ -12,12 +12,28 @@
 		justify-content: center;
 	}
 
+	&-slider {
+		&__container {
+			@media (max-width: rem(698)) {
+				padding: 0;
+			}
+		}
+	}
+
 	&__swiper-wrap {
+		padding-bottom: rem(80);
+		margin: 0 auto;
+		position: relative;
+		width: 76%;
 		display: flex;
 		align-items: center;
 		justify-content: center;
 		@media (max-width: rem(798)) {
 			padding: rem(20) 0 rem(35) 0;
+		}
+		@media (max-width: rem(698)) {
+			width: 100%;
+			padding: 0;
 		}
 	}
 
@@ -31,12 +47,15 @@
 		border-radius: rem(8);
 		display: flex;
 		overflow: hidden;
+		@media (max-width: rem(698)) {
+			border-radius: initial;
+		}
 
 		&-prev {
 			position: absolute;
 			top: 50%;
 			transform: translateY(-50%);
-			left: rem(100);
+			left: rem(8);
 			width: 3.25rem;
 			background: rgba(146, 146, 146, 0.2) !important;
 			z-index: 20;
@@ -52,13 +71,16 @@
 			@media (max-width: rem(550)) {
 				left: rem(10);
 			}
+			@media (max-width: rem(698)) {
+				display: none;
+			}
 		}
 
 		&-next {
 			position: absolute;
 			top: 50%;
 			transform: translateY(-50%);
-			right: rem(100);
+			right: rem(8);
 			width: 3.25rem;
 			background: rgba(146, 146, 146, 0.2) !important;
 			z-index: 20;
@@ -71,21 +93,31 @@
 			@media (max-width: rem(550)) {
 				right: rem(10);
 			}
+			@media (max-width: rem(698)) {
+				display: none;
+			}
 		}
 		&-pagination {
 			position: absolute;
-			bottom: rem(-40);
+			bottom: rem(0);
 			left: 50%;
 			transform: translateX(-50%);
 			z-index: 5;
 
+			@media (max-width: rem(698)) {
+				bottom: rem(10);
+			}
+
 			.swiper-pagination-bullet {
 				width: 10px;
 				height: 10px;
-				margin: 0 5px !important;
 				border-radius: 100px;
 				opacity: 0.7;
 				background: var(--pagination);
+				@media (max-width: rem(698)) {
+					width: rem(5);
+					height: rem(5);
+				}
 
 				&-active {
 					background: var(--color-bul);
@@ -114,6 +146,7 @@
 		flex-direction: column;
 		max-width: rem(1300);
 		width: 100%;
+		margin: 0 auto;
 		// padding: rem(50) !important;
 	}
 	&__tabs {
@@ -156,6 +189,9 @@
 			justify-content: center;
 			gap: 0;
 		}
+		@media (max-width: rem(674)) {
+			gap: rem(30);
+		}
 	}
 
 	&__details-wrap {
@@ -169,6 +205,11 @@
 			justify-content: center;
 			padding-top: rem(30);
 			padding-bottom: rem(30);
+		}
+
+		@media (max-width: rem(674)) {
+			padding: 0;
+			gap: rem(30);
 		}
 
 		&:first-child {
@@ -187,11 +228,16 @@
 
 	&__details-img {
 		display: flex;
-		width: rem(100);
+		width: rem(55);
+		@media (max-width: rem(674)) {
+			display: none;
+		}
 	}
 
 	&__img {
 		width: 100%;
+		width: rem(55);
+		min-width: rem(55);
 	}
 
 	&__text {

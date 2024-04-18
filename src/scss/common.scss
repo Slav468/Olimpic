@@ -45,6 +45,9 @@ h1,
 	@media (max-width: $w_mob_tbl) {
 		font-size: var(--font24);
 	}
+	@media (max-width: rem(360)) {
+		font-size: var(--font20);
+	}
 }
 
 h2,

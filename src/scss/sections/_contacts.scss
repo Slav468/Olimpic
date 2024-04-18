@@ -4,13 +4,16 @@
 
 	&__inner {
 		padding-bottom: rem(70);
+		@media (max-width: rem(1440)) {
+			padding-bottom: rem(45);
+		}
 	}
 
-	color: var(--color-text2);
 	&-wrap {
 		display: flex;
+		flex-direction: column;
 		flex-wrap: wrap;
-		gap: rem(230);
+		gap: rem(40);
 		@media (max-width: rem(1350)) {
 			gap: rem(50);
 		}
@@ -19,6 +22,19 @@
 	&__group {
 		display: flex;
 		flex-direction: column;
+		width: 100%;
+	}
+
+	&-item {
+		display: flex;
+		flex-direction: column;
+		gap: rem(20);
+		max-width: rem(368);
+
+		@media (max-width: $w_mob_tbl) {
+			min-width: rem(320);
+			margin-bottom: rem(10);
+		}
 	}
 
 	&__info {
@@ -26,12 +42,16 @@
 		flex-direction: column;
 
 		&-list {
-			padding: 0 15px;
-
+			display: flex;
+			flex-wrap: wrap;
+			gap: rem(70);
 			box-sizing: border-box;
 
 			@media (max-width: $w_mob_tbl) {
 				width: 100%;
+				gap: rem(16);
+				flex-wrap: nowrap;
+				overflow: auto;
 
 				& + .contacts__info-list {
 					margin-top: 20px;
@@ -64,6 +84,9 @@
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
 			}
+			@media (max-width: rem(360)) {
+				font-size: var(--font12);
+			}
 		}
 
 		&-item {
@@ -88,8 +111,12 @@
 				}
 			}
 
-			& + .contacts__info-item {
-				margin-top: 20px;
+			& span,
+			& a {
+				font-size: var(--font18);
+				@media (max-width: rem(1440)) {
+					font-size: var(--font16);
+				}
 			}
 		}
 	}

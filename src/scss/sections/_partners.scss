@@ -30,21 +30,12 @@
 
 	&__holder {
 		position: relative;
-
-		@media (max-width: $w_mob_tbl) {
-			.swiper-button-next,
-			.swiper-button-prev {
-				display: none;
-			}
-		}
 	}
 
 	&__wrapper {
 		width: 100%;
 		display: flex;
 		justify-content: space-between;
-		gap: rem(60);
-		overflow-x: auto;
 	}
 
 	&__slide {
@@ -52,7 +43,7 @@
 		display: flex;
 		align-items: center;
 		justify-content: center;
-		margin-bottom: rem(10);
+		width: rem(150);
 
 		&::after {
 			content: '';
@@ -72,38 +63,38 @@
 
 	&__slider {
 		position: relative;
-		overflow: hidden;
+		// overflow: hidden;
 
-		& .swiper-wrapper {
-			display: flex;
-			align-items: center;
-			& .swiper-slide {
-				display: flex;
-				align-items: center;
-				justify-content: center;
+		// & .swiper-wrapper {
+		// 	display: flex;
+		// 	align-items: center;
+		// 	& .swiper-slide {
+		// 		display: flex;
+		// 		align-items: center;
+		// 		justify-content: center;
 
-				&:after {
-					content: '';
-					width: 1px;
-					height: 47px;
-					display: block;
+		// 		&:after {
+		// 			content: '';
+		// 			width: 1px;
+		// 			height: 47px;
+		// 			display: block;
 
-					position: absolute;
-					right: 0;
-					top: 0;
-					bottom: 0;
-					margin: auto;
+		// 			position: absolute;
+		// 			right: 0;
+		// 			top: 0;
+		// 			bottom: 0;
+		// 			margin: auto;
 
-					background: var(--color-border2);
-				}
-			}
-		}
+		// 			background: var(--color-border2);
+		// 		}
+		// 	}
+		// }
 
-		@media (max-width: $w_mob_tbl) {
-			.swiper-slide {
-				width: 130px;
-			}
-		}
+		// @media (max-width: $w_mob_tbl) {
+		// 	.swiper-slide {
+		// 		width: 130px;
+		// 	}
+		// }
 
 		&-item {
 			position: relative;

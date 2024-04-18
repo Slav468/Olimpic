@@ -13,15 +13,10 @@
 		}
 
 		@media (max-width: $w_mob_tbl) {
-			.swiper-button-next,
-			.swiper-button-prev {
-				display: none !important;
-			}
 		}
 	}
 
 	&__slider {
-		overflow: hidden;
 		@media (max-width: rem(1440)) {
 			.swiper-slide {
 				height: rem(215);
@@ -62,15 +57,29 @@
 			}
 		}
 	}
-}
 
-// .foto.section {
-// 	margin-bottom: 0;
-// 	@media (max-width: rem(1300)) {
-// 		margin-top: rem(40);
-// 	}
-// 	@media (max-width: rem(991)) {
-// 		margin-top: rem(30);
-// 		margin-bottom: rem(30);
-// 	}
-// }
+	& .js-foto-next,
+	.js-foto-prev {
+		width: rem(52);
+		height: rem(52);
+		background-color: #dadada;
+		&:hover {
+			& svg {
+				& path {
+					fill: none;
+				}
+			}
+		}
+
+		@media (max-width: rem(859)) {
+			display: none;
+		}
+	}
+
+	& .js-foto-prev {
+		transform: rotate(180deg);
+	}
+	& .js-foto-next {
+		transform: rotate(0);
+	}
+}

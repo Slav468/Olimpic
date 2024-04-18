@@ -25,6 +25,9 @@
 		&.active {
 			& .menu__wrap {
 				background: var(--color-btn);
+			}
+
+			& .menu__link {
 				color: var(--c-white);
 			}
 		}
@@ -38,13 +41,18 @@
 		color: var(--color-text);
 		font-size: var(--font14);
 
-		.active & {
+		&.active {
 			color: var(--color-white);
 			background: var(--color-hov-bg);
 		}
 
 		& + .menu__link {
 			border-top: 1px solid var(--color-border2);
+		}
+
+		&:hover {
+			color: var(--color-white);
+			background: var(--color-hov-bg);
 		}
 	}
 

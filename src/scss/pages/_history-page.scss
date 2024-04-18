@@ -1,0 +1,96 @@
+.history-page {
+	& .main__content {
+		overflow: hidden;
+		gap: rem(50);
+	}
+	& .js-history-slider {
+		width: 75%;
+		overflow: hidden;
+		padding-bottom: rem(40);
+
+		@media (max-width: rem(1440)) {
+			width: 85%;
+		}
+		@media (max-width: rem(868)) {
+			width: 100%;
+			padding: 0;
+		}
+	}
+
+	&__slider-wrapper {
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		position: relative;
+	}
+
+	& .js-history-pagination {
+		position: absolute;
+		bottom: 0;
+		left: 50%;
+		transform: translateX(-50%);
+		z-index: 5;
+		@media (max-width: rem(868)) {
+			bottom: rem(15);
+		}
+		@media (max-width: rem(568)) {
+			& .swiper-pagination-bullet {
+				width: rem(5);
+				height: rem(5);
+			}
+			bottom: rem(5);
+		}
+	}
+
+	& .text {
+		width: 100%;
+	}
+
+	& .js-history-next,
+	.js-history-prev {
+		display: flex;
+		background-color: rgba(0, 0, 0, 0.15);
+		z-index: 5;
+		position: absolute;
+		top: calc(50% - 20px);
+		@media (max-width: rem(568)) {
+			display: none;
+		}
+
+		& svg {
+			& path {
+				stroke: var(--color-bul);
+			}
+		}
+
+		&:hover {
+			& svg {
+				& path {
+					fill: none;
+				}
+			}
+		}
+	}
+
+	& .js-history-next {
+		transform: rotate(0deg);
+		right: 50px;
+		@media (max-width: rem(1440)) {
+			right: rem(10);
+		}
+		@media (max-width: rem(1300)) {
+			right: rem(5);
+		}
+	}
+	& .js-history-prev {
+		transform: rotate(180deg);
+		left: 50px;
+		@media (max-width: rem(1440)) {
+			left: rem(10);
+		}
+		@media (max-width: rem(1300)) {
+			left: rem(5);
+		}
+	}
+}

@@ -40,6 +40,7 @@
 		top: 0;
 		left: 0;
 		z-index: 2;
+		margin: 0 0 45px !important;
 		& .bread {
 			margin: 0;
 			margin-top: rem(10);
@@ -144,6 +145,12 @@
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font24);
 			}
+			@media (max-width: rem(360)) {
+				font-weight: 700;
+				font-size: var(--font20);
+				line-height: 120%;
+				margin-bottom: rem(10);
+			}
 		}
 
 		@media (max-width: rem(1440)) {
@@ -155,6 +162,9 @@
 		}
 		@media (max-width: rem(450)) {
 			padding: rem(30) 0;
+		}
+		@media (max-width: rem(360)) {
+			padding: rem(20) 0;
 		}
 	}
 
@@ -177,10 +187,29 @@
 		@media (max-width: rem(1440)) {
 			margin-top: rem(45);
 		}
+
+		@media (max-width: rem(360)) {
+			margin-top: rem(8);
+			font-weight: 600;
+			font-size: var(--font14);
+		}
+
+		& .button-prym {
+			padding: rem(10) rem(25);
+		}
+
+		& .button-wh {
+			padding: rem(10) rem(15);
+		}
+
+		& .button {
+			min-height: rem(35);
+		}
 	}
 }
 
 .services-content {
+	width: 100%;
 	position: relative;
 	z-index: 3;
 	margin-top: -50px;
@@ -197,7 +226,7 @@
 		display: flex;
 		flex-direction: column;
 		gap: rem(40);
-
+		width: 100%;
 		box-sizing: border-box;
 		box-shadow: 0px 0 15px rgba(0, 0, 0, 0.1);
 		background: var(--c-white);
@@ -250,6 +279,12 @@
 			align-items: center;
 			justify-content: center;
 			gap: rem(20);
+		}
+		@media (max-width: rem(360)) {
+			padding: rem(20) rem(0);
+			& .button-bord {
+				padding: rem(12) rem(55);
+			}
 		}
 
 		&-img {
@@ -306,6 +341,10 @@
 
 		@media (max-width: rem(1440)) {
 			gap: rem(25);
+		}
+
+		@media (max-width: rem(991)) {
+			gap: rem(0);
 		}
 
 		.tabs {

@@ -1,72 +1,86 @@
 .corporate {
+	color: var(--color-text2);
 
-  color: var(--color-text2);
+	&__inner {
+		p {
+			font-size: var(--font16);
 
-  &__inner {
-    p {
-      & + p {
-        margin-top: 30px;
-      }
-    }
-  }
+			@media (max-width: rem(1440)) {
+				font-size: var(--font14);
+			}
+			& + p {
+				margin-top: 30px;
+			}
+		}
+	}
 
-  &__banner {
-    margin-bottom: 23px;
+	&__banner {
+		margin-bottom: 23px;
 
-    img {
-      border-radius: var(--radius8);
-    }
-  }
+		img {
+			border-radius: var(--radius8);
+			@media (max-width: rem(360)) {
+				border-radius: 0;
+				min-height: 151px;
+			}
+		}
+	}
+	&-banner__container {
+		@media (max-width: rem(360)) {
+			padding: 0;
+			border-radius: 0;
+		}
+	}
 
-  &__form {
-    margin: 50px 0;
-    padding: 60px 0;
-    position: relative;
-    overflow: hidden;
-    border-radius: var(--radius8);
+	&__form {
+		margin-top: rem(50);
+		margin-bottom: 0;
+		padding: 60px 0;
+		position: relative;
+		overflow: hidden;
 
-    &-bg {
-      width: 100%;
-      height: 100%;
+		&-bg {
+			width: 100%;
+			height: 100%;
 
-      position: absolute;
-      top: 0;
-      left: 0;
-      z-index: 1;
+			position: absolute;
+			top: 0;
+			left: 0;
+			z-index: 1;
 
-      img {
-        width: 100%;
-        height: 100%;
+			img {
+				width: 100%;
+				height: 100%;
 
-        object-fit: cover;
-      }
-    }
+				object-fit: cover;
+			}
+		}
 
-    .form {
-      padding: 37px 20px;
-      max-width: 700px;
-      width: 100%;
-      margin: auto;
+		.form {
+			padding: 37px 20px;
+			max-width: 700px;
+			width: 100%;
+			margin: auto;
 
-      position: relative;
-      z-index: 3;
+			position: relative;
+			z-index: 3;
 
-      background: var(--c-white);
-      border-radius: var(--radius8);
+			background: var(--c-white);
+			border-radius: var(--radius8);
 
-      &__cell {
-        max-width: 500px;
-        margin-left: auto;
-        margin-right: auto;
+			&__cell {
+				max-width: 500px;
+				margin-left: auto;
+				margin-right: auto;
 
-        &-check {
-          display: table;
-        }
+				&-check {
+					display: table;
+				}
 
-        &:last-of-type {
-          text-align: center;
-        }
-      }
-    }
-  }
+				&:last-of-type {
+					text-align: center;
+				}
+			}
+		}
+	}
 }

@@ -10,12 +10,10 @@
 	}
 
 	&__container {
-		@media (max-width: rem(991)) {
-			padding-right: 0;
-		}
 	}
 	&__inner {
 		// gap: rem(30);
+		width: 100%;
 	}
 
 	&__row {
@@ -23,9 +21,7 @@
 		justify-content: space-between;
 
 		@media (max-width: rem(991)) {
-			overflow-x: scroll;
 			width: 100%;
-			gap: rem(16);
 		}
 	}
 
@@ -34,13 +30,17 @@
 		height: auto;
 		min-height: 100%;
 		aspect-ratio: 415 / 485;
-		margin-bottom: 10px;
 
 		@media (max-width: rem(991)) {
 			width: 288px;
 			height: 338px;
 			aspect-ratio: 288 / 338;
 		}
+	}
+
+	&__pagination {
+		left: 50%;
+		transform: translate(-50%);
 	}
 
 	&__item {
@@ -111,7 +111,7 @@
 	}
 
 	&__bottom {
-		width: 100%;
+		width: 75%;
 		padding-right: 15px;
 
 		box-sizing: border-box;

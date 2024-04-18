@@ -1,12 +1,5 @@
 .directions {
 	&.section {
-		// margin-top: rem(0);
-		// @media (max-width: rem(1440)) {
-		// 	margin-top: rem(10);
-		// }
-		// @media (max-width: rem(1200)) {
-		// 	margin-top: rem(0);
-		// }
 	}
 
 	&__container {
@@ -16,12 +9,14 @@
 	}
 
 	&__inner {
-		// display: flex;
-		// flex-direction: column;
-		// gap: rem(30);
-
 		& .title-main {
 			margin: 0;
+		}
+
+		& .button-center.mob {
+			@media (max-width: $w_mob_tbl) {
+				margin-top: rem(30);
+			}
 		}
 	}
 	&__holder {
@@ -35,11 +30,6 @@
 		}
 
 		@media (max-width: $w_mob_tbl) {
-			.swiper-button-prev,
-			.swiper-button-next {
-				display: none !important;
-			}
-
 			.swiper-slide {
 				width: 284px;
 			}
@@ -48,10 +38,8 @@
 
 	&__slider {
 		position: relative;
-		overflow: hidden;
 
 		&-item {
-			// width: percent(405, 1700);
 			height: auto;
 			min-height: 100%;
 			aspect-ratio: 415 / 485;
@@ -59,6 +47,10 @@
 				aspect-ratio: 288 / 338;
 			}
 		}
+	}
+
+	&__pagination {
+		display: flex;
 	}
 
 	&-item {

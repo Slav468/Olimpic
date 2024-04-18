@@ -98,6 +98,7 @@
 
 	&__blog {
 		width: 100%;
+		position: relative;
 
 		&__container {
 			@media (max-width: $w_mob_tbl) {
@@ -106,15 +107,6 @@
 		}
 
 		.rw {
-			@media (max-width: $w_mob_tbl) {
-				overflow: auto;
-				flex-wrap: inherit;
-				padding: 0;
-
-				&::-webkit-scrollbar {
-					width: 0;
-				}
-			}
 		}
 
 		.cl-4 {

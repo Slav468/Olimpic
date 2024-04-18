@@ -96,6 +96,7 @@
 			@media (max-width: $w_mob_tbl) {
 				display: block;
 				margin: 0;
+				margin-top: rem(30);
 			}
 		}
 	}
@@ -290,6 +291,13 @@
 .bread {
 	margin: 10px 0 45px;
 
+	@media (max-width: rem(1300)) {
+		margin: 10px 0 40px;
+	}
+	@media (max-width: rem(360)) {
+		margin: 10px 0 15px;
+	}
+
 	& + .main,
 	& + section {
 		margin-top: 0;
@@ -369,8 +377,11 @@
 		width: 100%;
 		display: flex;
 		flex-direction: column;
+		flex-wrap: wrap;
 		box-sizing: border-box;
 		padding-bottom: rem(90);
+
+		// overflow: hidden;
 
 		@media (max-width: $w_mob_tbl) {
 			padding-left: 0;
@@ -459,7 +470,7 @@
 		padding-right: 40px;
 		font-size: var(--font18);
 		font-weight: 600;
-
+		text-align: start;
 		color: var(--color-text);
 		position: relative;
 
@@ -1028,4 +1039,16 @@ img {
 
 .fancybox__container {
 	max-width: none;
+}
+
+[class*='__pagination'] {
+	left: 50%;
+	transform: translate(-50%);
+	bottom: rem(-35);
+}
+
+[class*='__scrollbar'] {
+	width: 100%;
+	height: 2px;
+	bottom: rem(-5);
 }
