@@ -39,6 +39,7 @@ function initSliders() {
 		document.querySelector('.card__swiper') ||
 		document.querySelector('.js-foto-slider') ||
 		document.querySelector('.js-history-slider') ||
+		document.querySelector('.history__slider') ||
 		document.querySelector('.js-directions-slider') ||
 		document.querySelector('.certificates__slider') ||
 		document.querySelector('.partners__slider') ||
@@ -122,7 +123,7 @@ function initSliders() {
 				},
 			},
 		});
-		const historyPageSlider = new Swiper('.js-history-slider', {
+		const historySlider = new Swiper('.history__slider', {
 			modules: [Navigation, Pagination],
 			slidesPerView: 1,
 			spaceBetween: 24,
@@ -135,7 +136,19 @@ function initSliders() {
 				clickable: true,
 			},
 		});
-
+		const historyPageSlider = new Swiper('.js-history-slider', {
+			modules: [Navigation, Pagination],
+			slidesPerView: 1,
+			spaceBetween: 24,
+			navigation: {
+				nextEl: '.js-history-next',
+				prevEl: '.js-history-prev',
+			},
+			pagination: {
+				el: '.js-history-pagination',
+				clickable: true,
+			},
+		});
 		const directionSlider = new Swiper('.js-directions-slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			spaceBetween: 10,
@@ -340,25 +353,29 @@ function initSliders() {
 		});
 
 		const swiper8 = new Swiper('.js-club-slider', {
-			modules: [Navigation, Pagination, FreeMode],
-			spaceBetween: 36,
+			modules: [Navigation, Pagination, Scrollbar, FreeMode],
+			spaceBetween: 16,
 			slidesPerView: 'auto',
 			freeMode: true,
-			navigation: {
-				nextEl: '.js-club-slider-next',
-				prevEl: '.js-club-slider-prev',
+			scrollbar: {
+				el: '.club__scrollbar',
+				hide: true,
 			},
 			breakpoints: {
 				1550: {
+					spaceBetween: 30,
 					slidesPerView: 5,
 				},
 				1200: {
+					spaceBetween: 20,
 					slidesPerView: 4,
 				},
 				991: {
+					spaceBetween: 20,
 					slidesPerView: 3,
 				},
 				630: {
+					spaceBetween: 16,
 					slidesPerView: 3,
 				},
 			},

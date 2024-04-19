@@ -3,6 +3,25 @@
 		overflow: hidden;
 		gap: rem(50);
 	}
+
+	&__banner-image {
+		min-height: rem(170);
+		&_mobile {
+			display: none;
+			@media (max-width: rem(991)) {
+				display: flex;
+				margin-bottom: rem(36);
+				border-radius: 0;
+			}
+		}
+
+		&_desktop {
+			display: flex;
+			@media (max-width: rem(991)) {
+				display: none;
+			}
+		}
+	}
 	& .js-history-slider {
 		width: 75%;
 		overflow: hidden;
@@ -45,6 +64,14 @@
 
 	& .text {
 		width: 100%;
+		& p {
+			@media (max-width: rem(360)) {
+				font-weight: 400;
+				font-size: 12px;
+				line-height: 167%;
+				color: #666;
+			}
+		}
 	}
 
 	& .js-history-next,

@@ -16,6 +16,7 @@
 	.card__row {
 		flex-wrap: wrap;
 		justify-content: flex-start;
+		overflow: auto;
 		gap: rem(20);
 		@media (max-width: rem(1440)) {
 			// justify-content: center;

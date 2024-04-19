@@ -67,6 +67,10 @@
 			font-size: var(--font20);
 			font-weight: 600;
 			color: var(--color-text);
+
+			@media (max-width: rem(360)) {
+				font-size: rem(16);
+			}
 		}
 
 		&-pos {

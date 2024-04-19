@@ -122,7 +122,8 @@
 		background: var(--color-bg);
 
 		@media (max-width: $w_mob_tbl) {
-			display: block;
+			display: flex;
+			flex-direction: column;
 			padding: 20px;
 		}
 
@@ -136,6 +137,18 @@
 				width: 100%;
 				margin-bottom: 15px;
 				padding-right: 0;
+			}
+			@media (max-width: rem(360)) {
+				font-weight: 500;
+				font-size: 16px;
+			}
+		}
+
+		& a {
+			@media (max-width: rem(360)) {
+				font-weight: 500;
+				font-size: 14px;
+				align-self: center;
 			}
 		}
 	}
@@ -158,11 +171,11 @@
 		}
 
 		&-item {
+			display: flex;
+			flex-direction: column;
 			height: 100%;
 			padding: 20px;
-
 			box-sizing: border-box;
-
 			border: 1px solid var(--color-border2);
 			border-radius: var(--radius8);
 			transition: 0.3s;
@@ -170,6 +183,10 @@
 
 		&-top {
 			display: flex;
+			@media (max-width: rem(360)) {
+				align-items: center;
+				gap: rem(25);
+			}
 		}
 
 		&-img {
@@ -209,6 +226,10 @@
 				padding-left: 10px;
 				width: calc(100% - 60px);
 			}
+
+			@media (max-width: rem(360)) {
+				width: auto;
+			}
 		}
 
 		&-name {
@@ -217,18 +238,49 @@
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font16);
 			}
+
+			@media (max-width: rem(360)) {
+				font-weight: 500;
+				font-size: 14px;
+				color: #333;
+			}
+		}
+		&-profession {
+			font-weight: 500;
+			font-size: 14px;
+			color: #666;
+			margin-top: 10px;
+
+			@media (max-width: rem(360)) {
+				font-weight: 500;
+				font-size: 11px;
+				color: #666;
+			}
 		}
 
 		&-tx {
+			align-self: flex-end;
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+			width: calc(100% - 140px);
 			margin-top: 17px;
-
 			position: relative;
-
 			line-height: 20px;
+			@media (max-width: $w_mob_tbl) {
+				width: 100%;
+			}
 
 			.button {
 				margin-top: 25px !important;
 				display: table;
+				@media (max-width: rem(360)) {
+					font-weight: 600;
+					font-size: 12px;
+					line-height: 150%;
+					padding: rem(11) rem(30);
+					display: flex;
+				}
 			}
 		}
 	}

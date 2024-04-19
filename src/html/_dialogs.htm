@@ -154,6 +154,89 @@
 				</form>
 			</div>
 		</div>
+		<div class="popup" id="sign">
+			<div class="popup__nav">
+				<svg
+					class="popup__arrow"
+					width="21"
+					height="16"
+					viewBox="0 0 21 16"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M0.292892 7.29289C-0.0976315 7.68342 -0.0976315 8.31658 0.292892 8.70711L6.65685 15.0711C7.04738 15.4616 7.68054 15.4616 8.07107 15.0711C8.46159 14.6805 8.46159 14.0474 8.07107 13.6569L2.41421 8L8.07107 2.34315C8.46159 1.95262 8.46159 1.31946 8.07107 0.928932C7.68054 0.538408 7.04738 0.538408 6.65685 0.928932L0.292892 7.29289ZM21 7L1 7V9L21 9V7Z"
+						fill="#929292"
+					/>
+				</svg>
+				<svg
+					class="close"
+					width="22"
+					height="22"
+					viewBox="0 0 22 22"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<path
+						d="M5.34766 5.34717L16.6532 16.6527"
+						stroke="#929292"
+						stroke-width="2"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+					<path
+						d="M16.6532 5.34717L5.34766 16.6527"
+						stroke="#929292"
+						stroke-width="2"
+						stroke-miterlimit="10"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+					/>
+				</svg>
+			</div>
+			<div class="popup__inner">
+				<div class="popup__title">Записаться</div>
+
+				<form>
+					<div class="form">
+						<div class="form__cell">
+							<label>Ваше имя*</label>
+							<input type="text" />
+						</div>
+						<div class="form__cell">
+							<label>Телефон*</label>
+							<input type="text" class="js-tel" />
+						</div>
+
+						<div class="form__cell">
+							<label>Выбрать направление*</label>
+							<div class="select">
+								<select>
+									<option value="0">Персональные занятия с тренером</option>
+									<option value="1">Персональные занятия с тренером</option>
+									<option value="2">Персональные занятия с тренером</option>
+								</select>
+							</div>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Записаться
+							</button>
+
+							<div class="form__cell form__cell-check">
+								<input checked type="checkbox" id="checkP2" />
+								<label for="checkP2"
+									>я согласен(а) на
+									<a href="#">обработку персональных данных</a>
+								</label>
+							</div>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
 		<div class="popup" id="call2">
 			<svg
 				class="close"
@@ -285,6 +368,97 @@
 							<textarea></textarea>
 						</div>
 
+						<div class="form__cell form__cell-check">
+							<input type="checkbox" id="checkP3" checked />
+							<label for="checkP3"
+								>я согласен(а) на <a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Отправить
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="popup" id="review">
+			<svg
+				class="close"
+				width="22"
+				height="22"
+				viewBox="0 0 22 22"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
+				<path
+					d="M5.34766 5.34717L16.6532 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+				<path
+					d="M16.6532 5.34717L5.34766 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">Оставить отзыв</div>
+
+				<form>
+					<div class="form">
+						<div class="form__cell">
+							<label for="name">Ваше имя*</label>
+							<input type="text" name="name" id="name" required />
+						</div>
+						<div class="form__cell">
+							<label for="profession">Должность</label>
+							<input type="text" name="profession" id="profession" />
+						</div>
+						<div class="form__cell">
+							<label>Ваша фотография</label>
+							<input type="file" name="photo" id="photo" class="upload" files />
+							<div class="upload__wrapper">
+								<button type="button" class="upload__button">
+									<img src="@img/svg/fileUpload.svg" alt="button image" />
+									<p>Прикрепить файл</p>
+									<span class="upload__name"></span>
+								</button>
+							</div>
+						</div>
+						<div class="form__cell">
+							<label for="email">Ваш e-mail*</label>
+							<input type="email" name="email" id="email" required />
+						</div>
+						<div class="form__cell">
+							<label>Текст сообщения*</label>
+							<textarea
+								rows="5"
+								spellcheck="true"
+								id="textarea"
+								required
+							></textarea>
+						</div>
+						<div class="form__cell">
+							<label>Файл</label>
+							<input type="file" name="file" id="file" class="upload" files />
+							<div class="upload__wrapper">
+								<button type="button" class="upload__button">
+									<img src="@img/svg/fileUpload.svg" alt="button image" />
+									<p>Прикрепить файл</p>
+									<span class="upload__name"></span>
+								</button>
+							</div>
+						</div>
 						<div class="form__cell form__cell-check">
 							<input type="checkbox" id="checkP3" checked />
 							<label for="checkP3"

@@ -164,3 +164,52 @@
 		}
 	}
 }
+
+#sign {
+	& .popup {
+		&__arrow {
+			display: none;
+		}
+	}
+}
+
+#review {
+	& .form {
+		&__cell {
+			& #photo,
+			#file {
+				display: none;
+				width: 0.1px;
+				height: 0.1px;
+				opacity: 0;
+				overflow: hidden;
+				position: absolute;
+				z-index: -1;
+			}
+
+			& .upload {
+				&__wrapper {
+					display: flex;
+					align-items: center;
+					padding: 5px 10px;
+					height: 44px;
+					width: 100%;
+					box-sizing: border-box;
+					border-radius: var(--radius5);
+					border: 1px solid var(--color-border3);
+					background: var(--c-white);
+				}
+
+				&__button {
+					display: flex;
+					align-items: center;
+					gap: rem(10);
+				}
+			}
+
+			& #textarea {
+				resize: none;
+			}
+		}
+	}
+}

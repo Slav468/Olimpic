@@ -146,102 +146,6 @@ Fancybox.bind('[data-fancybox]', {
 	// Your custom options
 });
 
-// const menu = document.querySelector('.mobile-menu');
-// const body = document.querySelector('body');
-// let openMenu = false;
-
-// function openMobileMenu(toggle) {
-// 	const menuButton = document.querySelector(toggle);
-
-// 	menuButton.addEventListener('click', () => {
-// 		menu.classList.add('mobile-menu__open');
-// 		body.classList.add('lock');
-// 		openMenu = !openMenu;
-// 	});
-// }
-
-// openMobileMenu('.menu-toggle');
-
-// function closeMobileMenu(selector) {
-// 	const mobileClose = document.querySelector(selector);
-// 	mobileClose.addEventListener('click', () => {
-// 		menu.classList.remove('mobile-menu__open');
-// 		body.classList.remove('lock');
-// 	});
-
-// 	const mobileArrowTo = document.querySelectorAll('.mobile-menu__list-img');
-
-// 	mobileArrowTo.forEach(item => {
-// 		item.addEventListener('click', e => {
-// 			const currentElementId = e.currentTarget.id;
-// 			const currentElement = document.querySelector(`.${currentElementId}`);
-// 			const generalMenu = document.querySelector('.general-menu');
-// 			currentElement.style.display = 'flex';
-// 			currentElement.style.opacity = '1';
-// 			generalMenu.style.opacity = `0`;
-
-// 			const arrow = currentElement.querySelector('#arrow');
-// 			arrow.addEventListener('click', () => {
-// 				currentElement.style.opacity = `1`;
-// 				currentElement.style.display = 'none';
-// 				generalMenu.style.opacity = `1`;
-// 			});
-
-// 			const close = currentElement.querySelector('#close');
-// 			close.addEventListener('click', () => {
-// 				currentElement.style.opacity = `0`;
-// 				currentElement.style.display = 'none';
-// 				generalMenu.style.opacity = `1`;
-// 				menu.classList.remove('mobile-menu__open');
-// 				body.classList.remove('lock');
-// 				openMenu = !openMenu;
-// 			});
-// 		});
-// 	});
-// }
-
-// closeMobileMenu('.mobile-menu__close');
-
-// const btnClubChoose = document.querySelector('.mobile-menu__menu-gym');
-// btnClubChoose.addEventListener('click', () => {
-// 	btnClubChoose.querySelector('#submenu').classList.toggle('open');
-// });
-
-// function openDropInclude(selector) {
-// 	const element = document.querySelector(selector);
-// 	element.addEventListener('click', e => {
-// 		const target = e.currentTarget;
-// 		const childs = target.children;
-// 		for (let child of childs) {
-// 			if (child.className.includes('drop')) {
-// 				child.classList.toggle('open');
-// 			}
-// 		}
-// 	});
-// }
-
-// openDropInclude('.mobile-menu__contacts');
-// openDropInclude('.footer__contacts_on');
-
-// function openDropOnLevel(selector) {
-// 	const nodeItem = document.querySelector(selector);
-// 	nodeItem.addEventListener('click', e => {
-// 		const target = e.currentTarget;
-// 		const children = target.parentNode.children;
-
-// 		for (let child of children) {
-// 			if (child.className.includes('drop')) {
-// 				child.classList.toggle('open');
-// 			}
-// 		}
-// 	});
-// }
-
-// openDropOnLevel('.mobile-menu__footer-tel');
-// openDropOnLevel('.footer__contacts-tel');
-
-// console.log(openMenu);
-
 const dropDown = document.querySelectorAll('.drop__wrap .ar');
 
 dropDown.forEach(item => {
@@ -264,3 +168,33 @@ function closeDrop() {
 		item.classList.remove('open');
 	});
 }
+
+const popupUploadButtons = document.querySelectorAll('.upload__button');
+
+popupUploadButtons.forEach(button => {
+	button.addEventListener('click', e => {
+		e.preventDefault();
+
+		const target = e.currentTarget;
+		const inputTarget = target.parentElement.previousElementSibling;
+		inputTarget.click();
+		inputTarget.addEventListener('change', e => {
+			let currentFileName = '';
+			const spanText = e.currentTarget.nextElementSibling.querySelector('span');
+
+			console.log(spanText);
+
+			if (e.currentTarget.files.length > 0) {
+				const fileName = e.currentTarget.files[0].name;
+				currentFileName = fileName.split('.')[0];
+
+				spanText.textContent = '';
+				spanText.textContent = `${currentFileName}`;
+			} else {
+				spanText.textContent = '';
+				currentFileName = 'Файл не выбран';
+				spanText.textContent = `${currentFileName}`;
+			}
+		});
+	});
+});
