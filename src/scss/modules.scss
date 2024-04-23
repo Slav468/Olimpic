@@ -303,6 +303,19 @@
 .bread {
 	margin: 10px 0 45px;
 
+	&__min {
+		margin: 10px 0 33px;
+		@media (max-width: rem(1300)) {
+			margin: 10px 0 32px !important;
+		}
+		@media (max-width: rem(360)) {
+			margin: 10px 0 20px !important;
+			& h1 {
+				margin-top: rem(28) !important;
+			}
+		}
+	}
+
 	@media (max-width: rem(1300)) {
 		margin: 10px 0 40px;
 	}
@@ -367,7 +380,7 @@
 		display: flex;
 		align-items: flex-start;
 		gap: rem(40);
-		@media (max-width: rem(1200)) {
+		@media (max-width: rem(1300)) {
 			gap: rem(20);
 		}
 	}
@@ -376,7 +389,7 @@
 		flex: 1 0 percent(305, 1700);
 		min-width: rem(305);
 
-		@media (max-width: rem(1200)) {
+		@media (max-width: rem(1300)) {
 			flex: 1 0 rem(285);
 			min-width: rem(285);
 		}
@@ -995,6 +1008,7 @@
 .tabs_container {
 	.tab_content {
 		display: none;
+		width: 100%;
 
 		&.active {
 			display: block;

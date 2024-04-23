@@ -173,9 +173,14 @@
 	}
 }
 
-#review {
+#review,
+#resume,
+#current-resume {
 	& .form {
 		&__cell {
+			@media (max-width: rem(360)) {
+				width: 100%;
+			}
 			& #photo,
 			#file {
 				display: none;
@@ -197,13 +202,16 @@
 					box-sizing: border-box;
 					border-radius: var(--radius5);
 					border: 1px solid var(--color-border3);
-					background: var(--c-white);
+					background: transparent;
 				}
 
 				&__button {
 					display: flex;
 					align-items: center;
 					gap: rem(10);
+					font-weight: 400;
+					font-size: 12px;
+					color: #333;
 				}
 			}
 

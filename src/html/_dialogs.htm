@@ -448,6 +448,7 @@
 								required
 							></textarea>
 						</div>
+						<!-- File -->
 						<div class="form__cell">
 							<label>Файл</label>
 							<input type="file" name="file" id="file" class="upload" files />
@@ -459,6 +460,205 @@
 								</button>
 							</div>
 						</div>
+						<div class="form__cell form__cell-check">
+							<input type="checkbox" id="checkP3" checked />
+							<label for="checkP3"
+								>я согласен(а) на <a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Отправить
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+		<div class="popup" id="resume">
+			<svg
+				class="close"
+				width="22"
+				height="22"
+				viewBox="0 0 22 22"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
+				<path
+					d="M5.34766 5.34717L16.6532 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+				<path
+					d="M16.6532 5.34717L5.34766 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">Отправить резюме</div>
+
+				<form>
+					<div class="form">
+						<!-- name -->
+						<div class="form__cell">
+							<label for="name">Ваше имя и фамилия*</label>
+							<input type="text" name="name" id="name" required />
+						</div>
+						<!-- Profession -->
+						<div class="form__cell">
+							<label for="profession">Желаемая должность</label>
+							<input type="text" name="profession" id="profession" />
+						</div>
+						<!-- Resume -->
+						<div class="form__cell">
+							<label>Ваше резюме</label>
+							<input type="file" name="photo" id="photo" class="upload" files />
+							<div class="upload__wrapper">
+								<button type="button" class="upload__button">
+									<img src="@img/svg/fileUpload.svg" alt="button image" />
+									<p>Прикрепить файл</p>
+									<span class="upload__name"></span>
+								</button>
+							</div>
+						</div>
+						<!-- Email -->
+						<div class="form__cell">
+							<label for="email">Ваш e-mail*</label>
+							<input type="email" name="email" id="email" required />
+						</div>
+						<!-- Phone -->
+						<div class="form__cell">
+							<label>Ваш телефон*</label>
+							<input
+								type="text"
+								class="js-tel"
+								placeholder="+375 (__)___-__-__"
+							/>
+						</div>
+						<!-- Textarea -->
+						<div class="form__cell">
+							<label>Текст сообщения*</label>
+							<textarea
+								rows="5"
+								spellcheck="true"
+								id="textarea"
+								required
+							></textarea>
+						</div>
+
+						<!-- Checkbox -->
+						<div class="form__cell form__cell-check">
+							<input type="checkbox" id="checkP3" checked />
+							<label for="checkP3"
+								>я согласен(а) на <a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+
+						<div class="form__cell">
+							<button type="submit" class="button button-prym">
+								Отправить
+							</button>
+						</div>
+					</div>
+				</form>
+			</div>
+		</div>
+
+		<div class="popup" id="current-resume">
+			<svg
+				class="close"
+				width="22"
+				height="22"
+				viewBox="0 0 22 22"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
+				<path
+					d="M5.34766 5.34717L16.6532 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+				<path
+					d="M16.6532 5.34717L5.34766 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">Отправить резюме</div>
+
+				<form>
+					<div class="form">
+						<!-- name -->
+						<div class="form__cell">
+							<label for="name">Ваше имя и фамилия*</label>
+							<input type="text" name="name" id="name" required />
+						</div>
+						<!-- Profession -->
+						<div class="form__cell">
+							<label for="profession">Должность</label>
+							<input
+								type="text"
+								name="profession"
+								id="profession"
+								placeholder="Администратор"
+								value="Администратор"
+							/>
+						</div>
+						<!-- Resume -->
+						<div class="form__cell">
+							<label>Ваше резюме</label>
+							<input type="file" name="photo" id="photo" class="upload" files />
+							<div class="upload__wrapper">
+								<button type="button" class="upload__button">
+									<img src="@img/svg/fileUpload.svg" alt="button image" />
+									<p>Прикрепить файл</p>
+									<span class="upload__name"></span>
+								</button>
+							</div>
+						</div>
+						<!-- Email -->
+						<div class="form__cell">
+							<label for="email">Ваш e-mail*</label>
+							<input type="email" name="email" id="email" required />
+						</div>
+						<!-- Phone -->
+						<div class="form__cell">
+							<label>Ваш телефон*</label>
+							<input
+								type="text"
+								class="js-tel"
+								placeholder="+375 (__)___-__-__"
+							/>
+						</div>
+						<!-- Textarea -->
+						<div class="form__cell">
+							<label>Текст сообщения*</label>
+							<textarea
+								rows="5"
+								spellcheck="true"
+								id="textarea"
+								required
+							></textarea>
+						</div>
+
+						<!-- Checkbox -->
 						<div class="form__cell form__cell-check">
 							<input type="checkbox" id="checkP3" checked />
 							<label for="checkP3"

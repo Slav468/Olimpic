@@ -282,7 +282,7 @@
 		}
 		@media (max-width: rem(360)) {
 			padding: rem(20) rem(0);
-			& .button-bord {
+			& .button {
 				padding: rem(12) rem(55);
 			}
 		}
@@ -343,12 +343,14 @@
 			gap: rem(25);
 		}
 
-		@media (max-width: rem(991)) {
-			gap: rem(0);
-		}
-
-		.tabs {
+		& .tabs {
 			margin: 0;
+
+			& li {
+				@media (max-width: rem(360)) {
+					width: fit-content;
+				}
+			}
 		}
 	}
 

@@ -1,220 +1,303 @@
 .vacancies {
-  padding-top: 0;
+	padding-top: 0;
 
-  &__inner {
-    display: flex;
-    align-items: flex-start;
+	&__inner {
+		display: flex;
+		align-items: flex-start;
 
-    @media (max-width: $w_mob_tbl) {
-      display: block;
-    }
-  }
+		@media (max-width: $w_mob_tbl) {
+			display: block;
+		}
+	}
 
+	&__main {
+		display: flex;
+		align-items: center;
+		padding: 50px 45px;
 
-  &__main {
-    display: flex;
-    align-items: center;
-    padding: 50px 45px;
+		box-sizing: border-box;
+		background: var(--color-bg);
+		border: 1px solid var(--color-border2);
+		border-radius: var(--radius8);
+		color: var(--color-text2);
 
-    box-sizing: border-box;
-    background: var(--color-bg);
-    border: 1px solid var(--color-border2);
-    border-radius: var(--radius8);
-    color: var(--color-text2);
+		@media (max-width: rem(1300)) {
+			padding: rem(30) rem(30);
+		}
 
-    @media (max-width: $w_mob_tbl) {
-      padding: 20px;
-      display: block;
-    }
+		@media (max-width: $w_mob_tbl) {
+			padding: 20px;
+			display: block;
+		}
 
+		@media (max-width: rem(360)) {
+			padding: rem(10) rem(20);
+		}
 
-    &-l {
-      width: 100%;
-      padding-right: 30px;
+		&-l {
+			width: 100%;
+			padding-right: 30px;
 
-      @media (max-width: $w_mob_tbl) {
-        padding-right: 0;
-      }
-    }
+			font-weight: 500;
+			font-size: 14px;
+			color: #666;
 
-    &-r {
-      display: flex;
-      justify-content: flex-end;
-      width: 300px;
-      flex-shrink: 0;
+			@media (max-width: $w_mob_tbl) {
+				padding-right: 0;
+			}
+			@media (max-width: rem(360)) {
+				display: flex;
+				flex-direction: column;
+			}
 
-      @media (max-width: $w_mob_tbl) {
-        width: 100%;
-        margin-top: 30px;
-        justify-content: flex-start;
-      }
-    }
+			& p {
+				@media (max-width: rem(360)) {
+					order: 1;
+					margin-top: rem(30);
+					font-weight: 500;
+					font-size: 14px;
+					line-height: 120%;
+				}
+			}
+		}
 
-    &-item {
-      margin-top: 15px;
-    }
+		&-r {
+			display: flex;
+			justify-content: flex-end;
+			width: 300px;
+			flex-shrink: 0;
 
-    &-title {
-      font-weight: 500;
-      color: var(--color-bred);
-    }
+			@media (max-width: rem(1300)) {
+				font-weight: 600;
+				font-size: var(--font14);
+			}
+			@media (max-width: $w_mob_tbl) {
+				width: 100%;
+				margin-top: 30px;
+				justify-content: flex-start;
+			}
+			@media (max-width: rem(360)) {
+				margin-top: rem(20);
+			}
+		}
 
-    &-tx {
-      font-weight: 500;
-    }
+		&-item {
+			margin-top: 15px;
+		}
 
-    &-link {
-      font-weight: 500;
-      color: var(--color-text);
+		&-title {
+			font-weight: 500;
+			color: var(--color-bred);
+		}
 
-    }
+		&-tx {
+			font-weight: 500;
+		}
 
-  }
+		&-link {
+			font-weight: 500;
+			color: var(--color-text);
+		}
+	}
 
-  &__list {
-    margin-top: 50px;
+	&__list {
+		margin-top: 50px;
 
-    &-title {
-      margin-bottom: 27px;
+		@media (max-width: rem(1300)) {
+			margin-top: rem(35);
+		}
 
-      font-size: var(--font20);
-      font-weight: 600;
-      color: var(--color-text);
-    }
+		&-title {
+			margin-bottom: 27px;
 
-    .accordion__content {
-      width: 100%;
-    }
-  }
+			font-size: var(--font20);
+			font-weight: 600;
+			color: var(--color-text);
 
-  &__ac {
-    display: flex;
-    justify-content: space-between;
-    padding-right: 60px;
+			@media (max-width: rem(360)) {
+				font-size: var(--font18);
+			}
+		}
 
-    box-sizing: border-box;
+		& .accordion__content {
+			width: 100%;
+		}
 
-    @media (max-width: $w_mob_tbl) {
-      display: block;
-      padding-right: 0;
-    }
+		& .accordion__item {
+			@media (max-width: rem(360)) {
+				padding: rem(20) rem(15);
+			}
+		}
+	}
 
-    &-l {
-      width: 80%;
+	&__ac {
+		display: flex;
+		justify-content: space-between;
+		padding-right: 60px;
 
-      @media (max-width: $w_mob_tbl) {
-        width: 100%;
-      }
-    }
+		box-sizing: border-box;
 
-    &-r {
-      width: 20%;
-      text-align: right;
+		@media (max-width: rem(1300)) {
+			padding-right: 0;
+		}
+		@media (max-width: $w_mob_tbl) {
+			display: block;
+			padding-right: 0;
+		}
 
-      @media (max-width: $w_mob_tbl) {
-        width: 100%;
-        text-align: left;
-        margin-top: 15px;
-      }
-    }
+		&-l {
+			width: 80%;
 
-    &-title {
-      font-weight: 600;
-      font-size: var(--font18);
+			@media (max-width: $w_mob_tbl) {
+				width: 100%;
+			}
+		}
 
-      @media (max-width: $w_mob_tbl) {
-        font-size: var(--font16);
-      }
-    }
+		&-r {
+			width: 20%;
+			text-align: right;
 
-    &-inf {
-      margin-top: 5px;
+			@media (max-width: $w_mob_tbl) {
+				width: 100%;
+				text-align: left;
+				margin-top: 15px;
+			}
+		}
 
-      &-it {
-        display: inline-block;
-        vertical-align: middle;
+		&-title {
+			font-weight: 600;
+			font-size: var(--font18);
 
-        font-size: var(--font14);
-        color: var(--color-text2);
-        font-weight: 400;
+			@media (max-width: rem(1300)) {
+				font-weight: 600;
+				font-size: 16px;
+				color: #333;
+			}
 
-        & + .vacancies__ac-inf-it {
-          &:before {
-            content: '-';
-            margin-right: 3px;
-          }
-        }
-      }
-    }
+			@media (max-width: $w_mob_tbl) {
+				font-size: var(--font16);
+			}
+			@media (max-width: rem(360)) {
+				font-size: var(--font15);
+			}
+		}
 
-    &-min {
-      margin-top: 18px;
-      font-weight: 400;
-      font-size: var(--font16);
+		&-inf {
+			margin-top: 5px;
+			@media (max-width: rem(1300)) {
+				font-weight: 400;
+				font-size: 14px;
+				color: #666;
+			}
 
-      @media (max-width: $w_mob_tbl) {
-        font-size: var(--font14);
-      }
-    }
+			&-it {
+				display: inline-block;
+				vertical-align: middle;
 
-    &-zp {
-      font-weight: 600;
-      font-size: var(--font18);
-      color: var(--color-text);
+				font-size: var(--font14);
+				color: var(--color-text2);
+				font-weight: 400;
 
-      @media (max-width: $w_mob_tbl) {
-        font-size: var(--font16);
-      }
-    }
+				@media (max-width: rem(360)) {
+					font-size: var(--font12);
+				}
 
-    &-tx {
-      color: var(--color-text);
+				& + .vacancies__ac-inf-it {
+					&:before {
+						content: '-';
+						margin-right: 3px;
+					}
+				}
+			}
+		}
 
-      ul {
-        list-style: disc;
-        padding-left: 20px;
+		&-min {
+			margin-top: 18px;
+			font-weight: 400;
+			font-size: var(--font16);
 
-        & + h5 {
-          margin-top: 20px;
-        }
+			@media (max-width: rem(1300)) {
+				font-weight: 400;
+				font-size: 14px;
+				color: #333;
+			}
 
-        li {
+			@media (max-width: $w_mob_tbl) {
+				font-size: var(--font14);
+			}
 
-        }
-      }
+			@media (max-width: rem(360)) {
+				font-size: var(--font13);
+			}
+		}
 
+		&-zp {
+			font-weight: 600;
+			font-size: var(--font18);
+			color: var(--color-text);
 
-      .button {
-        margin-top: 40px;
-      }
-    }
-  }
+			@media (max-width: rem(1300)) {
+				font-weight: 600;
+				font-size: 16px;
+
+				color: #333;
+			}
+			@media (max-width: $w_mob_tbl) {
+				font-size: var(--font16);
+			}
+			@media (max-width: rem(360)) {
+				font-size: var(--font14);
+			}
+		}
+
+		&-tx {
+			color: var(--color-text);
+
+			ol {
+				list-style: numeric;
+				padding-left: 20px;
+
+				& + h5 {
+					margin-top: 20px;
+				}
+
+				li {
+					font-weight: 400;
+					font-size: 16px;
+					color: #333;
+					@media (max-width: rem(1300)) {
+						font-size: 14px;
+					}
+
+					@media (max-width: rem(360)) {
+						font-size: var(--font13);
+					}
+				}
+			}
+
+			& p {
+				font-weight: 400;
+				font-size: 16px;
+				@media (max-width: rem(1300)) {
+					font-weight: 400;
+					font-size: 14px;
+					color: #333;
+				}
+				@media (max-width: rem(360)) {
+					font-size: var(--font13);
+				}
+			}
+
+			&-text {
+				margin-top: rem(20);
+			}
+
+			.button {
+				margin-top: 40px;
+				@media (max-width: rem(1300)) {
+					font-size: 14px;
+				}
+			}
+		}
+	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

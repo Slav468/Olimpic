@@ -4,41 +4,66 @@
 	&__row {
 		display: flex;
 		flex-wrap: wrap;
-		margin: 30px -10px 0;
+		column-gap: rem(25);
 
 		@media (max-width: $w_mob_tbl) {
 			overflow: auto;
 			flex-wrap: inherit;
-			padding-bottom: 20px;
+		}
 
-			&::-webkit-scrollbar {
-				width: 0;
-			}
+		@media (max-width: rem(360)) {
+			gap: rem(16);
 		}
 	}
 
 	&__cell {
-		width: 33%;
+		width: calc((100% - 50px) / 3);
+		aspect-ratio: 550 / 350;
 
-		padding: 0 10px;
 		margin-bottom: 20px;
-
 		box-sizing: border-box;
 
+		@media (max-width: rem(1440)) {
+		}
 		@media (max-width: $w_mob_tbl) {
-			width: 284px;
+			width: 290px;
+			height: 335px;
 			flex: 0 0 284px;
+			margin-bottom: 10px;
 		}
 	}
 	&-wrap {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: rem(25);
 		padding-bottom: rem(60);
 		@media (max-width: $w_mob_tbl) {
 			padding-bottom: rem(30);
 		}
+		@media (max-width: rem(360)) {
+			gap: rem(60);
+		}
+
+		& p {
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 140%;
+			color: #333;
+			@media (max-width: rem(360)) {
+				font-size: 12px;
+				line-height: 150%;
+			}
+		}
 	}
 
 	&__item {
-		height: rem(350);
+		// height: rem(350);
+		padding: rem(20) rem(30) rem(20);
+		@media (max-width: rem(1300)) {
+			padding: rem(20) rem(20) rem(15);
+		}
 	}
 }
 

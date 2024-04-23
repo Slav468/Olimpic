@@ -39,6 +39,10 @@
 		padding: 60px 0;
 		position: relative;
 		overflow: hidden;
+		@media (max-width: rem(360)) {
+			padding: 0;
+			margin: 0;
+		}
 
 		&-bg {
 			width: 100%;
@@ -48,6 +52,9 @@
 			top: 0;
 			left: 0;
 			z-index: 1;
+			@media (max-width: rem(991)) {
+				display: none;
+			}
 
 			img {
 				width: 100%;
@@ -69,6 +76,10 @@
 			background: var(--c-white);
 			border-radius: var(--radius8);
 
+			@media (max-width: rem(360)) {
+				padding: 37px 0px;
+			}
+
 			&__cell {
 				max-width: 500px;
 				margin-left: auto;
@@ -76,6 +87,7 @@
 
 				&-check {
 					display: table;
+					margin-bottom: rem(10);
 				}
 
 				&:last-of-type {

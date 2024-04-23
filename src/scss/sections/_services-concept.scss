@@ -96,18 +96,21 @@
 
 	&__item {
 		&-wrap {
-			padding: rem(25) rem(14);
+			flex: 1 0 auto;
+			padding: rem(18) rem(14) rem(8);
 			overflow: hidden;
 			width: 100%;
 			display: flex;
 			flex-direction: column;
 			gap: rem(15);
+			align-self: flex-start;
+			justify-self: flex-start;
 			bottom: rem(-7);
 			border-radius: var(--radius8);
 			background-color: #fff;
 
-			@media (max-width: rem(1440)) {
-				padding: rem(15) rem(15);
+			@media (max-width: rem(1300)) {
+				padding: rem(16) rem(14) rem(8);
 				gap: rem(8);
 			}
 			& h3 {
@@ -117,7 +120,7 @@
 				line-height: 19.5px;
 				color: rgba(51, 51, 51, 1);
 				display: inline-flex;
-				max-height: rem(42);
+				height: rem(42);
 				overflow: hidden;
 				@media (max-width: rem(1440)) {
 					font-size: rem(14);
