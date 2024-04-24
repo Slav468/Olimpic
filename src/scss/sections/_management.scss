@@ -1,15 +1,4 @@
 .management {
-	&.section {
-		// margin-top: rem(77);
-		// @media (max-width: rem(1440)) {
-		// 	margin-top: rem(60);
-		// }
-		// @media (max-width: rem(991)) {
-		// 	margin-top: rem(30);
-		// 	margin-bottom: rem(30);
-		// }
-	}
-
 	&-mob__title {
 		display: none;
 		@media (max-width: rem(698)) {
@@ -152,9 +141,6 @@
 			@media (max-width: $w_mob_tbl) {
 				padding-right: 0;
 			}
-		}
-
-		.rw {
 		}
 
 		.cl-4 {
