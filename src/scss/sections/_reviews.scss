@@ -389,6 +389,7 @@
 				margin-left: 0;
 				font-weight: 600;
 				font-size: 12px;
+				align-self: center;
 			}
 		}
 	}
@@ -442,6 +443,10 @@
 			padding-left: 10px;
 			width: calc(100% - 60px);
 		}
+		@media (max-width: rem(360)) {
+			padding-left: 30px;
+			align-self: center;
+		}
 	}
 
 	&__name {
@@ -451,6 +456,10 @@
 		@media (max-width: $w_mob_tbl) {
 			font-size: var(--font16);
 		}
+		@media (max-width: rem(360)) {
+			font-weight: 500;
+			font-size: 14px;
+		}
 	}
 
 	&__pos {
@@ -458,6 +467,12 @@
 
 		font-size: var(--font14);
 		color: var(--color-main);
+
+		@media (max-width: rem(360)) {
+			margin: 0;
+			font-weight: 400;
+			font-size: 12px;
+		}
 	}
 
 	&__tx {
@@ -467,6 +482,7 @@
 		line-height: 20px;
 		font-style: italic;
 		color: var(--color-text);
+
 		@media (max-width: rem(1440)) {
 			margin-top: rem(20);
 			padding-left: rem(30);
@@ -474,6 +490,11 @@
 		}
 		@media (max-width: rem(1300)) {
 			font-size: rem(14);
+		}
+
+		@media (max-width: rem(360)) {
+			padding-left: rem(43);
+			line-height: 20px;
 		}
 
 		&:before {
@@ -495,15 +516,9 @@
 				left: 10px;
 			}
 		}
-
 		@media (max-width: $w_mob_tbl) {
-			overflow: hidden;
 			padding-left: 20px;
-			margin-left: -20px;
 			text-overflow: ellipsis;
-			display: -webkit-box;
-			-webkit-line-clamp: 12;
-			-webkit-box-orient: vertical;
 
 			&:before {
 				left: 0;

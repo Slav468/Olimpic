@@ -103,7 +103,7 @@
 				width: rem(330);
 				margin-bottom: rem(10);
 			}
-			@media (min-width: rem(991)) {
+			@media (min-width: rem(992)) {
 				width: calc((100% - 20px) / 2);
 			}
 
@@ -111,9 +111,9 @@
 				@media (min-width: rem(320)) {
 					width: rem(330);
 				}
-				@media (min-width: rem(991)) {
-					width: calc((100% - 60px) / 4);
-				}
+				// @media (min-width: rem(991)) {
+				// 	width: calc((100% - 60px) / 4);
+				// }
 
 				& a {
 					z-index: 5;
