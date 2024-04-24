@@ -1,5 +1,5 @@
 .adv {
-	padding: rem(60) 0;
+	padding: rem(50) 0;
 	background: var(--color-bg);
 
 	&.section {
@@ -75,6 +75,9 @@
 			height: rem(62);
 			overflow: hidden;
 			text-overflow: ellipsis;
+			font-weight: 400;
+			font-size: 15px;
+			line-height: 147%;
 			@media (max-width: rem(1300)) {
 				font-size: rem(15);
 				height: rem(58);
@@ -100,13 +103,9 @@
 
 	&__tx {
 		margin-top: 0;
-		height: rem(47);
+		height: rem(45);
 		overflow: hidden;
 		text-overflow: ellipsis;
-
-		font-weight: 600;
-		font-size: var(--font18);
-		color: var(--color-text);
 
 		@media (max-width: rem(1440)) {
 			font-size: rem(16);

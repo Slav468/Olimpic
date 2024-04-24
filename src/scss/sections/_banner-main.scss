@@ -6,14 +6,7 @@
 		padding-top: 0;
 	}
 	&.section {
-		margin-top: rem(35);
-		// margin-bottom: 30px;
-		// @media (max-width: rem(1300)) {
-		// 	margin-top: 45px;
-		// }
-		@media (max-width: $w_mob_tbl) {
-			margin-top: 0;
-		}
+		margin: 0;
 	}
 
 	&__container {
@@ -23,8 +16,9 @@
 	}
 
 	&__inner {
+		width: 100%;
 		display: flex;
-		gap: 20px;
+
 		@media (max-width: rem(1440)) {
 			max-height: rem(453);
 		}
@@ -36,7 +30,8 @@
 	}
 
 	&__l {
-		width: 66%;
+		width: 100%;
+		min-height: rem(710);
 		box-sizing: border-box;
 
 		@media (max-width: $w_mob_tbl) {
@@ -69,7 +64,7 @@
 	}
 
 	&__slider {
-		border-radius: var(--radius8);
+		height: 100%;
 		overflow: hidden;
 		position: relative;
 		@media (max-width: rem(1300)) {
@@ -98,10 +93,11 @@
 		}
 
 		&-item {
-			min-height: 550px;
+			height: 100%;
 			position: relative;
 			overflow: hidden;
 			display: flex;
+			align-items: center;
 
 			@media (max-width: rem(1440)) {
 				min-height: rem(453);
@@ -159,11 +155,17 @@
 		}
 
 		&-content {
-			padding: 80px 60px;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			gap: rem(25);
+
+			padding-left: rem(110);
+			margin-bottom: rem(90);
 
 			box-sizing: border-box;
 			position: relative;
-			z-index: 4;
+			z-index: 6;
 
 			p {
 				font-weight: 500;
@@ -206,12 +208,13 @@
 		}
 
 		&-title {
-			margin-bottom: 25px;
 			font-weight: 700;
 			font-size: 50px;
 			line-height: 1.2;
-			max-width: 84%;
-			text-transform: uppercase;
+			font-weight: 700;
+			font-size: 50px;
+			line-height: 120%;
+			color: #fff;
 
 			@media (max-width: 1440px) {
 				font-size: 40px;
@@ -245,35 +248,43 @@
 			letter-spacing: 0.16px;
 		}
 
-		.button {
-			margin-top: 38px;
+		&-btn {
 			position: absolute;
-			bottom: rem(161);
-			left: rem(62);
+			bottom: 37%;
+			left: rem(110);
 			z-index: 5;
-			@media (max-width: rem(1440)) {
-				left: rem(35);
-				bottom: rem(155);
-			}
-
-			@media (max-width: rem(1300)) {
-				bottom: 20%;
-			}
-			@media (max-width: rem(1097)) {
-				bottom: 15%;
-			}
-			@media (max-width: rem(530)) {
-				bottom: 25%;
-			}
-			@media (max-width: rem(360)) {
-				padding: rem(5) rem(15);
-				font-weight: 700;
-				font-size: 14px;
-				line-height: 129%;
-				bottom: 15%;
-				left: 4%;
-			}
+			display: flex;
+			gap: rem(30);
 		}
+
+		// .button {
+		// 	position: absolute;
+		// 	bottom: rem(161);
+		// 	left: rem(62);
+		// 	z-index: 5;
+		// 	@media (max-width: rem(1440)) {
+		// 		left: rem(35);
+		// 		bottom: rem(155);
+		// 	}
+
+		// 	@media (max-width: rem(1300)) {
+		// 		bottom: 20%;
+		// 	}
+		// 	@media (max-width: rem(1097)) {
+		// 		bottom: 15%;
+		// 	}
+		// 	@media (max-width: rem(530)) {
+		// 		bottom: 25%;
+		// 	}
+		// 	@media (max-width: rem(360)) {
+		// 		padding: rem(5) rem(15);
+		// 		font-weight: 700;
+		// 		font-size: 14px;
+		// 		line-height: 129%;
+		// 		bottom: 15%;
+		// 		left: 4%;
+		// 	}
+		// }
 	}
 
 	&__bn {

@@ -43,6 +43,7 @@ function initSliders() {
 		document.querySelector('.js-directions-slider') ||
 		document.querySelector('.certificates__slider') ||
 		document.querySelector('.partners__slider') ||
+		document.querySelector('.club-card__slider') ||
 		document.querySelector('.js-reviews-main-slider') ||
 		document.querySelector('.insta__slider') ||
 		document.querySelector('.js-club-slider') ||
@@ -400,6 +401,39 @@ function initSliders() {
 			navigation: {
 				nextEl: '.swiper-button-next',
 				prevEl: '.swiper-button-prev',
+			},
+		});
+
+		const clubCardSlider = new Swiper('.club-card__slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			slidesPerView: 1,
+			freeMode: true,
+			spaceBetween: 16,
+			scrollbar: {
+				el: '.club-card__scrollbar',
+				hide: true,
+			},
+			breakpoints: {
+				1301: {
+					spaceBetween: 25,
+					slidesPerView: 5,
+				},
+				1201: {
+					spaceBetween: 16,
+					slidesPerView: 4,
+				},
+				991: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				860: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				450: {
+					spaceBetween: 8,
+					slidesPerView: 2,
+				},
 			},
 		});
 	}

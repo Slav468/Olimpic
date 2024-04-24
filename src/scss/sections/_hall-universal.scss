@@ -18,6 +18,10 @@
 		padding: rem(45) rem(55);
 		box-shadow: 0 10px 24px 0 rgba(196, 196, 196, 0.2);
 		background: #fff;
+
+		@media (max-width: rem(991)) {
+			box-shadow: none;
+		}
 		@media (max-width: rem(698)) {
 			width: 100%;
 			padding: rem(45) rem(0);

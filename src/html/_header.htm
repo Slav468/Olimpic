@@ -2,66 +2,87 @@
 	<div class="header-top">
 		<div class="header-top__container">
 			<div class="header-top__inner">
-				<a href="#" class="header__logo">
-					<img src="@img/content/logo.png" alt="logo" />
+				<a href="#" class="header__logo logo">
+					<img src="@img/content/logo.png" alt="logo" class="logo__img" />
+
+					<div class="header__logo-text logo__text">
+						<p>Олимпик</p>
+						<p>Каменная горка</p>
+					</div>
 				</a>
 
-				<div class="header__info">
-					<div class="header__info-tit">Выбрать клуб</div>
-					<div class="header__info-holder">
+				<div class="header__wrapper">
+					<div class="header__details">
 						<a href="#" class="header__info-item header__info-item_address">
-							<div class="header__info-tt">ул. Нёманская, 22</div>
-							<div class="header__info-tx">м. Каменная горка</div>
+							<div class="header__info-tt_white">ул. Нёманская, 22</div>
+							<div class="header__info-tx_white">м. Каменная горка</div>
 						</a>
 
-						<a href="#" class="header__info-item header__info-item_address">
-							<div class="header__info-tt">ул. Петра Глебки, 2</div>
-							<div class="header__info-tx">м. Спортивная</div>
-						</a>
-
-						<a href="#" class="header__info-item header__info-item_address">
-							<div class="header__info-tt">пр-т Победителей, 11</div>
-							<div class="header__info-tx">м. Немига</div>
-						</a>
-
-						<a href="#" class="header__info-item header__info-item_address">
-							<div class="header__info-tt">микрорайон Лошица</div>
+						<a class="header__info-item header__info-item_time">
+							<div class="header__info-tt_white">пн.-вс. 9:00 - 23:00</div>
+							<div class="header__info-tx_white">без обеда и выходных</div>
 						</a>
 					</div>
-				</div>
 
-				<div class="header__rt">
-					<div class="header__al">
-						<div class="header__tel">
-							<a href="tel:+375447559991" class="header__tel-tit"
-								>+375 (44) 755-99-91</a
-							>
-							<svg
-								class="tel-ico"
-								width="5"
-								height="7"
-								viewBox="0 0 5 7"
-								fill="none"
-								xmlns="http://www.w3.org/2000/svg"
-							>
-								<path d="M5 3.5L0.5 0.468911V6.53109L5 3.5Z" fill="#333333" />
-							</svg>
-						</div>
-						<div class="header__tel-drop">
-							<div class="header__tel-drop-item">
-								<a href="tel:+375447559991">+375 (44) 755-99-91</a>
-								<div class="header__tel-drop-t">Директор</div>
-							</div>
-							<div class="header__tel-drop-item">
-								<a href="tel:+375447559991">+375 (44) 755-99-91</a>
-								<div class="header__tel-drop-t">Директор</div>
-							</div>
+					<div class="header__info">
+						<div class="header__info-tit">Выбрать клуб</div>
+						<div class="header__info-holder">
+							<a href="#" class="header__info-item header__info-item_address">
+								<div class="header__info-tt">ул. Нёманская, 22</div>
+								<div class="header__info-tx">м. Каменная горка</div>
+							</a>
+
+							<a href="#" class="header__info-item header__info-item_address">
+								<div class="header__info-tt">ул. Петра Глебки, 2</div>
+								<div class="header__info-tx">м. Спортивная</div>
+							</a>
+
+							<a href="#" class="header__info-item header__info-item_address">
+								<div class="header__info-tt">пр-т Победителей, 11</div>
+								<div class="header__info-tx">м. Немига</div>
+							</a>
+
+							<a href="#" class="header__info-item header__info-item_address">
+								<div class="header__info-tt">микрорайон Лошица</div>
+							</a>
 						</div>
 					</div>
 
-					<a href="#call" class="button button-prym open-modal"
-						>Заказать звонок</a
-					>
+					<div class="header__rt">
+						<div class="header__al">
+							<div class="header__tel">
+								<a
+									href="tel:+375447559991"
+									class="header__tel-tit header__tel-tit_white"
+									>+375 (44) 755-99-91</a
+								>
+								<svg
+									class="tel-ico"
+									width="5"
+									height="7"
+									viewBox="0 0 5 7"
+									fill="none"
+									xmlns="http://www.w3.org/2000/svg"
+								>
+									<path d="M5 3.5L0.5 0.468911V6.53109L5 3.5Z" fill="white" />
+								</svg>
+							</div>
+							<div class="header__tel-drop">
+								<div class="header__tel-drop-item">
+									<a href="tel:+375447559991">+375 (44) 755-99-91</a>
+									<div class="header__tel-drop-t">Директор</div>
+								</div>
+								<div class="header__tel-drop-item">
+									<a href="tel:+375447559991">+375 (44) 755-99-91</a>
+									<div class="header__tel-drop-t">Директор</div>
+								</div>
+							</div>
+						</div>
+
+						<a href="#call" class="button button-prym open-modal"
+							>Заказать звонок</a
+						>
+					</div>
 				</div>
 
 				<div class="header__toggle">
@@ -78,7 +99,7 @@
 				<div class="header__menu">
 					<ul>
 						<li class="drop">
-							<a href="#">о клубе</a>
+							<a href="#">наш центр</a>
 							<span class="ar"></span>
 							<ul>
 								<li><a href="#">О клубе</a></li>
@@ -104,9 +125,24 @@
 								<li><a href="#">Специальные программы</a></li>
 							</ul>
 						</li>
+						<li class="drop">
+							<a href="#">залы</a>
+							<span class="ar"></span>
+
+							<ul>
+								<li><a href="#">Универсальный зал</a></li>
+								<li><a href="#">Зал единоборств</a></li>
+								<li><a href="#">Зал фитнеса</a></li>
+								<li><a href="#">Зал танцев</a></li>
+								<li><a href="#">Тренажерный зал</a></li>
+								<li><a href="#">Зона персональных тренировок</a></li>
+								<li><a href="#">Тренажерный зал</a></li>
+							</ul>
+						</li>
+						<li><a href="#">Расписание</a></li>
+						<li><a href="#">клубные карты</a></li>
+						<li><a href="#">новости и акции</a></li>
 						<li><a href="#">членство</a></li>
-						<li><a href="#">корпоративные программы</a></li>
-						<li><a href="#">блог руководителя</a></li>
 						<li><a href="#">Контакты</a></li>
 						<li class="mob">
 							<a href="#">

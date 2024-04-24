@@ -24,7 +24,7 @@
 	&__row {
 		display: flex;
 		align-items: flex-start;
-		gap: 20px;
+		gap: 25px;
 
 		position: relative;
 		@media (max-width: rem(1440)) {
@@ -38,10 +38,13 @@
 	}
 
 	&__tx {
-		flex-basis: 49%;
-
+		flex: 0 1 41%;
 		box-sizing: border-box;
 		color: var(--color-main);
+
+		display: flex;
+		flex-direction: column;
+		gap: rem(25);
 
 		@media (max-width: rem(1440)) {
 			flex-basis: 41%;
@@ -57,20 +60,15 @@
 				font-weight: 400;
 				font-size: 15px;
 				line-height: 160%;
-				margin-top: rem(20);
 			}
 			& + p {
-				margin-top: 30px;
-
 				@media (max-width: rem(1440)) {
 					font-weight: 400;
 					font-size: 15px;
 					line-height: 160%;
-					margin-top: rem(20);
 				}
 
 				@media (max-width: $w_mob_tbl) {
-					margin-top: 15px;
 				}
 				@media (max-width: rem(360)) {
 					font-weight: 400;
@@ -85,6 +83,8 @@
 				font-weight: 400;
 				font-size: 15px;
 				line-height: 160%;
+				list-style-type: '\2013';
+				list-style-position: inside;
 				@media (max-width: rem(1300)) {
 					font-size: rem(14);
 					font-weight: 400;
@@ -100,7 +100,8 @@
 		}
 
 		.button {
-			margin-top: 35px;
+			margin-top: 25px;
+			align-self: flex-start;
 			@media (max-width: rem(1440)) {
 				margin-top: rem(10);
 			}
@@ -141,7 +142,6 @@
 		}
 
 		& + p {
-			margin-top: 20px;
 			font-weight: 400;
 			font-size: 16px;
 			line-height: 150%;
