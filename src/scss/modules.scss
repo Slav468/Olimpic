@@ -40,13 +40,13 @@
 		}
 	}
 
-	&:hover:not([disabled]) {
-	}
+	// &:hover:not([disabled]) {
+	// }
 
-	&[disabled] {
-		//background: var(--gray);
-		//color: var(--color-white);
-	}
+	// &[disabled] {
+	// 	//background: var(--gray);
+	// 	//color: var(--color-white);
+	// }
 
 	&-prym {
 		color: var(--color-white);
@@ -154,8 +154,8 @@
 }
 
 .swiper {
-	&-slide {
-	}
+	// &-slide {
+	// }
 
 	&-button {
 		&-prev,
@@ -688,8 +688,8 @@
 					height: 25px;
 				}
 
-				&:hover {
-				}
+				// &:hover {
+				// }
 			}
 		}
 	}

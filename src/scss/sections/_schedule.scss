@@ -1,4 +1,7 @@
 .schedule {
+	&.section {
+		margin-bottom: rem(45);
+	}
 	&__row {
 		display: flex;
 		flex-direction: column;

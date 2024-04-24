@@ -1,10 +1,7 @@
 .club-card {
 	width: 100%;
 	&__inner {
-		display: flex;
-		flex-direction: column;
-		gap: rem(50);
-		padding-bottom: rem(80);
+		gap: rem(30);
 	}
 
 	&__wrapper {
@@ -15,7 +12,7 @@
 		display: flex;
 		flex-direction: column;
 		gap: rem(35);
-		padding: rem(7) rem(6) 0 rem(6);
+		padding: rem(6) rem(6) 0 rem(6);
 		border: 1px solid rgba(234, 234, 234, 1);
 		box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.15);
 		border-radius: rem(8);
@@ -44,7 +41,7 @@
 			display: flex;
 			align-items: center;
 			justify-content: center;
-			padding-bottom: rem(25);
+			padding-bottom: rem(15);
 			// @media (max-width: rem(620)) {
 			// 	flex-direction: column;
 			// 	justify-content: space-evenly;

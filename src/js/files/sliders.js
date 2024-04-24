@@ -270,7 +270,7 @@ function initSliders() {
 				},
 			},
 		});
-		const rewiewsSwiper = new Swiper('.reviews-main__slider', {
+		const reviewsSwiper = new Swiper('.reviews-main__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			spaceBetween: 16,
 			slidesPerView: 'auto',
@@ -417,6 +417,38 @@ function initSliders() {
 				1301: {
 					spaceBetween: 25,
 					slidesPerView: 5,
+				},
+				1201: {
+					spaceBetween: 16,
+					slidesPerView: 4,
+				},
+				991: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				860: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				450: {
+					spaceBetween: 8,
+					slidesPerView: 2,
+				},
+			},
+		});
+		const trainerSlider = new Swiper('.tainer__slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			slidesPerView: 4,
+			freeMode: true,
+			spaceBetween: 34,
+			scrollbar: {
+				el: '.trainer__scrollbar',
+				hide: true,
+			},
+			breakpoints: {
+				1301: {
+					spaceBetween: 34,
+					slidesPerView: 4,
 				},
 				1201: {
 					spaceBetween: 16,
