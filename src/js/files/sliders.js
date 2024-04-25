@@ -66,12 +66,12 @@ function initSliders() {
 		const cardSwiper = new Swiper('.card__swiper', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			spaceBetween: 16,
-			slidesPerView: 1,
+			slidesPerView: 'auto',
 			freeMode: true,
 
 			scrollbar: {
 				el: '.card__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
@@ -101,7 +101,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.foto__scrollbar',
-				hide: true,
+				hide: false,
 			},
 
 			breakpoints: {
@@ -125,7 +125,7 @@ function initSliders() {
 		});
 		const historySlider = new Swiper('.history__slider', {
 			modules: [Navigation, Pagination],
-			slidesPerView: 1,
+			slidesPerView: 'auto',
 			spaceBetween: 24,
 			navigation: {
 				nextEl: '.js-history-slider-next',
@@ -138,7 +138,7 @@ function initSliders() {
 		});
 		const historyPageSlider = new Swiper('.js-history-slider', {
 			modules: [Navigation, Pagination],
-			slidesPerView: 1,
+			slidesPerView: 'auto',
 			spaceBetween: 24,
 			navigation: {
 				nextEl: '.js-history-next',
@@ -156,7 +156,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.directions__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1200: {
@@ -176,7 +176,7 @@ function initSliders() {
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.management__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
@@ -208,12 +208,12 @@ function initSliders() {
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.certificates__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
 					spaceBetween: 16,
-					slidesPerView: 5,
+					slidesPerView: 4,
 				},
 				1201: {
 					spaceBetween: 16,
@@ -235,12 +235,12 @@ function initSliders() {
 		});
 		const partnersSlider = new Swiper('.partners__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
-			slidesPerView: 1,
+			slidesPerView: 2,
 			freeMode: true,
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.partners__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1400: {
@@ -269,14 +269,14 @@ function initSliders() {
 				},
 			},
 		});
-		const rewiewsSwiper = new Swiper('.reviews-main__slider', {
+		const reviewsSwiper = new Swiper('.reviews-main__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			spaceBetween: 16,
 			slidesPerView: 'auto',
 			freeMode: true,
 			scrollbar: {
 				el: '.reviews-main__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1401: {
@@ -294,10 +294,6 @@ function initSliders() {
 					slidesPerView: 2,
 				},
 				450: {
-					spaceBetween: 8,
-					slidesPerView: 1,
-				},
-				320: {
 					spaceBetween: 8,
 					slidesPerView: 1,
 				},
@@ -334,7 +330,7 @@ function initSliders() {
 			// },
 			scrollbar: {
 				el: '.insta__scrollbar',
-				hide: true,
+				hide: false,
 			},
 		});
 
@@ -359,7 +355,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.club__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1550: {

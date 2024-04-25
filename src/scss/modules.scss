@@ -738,6 +738,9 @@
 			font-family: $font;
 
 			&::placeholder {
+				font-weight: 400;
+				font-size: 11px;
+				line-height: 218%;
 				@media (max-width: rem(1440)) {
 					font-size: rem(11);
 				}
@@ -867,6 +870,11 @@
 			font-family: $font;
 			outline: none !important;
 			color: var(--color-text2);
+
+			font-weight: 400;
+			font-size: 14px;
+			line-height: 171%;
+			color: #666;
 
 			@media (max-width: rem(1440)) {
 				font-size: rem(11);
@@ -1065,7 +1073,10 @@ img {
 }
 
 .checked {
-	color: var(--color-hov-bg);
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 129%;
+	color: #333;
 }
 
 .page {
@@ -1103,4 +1114,24 @@ img {
 		display: flex;
 		border-radius: initial;
 	}
+}
+
+// .scroll-container {
+// 	&::-webkit-scrollbar {
+// 	}
+
+// 	&::-webkit-scrollbar-thumb {
+// 	}
+// }
+
+.scroll-container::-webkit-scrollbar {
+	display: block;
+	height: 2px;
+	background-color: #e5e5e5;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+	background-color: #727272;
+	opacity: 1;
+	display: block;
 }

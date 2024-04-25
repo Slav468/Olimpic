@@ -8,14 +8,19 @@
 			@media (max-width: rem(1440)) {
 				font-size: var(--font14);
 			}
+			@media (max-width: rem(360)) {
+				font-weight: 400;
+				font-size: 12px;
+				line-height: 167%;
+			}
 			& + p {
-				margin-top: 30px;
+				margin-top: 20px;
 			}
 		}
 	}
 
 	&__banner {
-		margin-bottom: 23px;
+		margin-bottom: 30px;
 
 		img {
 			border-radius: var(--radius8);

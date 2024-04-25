@@ -5,6 +5,12 @@
 		position: relative;
 	}
 
+	&__slide {
+		@media (max-width: rem(360)) {
+			width: 288px;
+		}
+	}
+
 	.cl-4 {
 		margin-bottom: 20px;
 	}

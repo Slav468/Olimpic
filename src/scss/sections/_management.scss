@@ -27,6 +27,12 @@
 		}
 	}
 
+	&__slide {
+		@media (max-width: rem(360)) {
+			width: 288px;
+		}
+	}
+
 	&__row {
 		display: flex;
 		@media (max-width: rem(698)) {

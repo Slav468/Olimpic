@@ -38,7 +38,9 @@
 	&__row {
 		display: flex;
 		margin: 0;
+
 		@include adaptiveValue('gap', 120, 10);
+
 		@media (max-width: rem(1500)) {
 			gap: rem(20);
 		}
@@ -47,10 +49,6 @@
 			overflow: auto;
 			flex-wrap: inherit;
 			padding-bottom: 10px;
-
-			&::-webkit-scrollbar {
-				width: 0;
-			}
 		}
 	}
 

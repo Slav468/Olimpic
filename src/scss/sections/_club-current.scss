@@ -43,15 +43,13 @@
 	}
 
 	&__banner {
-		margin-bottom: 23px;
+		margin-bottom: 30px;
 
 		@media (max-width: rem(991)) {
-			height: rem(250);
-			object-fit: cover;
+			height: 250px;
 		}
 		@media (max-width: rem(450)) {
-			height: rem(150);
-			object-fit: cover;
+			height: 150px;
 		}
 
 		img {
@@ -61,7 +59,16 @@
 			@media (max-width: rem(991)) {
 				border-radius: initial;
 				object-fit: cover;
+				height: 100%;
 			}
+		}
+	}
+
+	&__text {
+		& p {
+			font-weight: 400;
+			font-size: 12px;
+			line-height: 167%;
 		}
 	}
 

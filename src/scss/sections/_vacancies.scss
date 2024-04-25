@@ -51,12 +51,15 @@
 			}
 
 			& p {
+				font-weight: 500;
+				font-size: 16px;
+				color: #666;
 				@media (max-width: rem(360)) {
 					order: 1;
 					margin-top: rem(30);
 					font-weight: 500;
 					font-size: 14px;
-					line-height: 120%;
+					color: #666;
 				}
 			}
 		}
@@ -87,16 +90,26 @@
 
 		&-title {
 			font-weight: 500;
+			font-size: 14px;
 			color: var(--color-bred);
+			@media (max-width: rem(360)) {
+				font-weight: 500;
+				font-size: 14px;
+				color: #929292;
+			}
 		}
 
 		&-tx {
 			font-weight: 500;
+			font-size: 16px;
+			color: #333;
 		}
 
 		&-link {
-			font-weight: 500;
 			color: var(--color-text);
+			font-weight: 500;
+			font-size: 16px;
+			color: #333;
 		}
 	}
 

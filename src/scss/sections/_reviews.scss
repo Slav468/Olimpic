@@ -261,6 +261,12 @@
 			@media (max-width: $w_mob_tbl) {
 				width: 100%;
 			}
+			@media (max-width: rem(360)) {
+				font-weight: 400;
+				font-size: 12px;
+				line-height: 150%;
+				color: #333;
+			}
 
 			.button {
 				margin-top: 25px !important;
@@ -271,6 +277,7 @@
 					line-height: 150%;
 					padding: rem(11) rem(30);
 					display: flex;
+					align-self: center;
 				}
 			}
 		}
@@ -334,6 +341,12 @@
 
 	&__slider {
 		position: relative;
+	}
+
+	&__slide {
+		@media (max-width: rem(360)) {
+			width: 288px;
+		}
 	}
 
 	&__item {

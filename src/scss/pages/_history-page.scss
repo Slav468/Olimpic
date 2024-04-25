@@ -32,7 +32,10 @@
 		}
 		@media (max-width: rem(868)) {
 			width: 100%;
-			padding: 0;
+			padding-bottom: rem(30);
+		}
+		@media (max-width: rem(360)) {
+			overflow: visible;
 		}
 	}
 
@@ -51,14 +54,15 @@
 		transform: translateX(-50%);
 		z-index: 5;
 		@media (max-width: rem(868)) {
-			bottom: rem(15);
+			bottom: rem(0);
 		}
 		@media (max-width: rem(568)) {
 			& .swiper-pagination-bullet {
-				width: rem(5);
-				height: rem(5);
+				width: rem(6);
+				height: rem(6);
+				margin-left: rem(5) !important;
+				margin-right: rem(5) !important;
 			}
-			bottom: rem(5);
 		}
 	}
 
