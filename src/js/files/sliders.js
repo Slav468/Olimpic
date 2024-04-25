@@ -53,7 +53,6 @@ function initSliders() {
 		// Создаем слайдер
 		const bannerSlider = new Swiper('.js-banner-main-slider', {
 			modules: [Navigation, Pagination, Autoplay],
-			spaceBetween: 1,
 			slidesPerView: 1,
 			navigation: {
 				nextEl: '.js-banner-main-slider-next',
@@ -72,7 +71,7 @@ function initSliders() {
 
 			scrollbar: {
 				el: '.card__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
@@ -102,7 +101,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.foto__scrollbar',
-				hide: true,
+				hide: false,
 			},
 
 			breakpoints: {
@@ -157,7 +156,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.directions__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1200: {
@@ -177,7 +176,7 @@ function initSliders() {
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.management__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
@@ -209,7 +208,7 @@ function initSliders() {
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.certificates__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
@@ -241,7 +240,7 @@ function initSliders() {
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.partners__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1400: {
@@ -277,7 +276,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.reviews-main__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1401: {
@@ -335,7 +334,7 @@ function initSliders() {
 			// },
 			scrollbar: {
 				el: '.insta__scrollbar',
-				hide: true,
+				hide: false,
 			},
 		});
 
@@ -360,7 +359,7 @@ function initSliders() {
 			freeMode: true,
 			scrollbar: {
 				el: '.club__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1550: {
@@ -406,12 +405,12 @@ function initSliders() {
 
 		const clubCardSlider = new Swiper('.club-card__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
-			slidesPerView: 1,
+			slidesPerView: 'auto',
 			freeMode: true,
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.club-card__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {
@@ -438,12 +437,12 @@ function initSliders() {
 		});
 		const trainerSlider = new Swiper('.tainer__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
-			slidesPerView: 4,
+			slidesPerView: 'auto',
 			freeMode: true,
 			spaceBetween: 34,
 			scrollbar: {
 				el: '.trainer__scrollbar',
-				hide: true,
+				hide: false,
 			},
 			breakpoints: {
 				1301: {

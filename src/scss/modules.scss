@@ -1111,3 +1111,17 @@ img {
 		border-radius: initial;
 	}
 }
+
+.scroll-container {
+	&::-webkit-scrollbar {
+		display: block;
+		height: 2px;
+		background-color: #e5e5e5;
+	}
+
+	&::-webkit-scrollbar-thumb {
+		background-color: #727272;
+		opacity: 1;
+		display: block;
+	}
+}

@@ -7,6 +7,12 @@
 	&__wrapper {
 		display: flex;
 	}
+
+	&__slide {
+		@media (max-width: rem(360)) {
+			width: 288px;
+		}
+	}
 	&__item {
 		// max-width: rem(320);
 		display: flex;

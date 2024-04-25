@@ -11,6 +11,12 @@
 		}
 	}
 
+	&__slide {
+		@media (max-width: rem(360)) {
+			width: 288px;
+		}
+	}
+
 	&__img {
 		max-width: 270px;
 		max-height: 273px;

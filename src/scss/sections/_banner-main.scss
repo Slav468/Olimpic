@@ -18,20 +18,10 @@
 	&__inner {
 		width: 100%;
 		display: flex;
-
-		@media (max-width: rem(1440)) {
-			max-height: rem(453);
-		}
-		@media (max-width: $w_mob_tbl) {
-			flex-direction: column;
-			gap: rem(20);
-			max-height: fit-content;
-		}
 	}
 
 	&__l {
 		width: 100%;
-		min-height: rem(710);
 		box-sizing: border-box;
 
 		@media (max-width: $w_mob_tbl) {
@@ -67,15 +57,6 @@
 		height: 100%;
 		overflow: hidden;
 		position: relative;
-		@media (max-width: rem(1300)) {
-			height: 100%;
-		}
-		@media (max-width: $w_mob_tbl) {
-			border-radius: initial;
-			.swiper-slide {
-				height: auto;
-			}
-		}
 
 		.swiper-button-pagination {
 			width: 100%;
@@ -93,26 +74,19 @@
 		}
 
 		&-item {
-			height: 100%;
 			position: relative;
 			overflow: hidden;
+			height: 100%;
+			min-height: rem(710);
+
 			display: flex;
 			align-items: center;
 
-			@media (max-width: rem(1440)) {
-				min-height: rem(453);
-			}
 			@media (max-width: rem(1300)) {
-				min-height: 100px;
-				max-height: rem(389);
+				min-height: 685px;
 			}
 
-			@media (max-width: $w_mob_tbl) {
-				height: 100%;
-				min-height: 374px;
-				display: flex;
-			}
-			@media (max-width: rem(360)) {
+			@media (max-width: rem(590)) {
 				min-height: rem(290);
 			}
 
@@ -210,9 +184,6 @@
 		&-title {
 			font-weight: 700;
 			font-size: 50px;
-			line-height: 1.2;
-			font-weight: 700;
-			font-size: 50px;
 			line-height: 120%;
 			color: #fff;
 
@@ -285,6 +256,12 @@
 		// 		left: 4%;
 		// 	}
 		// }
+	}
+
+	&__img {
+		display: flex;
+		width: 100%;
+		height: 100%;
 	}
 
 	&__bn {
