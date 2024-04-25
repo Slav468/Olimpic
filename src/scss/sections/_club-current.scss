@@ -67,8 +67,20 @@
 	&__text {
 		& p {
 			font-weight: 400;
-			font-size: 12px;
-			line-height: 167%;
+			font-size: 16px;
+			line-height: 150%;
+			color: #666;
+
+			@media (max-width: rem(1440)) {
+				font-weight: 400;
+				font-size: 14px;
+				line-height: 143%;
+			}
+			@media (max-width: rem(360)) {
+				font-weight: 400;
+				font-size: 12px;
+				line-height: 167%;
+			}
 		}
 	}
 
