@@ -7,6 +7,13 @@ import { flsModules } from './modules.js';
 
 import '../jQuery371.js';
 
+import SimpleBar from 'simplebar';
+import 'simplebar/dist/simplebar.css';
+
+// You will need a ResizeObserver polyfill for browsers that don't support it! (iOS Safari, Edge, ...)
+import ResizeObserver from 'resize-observer-polyfill';
+window.ResizeObserver = ResizeObserver;
+
 console.log(isMobile, flsModules);
 
 const toggle = document.querySelector('.header__toggle');
@@ -198,3 +205,19 @@ popupUploadButtons.forEach(button => {
 		});
 	});
 });
+
+// Scrollbar
+
+if (
+	document.getElementById('adv') ||
+	document.getElementById('dir-page') ||
+	document.getElementById('service-concept')
+) {
+	const advScroll = new SimpleBar(document.getElementById('adv'), {
+		autoHide: false,
+	});
+
+	const dirPageScroll = new SimpleBar(document.getElementById('dir-page'), {
+		autoHide: false,
+	});
+}
