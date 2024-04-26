@@ -5,10 +5,10 @@
 		<div id="top"></div>
 
 		<div class="wrapper">
-			@@include('html/_header-white.htm',{})
+			@@include('html/_header-normal.htm',{})
 
-			<div class="bread">
-				<div class="container">
+			<div class="bread__container">
+				<div class="bread">
 					<ul>
 						<li><a href="#">Главная</a></li>
 						<li>Наш центр</li>
@@ -19,25 +19,23 @@
 			</div>
 
 			<section class="main">
-				<div class="container">
+				<div class="corporate__banner corporate-banner__container">
+					<div class="corporate__banner-img corporate__banner-img_mobileView">
+						<img src="@img/content/aboutPic1.jpeg" alt="about image" />
+					</div>
+				</div>
+				<div class="main__container">
 					<div class="main__inner">
 						<div class="main__menu">
-							<div class="menu">
-								<div class="menu__item active">
-									<a href="#" class="menu__link active">Наш центр</a>
-									<a href="#" class="menu__link">Тренеры</a>
-									<a href="#" class="menu__link">Администрация</a>
-									<a href="#" class="menu__link">Правила клуба</a>
-									<a href="#" class="menu__link">Публичный договор</a>
-									<a href="#" class="menu__link">Политика конфиденциальности</a>
-								</div>
-							</div>
+							@@include('html/_aside-menu-simple.htm',{})
 						</div>
 
 						<div class="main__content">
 							<article>
 								<div class="text">
-									<img src="@img/content/aboutPic1.jpeg" alt="about" />
+									<div class="blog__article-img blog__article-img_desktopView">
+										<img src="@img/content/aboutPic1.jpeg" alt="about image" />
+									</div>
 									<p>
 										Наши дизайнеры и конструкторы отслеживают последние
 										тенденции моды, повышают свою квалификацию и всегда готовы

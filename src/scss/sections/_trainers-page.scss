@@ -34,32 +34,23 @@
 		@media (max-width: rem(1100)) {
 			overflow: auto;
 			flex-wrap: inherit;
-			padding-bottom: 10px;
-
-			&::-webkit-scrollbar {
-				width: 0;
-			}
 		}
 	}
 
 	&__cell {
-		min-width: rem(320);
-		max-height: rem(420);
+		width: calc((100% - 60px) / 4);
 		aspect-ratio: 320 / 420;
 		margin-bottom: 20px;
 		box-sizing: border-box;
-
-		// @media (max-width: 1350px) {
-		// 	// width: 50%;
-		// }
 
 		@media (max-width: 640px) {
 			width: 100%;
 		}
 
 		@media (max-width: $w_mob_tbl) {
-			width: 284px;
-			flex: 0 0 284px;
+			margin-bottom: rem(10);
+			width: 288px;
+			flex: 0 0 288px;
 		}
 	}
 
