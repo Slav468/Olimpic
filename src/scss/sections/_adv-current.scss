@@ -44,20 +44,16 @@
 		}
 
 		@media (max-width: rem(1190)) {
-			overflow: auto;
+			// overflow: auto;
 			flex-wrap: inherit;
-			padding-bottom: 10px;
-
-			&::-webkit-scrollbar {
-				width: 0;
-			}
 		}
 	}
 
 	&__cell {
 		width: 25%;
-		padding: 0;
+
 		box-sizing: border-box;
+		margin-bottom: rem(10);
 
 		@media (max-width: rem(1190)) {
 			width: 284px;
@@ -80,7 +76,7 @@
 			line-height: 147%;
 			@media (max-width: rem(1300)) {
 				font-size: rem(15);
-				height: rem(58);
+				height: rem(62);
 			}
 			@media (max-width: rem(991)) {
 				font-size: rem(14);

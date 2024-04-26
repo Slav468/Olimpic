@@ -73,6 +73,7 @@
 	},
 	"dependencies": {
 		"@fancyapps/ui": "^5.0.35",
-		"simplebar": "latest"
+		"resize-observer-polyfill": "^1.5.1",
+		"simplebar": "^6.2.5"
 	}
 }

@@ -1112,16 +1112,21 @@ img {
 	}
 }
 
-.scroll-container {
-	&::-webkit-scrollbar {
-		display: block;
-		height: 2px;
-		background-color: #e5e5e5;
-	}
+.simplebar-content {
+	display: flex;
+}
 
-	&::-webkit-scrollbar-thumb {
-		background-color: #727272;
-		opacity: 1;
-		display: block;
-	}
+.simplebar-track.simplebar-horizontal {
+	left: 0;
+	height: 2px !important;
+	background-color: #e5e5e5;
+	width: 90vw;
+	display: flex;
+	justify-self: center;
+	margin: 0 auto;
+}
+
+.simplebar-track.simplebar-horizontal .simplebar-scrollbar {
+	background-color: #727272;
+	height: 2px;
 }

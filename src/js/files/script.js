@@ -5,9 +5,18 @@ import { Fancybox } from '@fancyapps/ui';
 import '@fancyapps/ui/dist/fancybox/fancybox.css';
 import { flsModules } from './modules.js';
 
+import SimpleBar from 'simplebar';
+
+import 'simplebar/dist/simplebar.css';
+
+// You will need a ResizeObserver polyfill for browsers that don't support it! (iOS Safari, Edge, ...)
+import ResizeObserver from 'resize-observer-polyfill';
+window.ResizeObserver = ResizeObserver;
+
 import '../jQuery371.js';
 
 console.log(isMobile, flsModules);
+console.log(SimpleBar);
 
 const toggle = document.querySelector('.header__toggle');
 const header = document.querySelector('.header');
@@ -197,4 +206,8 @@ popupUploadButtons.forEach(button => {
 			}
 		});
 	});
+});
+
+const advScroll = new SimpleBar(document.getElementById('adv'), {
+	autoHide: false,
 });
