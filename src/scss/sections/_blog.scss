@@ -123,8 +123,9 @@
 			overflow: hidden;
 			text-overflow: ellipsis;
 
-			@media (max-width: rem(1200)) {
+			@media (max-width: rem(1300)) {
 				font-size: var(--font14);
+				height: rem(67);
 			}
 		}
 

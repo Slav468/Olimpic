@@ -439,7 +439,7 @@ function initSliders() {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			slidesPerView: 'auto',
 			freeMode: true,
-			spaceBetween: 34,
+			spaceBetween: 16,
 			scrollbar: {
 				el: '.trainer__scrollbar',
 				hide: false,
