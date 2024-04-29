@@ -5,22 +5,24 @@
 		<div id="top"></div>
 
 		<div class="wrapper">
-			@@include('html/_header.htm',{})
+			@@include('html/_header-normal.htm',{})
+
 			<div class="bread__container">
 				<div class="bread">
 					<ul>
 						<li><a href="#">Главная</a></li>
-						<li>Контакты</li>
+						<li><a href="#">Новости и акции</a></li>
+						<li>Начните Новый год с нашим клубом!</li>
 					</ul>
 
-					<h1>Контакты</h1>
+					<h1>Начните Новый год с нашим клубом!</h1>
 				</div>
 			</div>
 
-			@@include('html/_contacts.htm',{}) @@include('html/_footer.htm',{})
+			@@include('html/_blog-item.htm',{}) @@include('html/_footer.htm',{})
 		</div>
 
 		@@include('html/_dialogs.htm',{}) @@include('html/_mobile-menu.htm',{})
-		@@include('html/_button-link.htm',{}) @@include('html/_js.htm',{})
+		@@include('html/_js.htm',{})
 	</body>
 </html>

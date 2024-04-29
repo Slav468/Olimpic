@@ -451,19 +451,11 @@ function initSliders() {
 				},
 				1201: {
 					spaceBetween: 16,
-					slidesPerView: 4,
+					slidesPerView: 3,
 				},
 				991: {
 					spaceBetween: 16,
 					slidesPerView: 3,
-				},
-				860: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-				450: {
-					spaceBetween: 8,
-					slidesPerView: 2,
 				},
 			},
 		});

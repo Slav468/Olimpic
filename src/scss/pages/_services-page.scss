@@ -13,9 +13,8 @@
 	}
 
 	& .tabs {
-		width: fit-content;
+		width: 100%;
 		@media (max-width: rem(450)) {
-			max-width: fit-content;
 			width: 100%;
 		}
 	}

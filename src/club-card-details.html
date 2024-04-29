@@ -5,10 +5,10 @@
 		<div id="top"></div>
 
 		<div class="wrapper">
-			@@include('html/_header-white.htm',{})
+			@@include('html/_header-normal.htm',{})
 
-			<div class="bread">
-				<div class="container">
+			<div class="bread__container">
+				<div class="bread">
 					<ul>
 						<li><a href="#">Главная</a></li>
 						<li><a href="#">Клубные карты</a></li>
@@ -20,7 +20,7 @@
 			</div>
 
 			<section class="main">
-				<div class="container">
+				<div class="main__container">
 					<div class="main__inner">
 						<div class="main__menu">
 							<div class="menu">
@@ -33,7 +33,9 @@
 							</div>
 						</div>
 
-						@@include('html/_club-card-details.htm',{})
+						<div class="main__content club-details">
+							@@include('html/_club-card-details.htm',{})
+						</div>
 					</div>
 				</div>
 			</section>

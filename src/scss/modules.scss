@@ -575,31 +575,77 @@
 
 .cl-4 {
 	// padding: 0 11px;
-	width: 25%;
+	width: calc((100% - 16px * 3) / 4);
 
 	box-sizing: border-box;
 
-	@media (max-width: $w_mob_tbl) {
-		width: 33.333%;
+	@media (max-width: rem(1200)) {
+		width: calc((100% - 16px * 2) / 3);
 	}
 
-	@media (max-width: $w_mob) {
-		width: 100%;
+	@media (max-width: rem(991)) {
+		min-width: 288px;
 	}
 }
 
 .cl-5 {
-	// padding: 0 11px;
-	width: 17%;
+	padding: 0;
+	width: calc((100% - 16px * 4) / 5);
+	min-width: rem(288);
 	display: flex;
+
 	box-sizing: border-box;
 
-	@media (max-width: $w_mob_tbl) {
-		width: 33.333%;
+	@media (max-width: rem(1520)) {
+		width: calc((100% - 16px * 3) / 4);
+	}
+	@media (max-width: rem(1300)) {
+		width: calc((100% - 16px * 2) / 3);
+	}
+	@media (max-width: rem(839)) {
+		width: calc((100% - 16px * 1) / 2);
+	}
+	@media (max-width: rem(550)) {
+		width: 100%;
+		flex-direction: row;
+		gap: rem(12);
+
+		& .club-card__item-wrap {
+			width: 55%;
+			align-items: center;
+			justify-content: center;
+
+			padding: 6px 0 6px 6px;
+
+			& img {
+				width: 100%;
+			}
+		}
+
+		& .club-card__item-button {
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+			padding-right: 15px;
+			gap: 10px;
+		}
+
+		& .club-card__title {
+			display: none;
+			&-mob {
+				display: flex;
+				font-weight: 600;
+				font-size: 14px;
+				color: #333;
+				padding-top: rem(10);
+			}
+		}
 	}
 
-	@media (max-width: $w_mob) {
-		width: 100%;
+	@media (max-width: rem(320)) {
+		& .club-card__item-button {
+			padding-right: 6px;
+		}
 	}
 }
 
@@ -968,7 +1014,7 @@
 				display: block;
 
 				position: absolute;
-				top: -1px;
+				top: 3px;
 				left: 0;
 				z-index: 3;
 
@@ -1072,7 +1118,10 @@ img {
 }
 
 .checked {
-	color: var(--color-hov-bg);
+	font-weight: 700;
+	font-size: 14px;
+	line-height: 129%;
+	color: #333;
 }
 
 .page {
@@ -1110,6 +1159,18 @@ img {
 		display: flex;
 		border-radius: initial;
 	}
+}
+
+.scroll-container::-webkit-scrollbar {
+	display: block;
+	height: 2px;
+	background-color: #e5e5e5;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+	background-color: #727272;
+	opacity: 1;
+	display: block;
 }
 
 .simplebar-content {

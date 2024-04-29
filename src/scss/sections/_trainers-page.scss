@@ -27,9 +27,14 @@
 		padding-top: rem(30);
 		display: flex;
 		flex-wrap: wrap;
+
 		overflow: auto;
 		width: 100%;
 		gap: rem(20);
+
+		@media (max-width: 1384px) {
+			gap: rem(16);
+		}
 
 		@media (max-width: rem(1100)) {
 			overflow: auto;
@@ -39,16 +44,23 @@
 
 	&__cell {
 		width: calc((100% - 60px) / 4);
-		aspect-ratio: 320 / 420;
-		margin-bottom: 20px;
+		min-width: rem(320);
+
 		box-sizing: border-box;
+
+		@media (max-width: 1700px) {
+			width: calc((100% - 40px) / 3);
+		}
+		@media (max-width: 1384px) {
+			width: calc((100% - 16px) / 2);
+		}
 
 		@media (max-width: 640px) {
 			width: 100%;
 		}
 
 		@media (max-width: $w_mob_tbl) {
-			margin-bottom: rem(10);
+			margin-bottom: 10px;
 			width: 288px;
 			flex: 0 0 288px;
 		}

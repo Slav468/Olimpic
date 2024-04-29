@@ -208,6 +208,8 @@ popupUploadButtons.forEach(button => {
 	});
 });
 
-const advScroll = new SimpleBar(document.getElementById('adv'), {
-	autoHide: false,
-});
+// if (document.getElementById('adv') || document.getElementById('halls')) {
+// 	const advScroll = new SimpleBar(document.getElementById('adv'), {
+// 		autoHide: false,
+// 	});
+// }

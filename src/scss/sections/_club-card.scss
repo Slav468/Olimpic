@@ -4,6 +4,13 @@
 		gap: rem(30);
 	}
 
+	&__page {
+		.club-card__wrapper {
+			gap: rem(16);
+			flex-wrap: wrap;
+		}
+	}
+
 	&__wrapper {
 		display: flex;
 	}

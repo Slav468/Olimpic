@@ -1,23 +1,41 @@
 .club-details {
+	overflow: hidden;
 	&__inner {
 	}
 	&-content {
 		margin: 0 !important;
 	}
 	&__wrapper {
+		width: 100%;
+		overflow: auto;
 		@media (max-width: rem(650)) {
 		}
 	}
 
 	&__content {
+		width: 100%;
 		display: flex;
 		flex-direction: column;
-		gap: clamp(30px, 2%, 50px);
+		gap: rem(30);
+		overflow: hidden;
+
+		padding-left: rem(50);
+
+		@media (max-width: rem(1300)) {
+			padding-left: rem(25);
+		}
+		@media (max-width: rem(991)) {
+			padding-left: 0;
+		}
 	}
 
 	&__info {
 		display: flex;
 		gap: rem(35);
+
+		&-img {
+			min-width: rem(288);
+		}
 		@media (max-width: rem(650)) {
 			flex-direction: column;
 			align-items: center;
@@ -35,40 +53,60 @@
 	&__ab {
 		margin: 0 !important;
 		display: flex;
-		flex-direction: column;
+		// flex-direction: column;
+		align-items: center;
+		width: 100%;
+		max-width: 100%;
+		overflow: hidden;
+
 		@media (max-width: rem(991)) {
 			align-items: center;
 			justify-content: center;
 		}
 	}
 
+	&__tab-wrapper {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		overflow: hidden;
+	}
+
 	&__tab {
-		text-align: center;
-		flex-wrap: nowrap !important;
+		overflow: auto;
+		width: 100%;
 		&-title {
 			font-size: rem(16);
 			line-height: rem(24);
 			font-weight: 600;
 		}
+
+		&-content {
+			width: 100%;
+		}
 		@media (max-width: rem(991)) {
 			display: flex;
 			align-items: center;
 			justify-content: space-evenly;
-			gap: rem(20) rem(10);
 		}
 		& li {
+			text-align: center;
+			min-width: rem(130);
+			margin-bottom: rem(5) !important;
+
 			@media (max-width: rem(991)) {
 				white-space: wrap !important;
 			}
 		}
 		& li:last-child {
-			text-wrap: nowrap;
+			// text-wrap: nowrap;
 		}
 	}
 
 	&__all {
 		display: flex;
 		flex-direction: column;
+		gap: 10px;
 	}
 
 	&__list-ul {
@@ -82,6 +120,7 @@
 			font-weight: 500;
 			li {
 				list-style-type: disc;
+				list-style-position: inside;
 			}
 		}
 	}
@@ -94,26 +133,28 @@
 	}
 
 	&__price {
-		color: rgba(21, 54, 201, 1);
-		font-size: 35px;
 		font-weight: 700;
-		line-height: 24px;
-		text-align: left;
+		font-size: 21px !important;
+		color: #1536c9;
 		span {
-			font-size: rem(36);
 			font-weight: 800;
+			font-size: 35px;
+			line-height: 69%;
+			color: #1536c9;
 		}
 	}
 
 	&__total {
 		margin: 0 !important;
 
-		font-size: rem(20);
 		font-weight: 600;
+		font-size: 20px !important;
+		line-height: 120%;
+		color: #333;
 	}
 
 	&__button {
-		padding-top: rem(35);
+		padding-top: rem(20);
 	}
 
 	&__btn {

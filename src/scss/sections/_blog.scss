@@ -1,8 +1,9 @@
 .blog {
 	margin-top: 0;
-
+	.cl-4 {
+		margin-bottom: rem(10);
+	}
 	&__inner {
-		padding-right: 40px;
 		width: 100%;
 
 		box-sizing: border-box;
@@ -27,7 +28,7 @@
 
 		.rw {
 			flex-wrap: wrap;
-			@media (max-width: rem(798)) {
+			@media (max-width: rem(991)) {
 				flex-wrap: nowrap;
 				// width: 100%;
 				overflow: auto;
@@ -38,6 +39,13 @@
 	&__holder {
 		display: flex;
 		align-items: flex-start;
+	}
+
+	&__tabs {
+		width: fit-content;
+		@media (max-width: rem(520)) {
+			width: 100%;
+		}
 	}
 
 	&__text {
@@ -79,10 +87,6 @@
 		&-img {
 			position: relative;
 			overflow: hidden;
-
-			@media (max-width: rem(1440)) {
-				max-height: rem(182);
-			}
 
 			img {
 				width: 100%;

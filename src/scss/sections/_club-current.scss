@@ -135,6 +135,10 @@
 	}
 	& .button-card {
 		align-self: center;
-		display: none;
+		display: flex;
+	}
+
+	& .club-card__container {
+		padding: 0;
 	}
 }
