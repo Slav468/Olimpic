@@ -51,6 +51,9 @@
 			@media (max-width: rem(710)) {
 				align-self: flex-start;
 			}
+			@media (max-width: rem(450)) {
+				width: 100%;
+			}
 		}
 
 		&-right {
@@ -102,7 +105,9 @@
 	}
 
 	&__logo {
-		display: table;
+		display: flex;
+		flex-direction: column;
+		gap: rem(6);
 		margin-right: 175px;
 
 		@media (max-width: rem(1440)) {
@@ -117,7 +122,21 @@
 			width: 100%;
 			flex-direction: row;
 			gap: rem(40);
-			text-align: center;
+			text-align: start;
+		}
+
+		&-text {
+			font-weight: 500;
+			font-size: 16px;
+			color: #fff;
+
+			display: flex;
+			flex-direction: column;
+			width: fit-content;
+
+			@media (max-width: rem(450)) {
+				font-size: 15px;
+			}
 		}
 
 		span {

@@ -468,6 +468,12 @@
 					font-weight: 400 !important;
 				}
 			}
+
+			&_dark {
+				&::before {
+					filter: brightness(0);
+				}
+			}
 		}
 
 		&-tt {
@@ -695,7 +701,7 @@
 	}
 
 	&-bottom {
-		padding: 20px 0;
+		padding: 22px 0;
 
 		box-sizing: border-box;
 		background: rgba(255, 255, 255, 0.2);
@@ -999,11 +1005,11 @@
 							}
 						}
 
-						@media (min-width: $w_mob_tbl) {
-							&:first-of-type {
-								display: none;
-							}
-						}
+						// @media (min-width: $w_mob_tbl) {
+						// 	&:first-of-type {
+						// 		display: none;
+						// 	}
+						// }
 
 						a {
 							text-transform: uppercase;

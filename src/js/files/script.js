@@ -144,7 +144,7 @@ $(document).ready(function () {
 			$('.dialogs .popup').hide();
 			$('.dialogs .thanks-popup').hide();
 		});
-		$('body').css({ 'overflow-y': 'auto' });
+		$('body').css({ 'overflow-y': 'visible' });
 	});
 	$(document).keyup(function (e) {
 		if (e.keyCode === 27) $('.dialogs .popup.active .close').click(); // esc

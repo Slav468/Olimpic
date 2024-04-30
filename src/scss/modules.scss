@@ -589,7 +589,6 @@
 }
 
 .cl-5 {
-	padding: 0;
 	width: calc((100% - 16px * 4) / 5);
 	min-width: rem(288);
 	display: flex;
@@ -599,7 +598,7 @@
 	@media (max-width: rem(1520)) {
 		width: calc((100% - 16px * 3) / 4);
 	}
-	@media (max-width: rem(1300)) {
+	@media (max-width: rem(1299)) {
 		width: calc((100% - 16px * 2) / 3);
 	}
 	@media (max-width: rem(839)) {

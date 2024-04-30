@@ -29,11 +29,12 @@
 		padding: rem(14) rem(14);
 		overflow: hidden;
 		width: 100%;
-		height: rem(100);
+		// height: rem(100);
+		height: auto;
 
 		display: flex;
 		flex-direction: column;
-		gap: rem(15);
+
 		position: absolute;
 		bottom: -1px;
 		border: 1px solid $borderCard;
@@ -43,6 +44,8 @@
 
 		@media (max-width: $w_mob_tbl) {
 			bottom: 0;
+			gap: 0;
+			justify-content: space-between;
 		}
 	}
 
@@ -68,12 +71,32 @@
 			font-weight: 500;
 			font-size: var(--font12);
 			color: #929292;
+
+			display: flex;
+			height: rem(32);
+
+			overflow: hidden;
+			@media (max-width: $w_mob_tbl) {
+				height: rem(36);
+			}
 		}
 
 		& p {
-			color: var(----color-bred);
+			color: #333;
 			font-weight: 400;
 			font-size: 18px;
+			overflow: hidden;
+
+			display: flex;
+
+			height: rem(50);
+
+			overflow: hidden;
+
+			@media (max-width: $w_mob_tbl) {
+				font-weight: 400;
+				font-size: 16px;
+			}
 		}
 	}
 }

@@ -1,4 +1,4 @@
-.frm {
+.form {
 	&__container {
 		@media (max-width: rem(698)) {
 			padding: 0;
@@ -82,6 +82,9 @@
 
 				&:last-of-type {
 					text-align: center;
+					display: flex;
+					flex-direction: column;
+					gap: rem(10);
 				}
 			}
 		}
