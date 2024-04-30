@@ -2,8 +2,21 @@
 	color: var(--color-text);
 	width: 100%;
 
+	&__text {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 150%;
+		color: #333;
+
+		@media (max-width: rem(450)) {
+			font-weight: 400;
+			font-size: 12px;
+		}
+	}
+
 	&__inner {
 		width: 100%;
+		padding: 0;
 	}
 
 	&__item {
@@ -24,7 +37,6 @@
 	}
 
 	&__row {
-		padding-top: rem(30);
 		display: flex;
 		flex-wrap: wrap;
 
@@ -43,10 +55,12 @@
 	}
 
 	&__cell {
-		width: calc((100% - 60px) / 4);
-		min-width: rem(320);
+		width: calc((100% - 70px) / 4);
+		// min-width: rem(320);
 
 		box-sizing: border-box;
+		border-radius: var(--radius8);
+		overflow: hidden;
 
 		@media (max-width: 1700px) {
 			width: calc((100% - 40px) / 3);
@@ -60,7 +74,7 @@
 		}
 
 		@media (max-width: $w_mob_tbl) {
-			margin-bottom: 10px;
+			margin-bottom: 5px;
 			width: 288px;
 			flex: 0 0 288px;
 		}
@@ -96,14 +110,17 @@
 			top: 0;
 			left: 0;
 			z-index: 2;
+			border-radius: var(--radius8);
+			overflow: hidden;
 
 			img {
 				width: 100%;
+				border-radius: var(--radius8);
 			}
 		}
 
 		&-bottom {
-			padding: 15px 15px 25px;
+			padding: 10px 15px 10px;
 			box-sizing: border-box;
 			width: 100%;
 			max-height: fit-content;
@@ -121,12 +138,25 @@
 			flex-direction: column;
 			justify-content: space-between;
 			gap: rem(10);
+
+			@media (max-width: rem(450)) {
+				gap: 0;
+			}
+
+			& .button {
+				align-self: center;
+			}
 		}
 
 		&-pos {
 			font-size: var(--font13);
 			font-weight: 600;
 			color: var(--color-text-bloq);
+			overflow: hidden;
+
+			@media (max-width: rem(450)) {
+				font-size: var(--font12);
+			}
 		}
 
 		&-name {

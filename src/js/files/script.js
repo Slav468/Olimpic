@@ -137,7 +137,7 @@ $(document).ready(function () {
 	);
 
 	// closing popups
-	$('.dialogs').on('click touch', '.close, .close-bg', function () {
+	$('.dialogs').on('click touch', '.close, #close, .close-bg', function () {
 		$('.dialogs .popup').removeClass('active');
 		$('.dialogs').animate({ opacity: 0 }, 200, function () {
 			$('.dialogs').hide();
