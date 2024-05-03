@@ -213,7 +213,7 @@ function initSliders() {
 			breakpoints: {
 				1301: {
 					spaceBetween: 16,
-					slidesPerView: 4,
+					slidesPerView: 5,
 				},
 				1201: {
 					spaceBetween: 16,
