@@ -5,13 +5,85 @@
 	}
 
 	&__page {
+		&-bread {
+			& .bread {
+				margin: 10px 0 34px;
+				@media (max-width: rem(1300)) {
+					margin: 10px 0 28px;
+				}
+				@media (max-width: rem(360)) {
+					margin: 6px 0 28px;
+				}
+			}
+		}
 		.club-card__wrapper {
-			gap: rem(16);
+			gap: rem(20);
 			flex-wrap: wrap;
+			@media (max-width: rem(1440)) {
+				gap: rem(30);
+			}
+			@media (max-width: rem(1300)) {
+				gap: rem(16);
+			}
+		}
+
+		.club-card__inner {
+			gap: 35px;
+			@media (max-width: rem(1440)) {
+				gap: rem(35);
+
+				.club-card__list-wrap {
+					padding-top: rem(20);
+				}
+			}
+			@media (max-width: rem(1300)) {
+				gap: rem(30);
+				.club-card__list-wrap {
+					padding-top: rem(40);
+				}
+			}
+
+			@media (max-width: rem(360)) {
+				.club-card__text {
+					font-weight: 400;
+					font-size: 12px;
+					line-height: 167%;
+				}
+
+				.club-card__list-wrap {
+					padding-top: rem(0);
+				}
+			}
+		}
+
+		.club-card__item {
+			gap: 0;
+			&-button {
+				margin-top: rem(5);
+				@media (max-width: rem(1300)) {
+					margin-top: 16px;
+				}
+			}
+
+			@media (max-width: rem(1300)) {
+				.club-card__title {
+					font-weight: 600;
+					font-size: 16px;
+					color: #333;
+				}
+			}
+			@media (max-width: rem(360)) {
+			}
 		}
 
 		& .button {
 			padding: 12px 22px;
+			@media (max-width: rem(360)) {
+				padding: 6px 10px;
+				min-height: rem(40);
+				font-weight: 600;
+				font-size: 12px;
+			}
 		}
 
 		@media (max-width: rem(450)) {
@@ -94,9 +166,9 @@
 		}
 	}
 	&__text {
-		font-size: rem(16);
-		font-weight: 500;
-		line-height: rem(22);
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 140%;
 
 		@media (max-width: rem(450)) {
 			font-weight: 400;

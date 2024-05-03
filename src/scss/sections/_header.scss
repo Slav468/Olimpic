@@ -64,7 +64,6 @@
 		}
 
 		@media (max-width: rem(360)) {
-			max-width: rem(63);
 		}
 
 		&-img {
@@ -76,6 +75,11 @@
 			@media (max-width: rem(1355)) {
 				width: 75px;
 				height: 73px;
+			}
+
+			@media (max-width: rem(991)) {
+				width: 65px;
+				height: 65px;
 			}
 
 			& img {
@@ -479,7 +483,8 @@
 		&-tt {
 			margin-bottom: 2px;
 			font-size: var(--font14);
-			font-weight: 500;
+			font-weight: 700;
+
 			color: var(--c-black);
 
 			&_white {
@@ -494,14 +499,14 @@
 			}
 			@media (max-width: rem(1440)) {
 				font-size: 12px;
-				font-weight: 500;
+				font-weight: 700;
 				line-height: 14.63px;
 			}
 		}
 
 		&-tx {
 			font-size: var(--font14);
-			font-weight: 700;
+			font-weight: 500;
 			color: var(--c-black);
 			&_white {
 				font-weight: 500;
@@ -514,7 +519,7 @@
 			}
 			@media (max-width: rem(1440)) {
 				font-size: 12px;
-				font-weight: 700;
+				font-weight: 500;
 				line-height: 14.63px;
 			}
 		}
@@ -701,10 +706,17 @@
 	}
 
 	&-bottom {
-		padding: 22px 0;
+		padding: 23px 0;
 
 		box-sizing: border-box;
 		background: rgba(255, 255, 255, 0.2);
+
+		@media (max-width: rem(1440)) {
+			padding: 20px 0;
+		}
+		@media (max-width: rem(1300)) {
+			padding: 25px 0;
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			padding: 80px 0 70px;

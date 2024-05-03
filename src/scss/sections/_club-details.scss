@@ -1,6 +1,14 @@
 .club-details {
 	overflow: hidden;
-	&__inner {
+	@media (max-width: rem(450)) {
+		padding-bottom: rem(35) !important;
+	}
+	&__bread {
+		@media (max-width: rem(360)) {
+			& .bread {
+				margin: 6px 0 23px;
+			}
+		}
 	}
 	&-content {
 		margin: 0 !important;
@@ -14,32 +22,74 @@
 
 	&__content {
 		width: 100%;
-		display: flex;
-		flex-direction: column;
-		gap: rem(30);
+
 		overflow: hidden;
 
-		padding-left: rem(50);
+		border-radius: var(--radius8);
 
 		@media (max-width: rem(1300)) {
-			padding-left: rem(25);
+			padding-left: rem(20);
 		}
 		@media (max-width: rem(991)) {
 			padding-left: 0;
+		}
+
+		&-wrapper {
+			display: flex;
+			flex-direction: column;
+			gap: rem(22);
+			@media (max-width: rem(1300)) {
+				gap: rem(25);
+			}
+			@media (max-width: rem(360)) {
+				gap: rem(30);
+			}
+		}
+	}
+
+	&__slide {
+		width: 180px !important;
+		min-width: 108px;
+		padding: 0px 25px !important;
+		@media (max-width: rem(1355)) {
+			padding: 5px 5px !important;
+		}
+	}
+	&__slide:last-child {
+		text-wrap: nowrap !important;
+		@media (max-width: rem(1440)) {
+			text-wrap: wrap !important;
 		}
 	}
 
 	&__info {
 		display: flex;
 		gap: rem(35);
+		@media (max-width: rem(1300)) {
+			gap: rem(10);
+		}
 
 		&-img {
 			min-width: rem(288);
+			@media (max-width: rem(1300)) {
+				width: 65%;
+			}
+
+			@media (max-width: rem(360)) {
+				width: 100%;
+				align-items: center;
+				justify-content: center;
+				display: flex;
+				& img {
+					align-self: center;
+				}
+			}
 		}
 		@media (max-width: rem(650)) {
 			flex-direction: column;
 			align-items: center;
 			justify-content: center;
+			gap: 22px;
 		}
 	}
 
@@ -48,6 +98,34 @@
 		align-self: center;
 		font-weight: 600;
 		font-size: rem(24);
+		@media (max-width: rem(450)) {
+			align-self: flex-start;
+			font-weight: 600;
+			font-size: 18px;
+			line-height: 133%;
+			color: #333;
+		}
+	}
+
+	&__text {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 140%;
+		color: #333;
+		@media (max-width: rem(450)) {
+			font-weight: 400;
+			font-size: 12px;
+			line-height: 167%;
+			color: #333;
+
+			& > li {
+				padding-left: rem(10);
+			}
+		}
+
+		& li {
+			padding-left: rem(10);
+		}
 	}
 
 	&__ab {
@@ -75,10 +153,22 @@
 	&__tab {
 		overflow: auto;
 		width: 100%;
+		margin-bottom: rem(35) !important;
+
+		@media (max-width: rem(360)) {
+			margin-bottom: rem(22) !important;
+		}
 		&-title {
 			font-size: rem(16);
 			line-height: rem(24);
 			font-weight: 600;
+			margin: 0;
+			@media (max-width: rem(450)) {
+				font-weight: 600;
+				font-size: 14px;
+				line-height: 143%;
+				color: #333;
+			}
 		}
 
 		&-content {
@@ -91,7 +181,6 @@
 		}
 		& li {
 			text-align: center;
-			min-width: rem(130);
 
 			@media (max-width: rem(991)) {
 				white-space: wrap !important;
@@ -105,7 +194,12 @@
 	&__all {
 		display: flex;
 		flex-direction: column;
-		gap: 10px;
+		gap: 30px;
+		padding-left: rem(33);
+		@media (max-width: rem(360)) {
+			padding-left: rem(0);
+			gap: 20px;
+		}
 	}
 
 	&__list-ul {
@@ -114,46 +208,82 @@
 		p {
 			font-weight: 500;
 			font-size: rem(16) !important;
+			@media (max-width: rem(450)) {
+				font-weight: 500;
+				font-size: 12px !important;
+				line-height: 167%;
+				color: #333;
+			}
 		}
 		ul {
 			font-weight: 500;
 			li {
 				list-style-type: disc;
 				list-style-position: inside;
+				@media (max-width: rem(450)) {
+					font-weight: 400;
+					font-size: 12px !important;
+					line-height: 167%;
+					color: #333;
+				}
 			}
 		}
 	}
 
 	&__cost {
-		padding-top: rem(50);
+		padding-top: rem(27);
 		display: flex;
 		flex-direction: column;
 		gap: rem(10);
+		@media (max-width: rem(450)) {
+			padding-top: rem(0);
+			gap: 0;
+		}
 	}
 
 	&__price {
 		font-weight: 700;
 		font-size: 21px !important;
 		color: #1536c9;
+		@media (max-width: rem(450)) {
+			font-weight: 700;
+			font-size: 18px;
+			line-height: 133%;
+		}
 		span {
 			font-weight: 800;
 			font-size: 35px;
 			line-height: 69%;
 			color: #1536c9;
+			@media (max-width: rem(450)) {
+				font-weight: 800;
+				font-size: 30px;
+				line-height: 100%;
+			}
 		}
 	}
 
 	&__total {
 		margin: 0 !important;
+		display: block !important;
 
 		font-weight: 600;
 		font-size: 20px !important;
 		line-height: 120%;
 		color: #333;
+
+		@media (max-width: rem(450)) {
+			font-weight: 600;
+			font-size: 16px !important;
+			line-height: 125%;
+			color: #333;
+		}
 	}
 
 	&__button {
-		padding-top: rem(20);
+		@media (max-width: rem(450)) {
+			padding: 0;
+		}
 	}
 
 	&__btn {

@@ -319,7 +319,7 @@
 	}
 
 	@media (max-width: rem(1300)) {
-		margin: 10px 0 40px;
+		margin: 10px 0 50px;
 	}
 	@media (max-width: rem(360)) {
 		margin: 10px 0 30px;
@@ -383,6 +383,9 @@
 		display: flex;
 		align-items: flex-start;
 		gap: rem(40);
+		@media (max-width: rem(1440)) {
+			gap: rem(30);
+		}
 		@media (max-width: rem(1300)) {
 			gap: rem(20);
 		}
@@ -590,14 +593,14 @@
 }
 
 .cl-5 {
-	width: calc((100% - 16px * 4) / 5);
+	width: calc((100% - 20px * 4) / 5);
 	min-width: rem(288);
 	display: flex;
 
 	box-sizing: border-box;
 
 	@media (max-width: rem(1520)) {
-		width: calc((100% - 16px * 3) / 4);
+		width: calc((100% - 30px * 3) / 4);
 	}
 	@media (max-width: rem(1299)) {
 		width: calc((100% - 16px * 2) / 3);
@@ -605,17 +608,21 @@
 	@media (max-width: rem(839)) {
 		width: calc((100% - 16px * 1) / 2);
 	}
-	@media (max-width: rem(550)) {
+	@media (max-width: rem(360)) {
 		width: 100%;
 		flex-direction: row;
 		gap: rem(12);
 		padding: 6px;
 
+		& .club-card__wrapper {
+			gap: rem(16);
+		}
+
 		& .club-card__item-wrap {
 			align-items: center;
 			justify-content: center;
 			height: 100%;
-			width: 65%;
+			width: 87%;
 
 			& img {
 				width: 100%;
@@ -634,22 +641,23 @@
 
 		& .club-card__title {
 			display: none;
+			color: #333;
 			&-mob {
+				height: rem(43);
 				display: flex;
 				font-weight: 600;
-				font-size: 14px;
-				color: #333;
+				font-size: 12px;
+
+				overflow: hidden;
 			}
 		}
 
 		& .club-card__item-button {
 			padding: 0;
-		}
-	}
-
-	@media (max-width: rem(320)) {
-		& .club-card__item-button {
-			padding-right: 6px;
+			margin: 0;
+			gap: 6px;
+			justify-content: center;
+			padding-left: rem(6);
 		}
 	}
 }
@@ -1006,6 +1014,8 @@
 
 			color: var(--c-black);
 			font-weight: 500;
+			font-size: 14px;
+			line-height: 129%;
 			border-right: 1px solid var(--color-border2);
 			border-bottom: 1px solid var(--color-border2);
 			&:first-child {
@@ -1019,7 +1029,7 @@
 				display: block;
 
 				position: absolute;
-				top: 3px;
+				top: 2px;
 				left: 0;
 				z-index: 3;
 
@@ -1057,6 +1067,16 @@
 				&:before {
 					opacity: 1;
 				}
+			}
+
+			@media (max-width: rem(450)) {
+				height: rem(45);
+				padding: rem(3) rem(5) 0;
+				font-weight: 500;
+				font-size: 12px;
+				line-height: 117%;
+				text-align: center;
+				color: #333;
 			}
 		}
 	}

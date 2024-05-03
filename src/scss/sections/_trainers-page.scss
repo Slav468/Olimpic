@@ -1,6 +1,18 @@
 .trainers-page {
 	color: var(--color-text);
 	width: 100%;
+	gap: rem(30);
+	@media (max-width: 1300px) {
+		gap: 20px;
+	}
+
+	@media (max-width: 991px) {
+		gap: 30px;
+	}
+
+	@media (max-width: rem(450)) {
+		gap: 25px;
+	}
 
 	&__text {
 		font-weight: 400;
@@ -11,6 +23,7 @@
 		@media (max-width: rem(450)) {
 			font-weight: 400;
 			font-size: 12px;
+			line-height: 160%;
 		}
 	}
 
@@ -42,35 +55,44 @@
 
 		overflow: auto;
 		width: 100%;
-		gap: rem(20);
+		column-gap: rem(24);
+		row-gap: rem(30);
 
-		@media (max-width: 1384px) {
-			gap: rem(16);
+		@media (max-width: 1440px) {
+			column-gap: rem(30);
+			row-gap: rem(30);
+		}
+		@media (max-width: 1300px) {
+			column-gap: rem(18);
+			row-gap: rem(18);
 		}
 
-		@media (max-width: rem(1100)) {
+		@media (max-width: rem(991)) {
 			overflow: auto;
 			flex-wrap: inherit;
 		}
 	}
 
 	&__cell {
-		width: calc((100% - 70px) / 4);
+		width: calc((100% - 24px * 3) / 4);
 		// min-width: rem(320);
 
 		box-sizing: border-box;
 		border-radius: var(--radius8);
 		overflow: hidden;
 
-		@media (max-width: 1700px) {
-			width: calc((100% - 40px) / 3);
-		}
-		@media (max-width: 1384px) {
-			width: calc((100% - 16px) / 2);
+		@media (max-width: 1440px) {
+			width: calc((100% - (30px * 2 + 40px)) / 3);
 		}
 
-		@media (max-width: 640px) {
-			width: 100%;
+		@media (max-width: 1300px) {
+			width: calc((100% - (18px * 2)) / 3);
+			max-width: rem(286);
+		}
+
+		@media (max-width: 1200px) {
+			width: calc(50% - 9px);
+			max-width: none;
 		}
 
 		@media (max-width: $w_mob_tbl) {
@@ -78,10 +100,13 @@
 			width: 288px;
 			flex: 0 0 288px;
 		}
+		@media (max-width: 640px) {
+			width: 100%;
+		}
 	}
 
 	&__it {
-		height: rem(420);
+		height: rem(425);
 		display: flex;
 		align-items: flex-end;
 		justify-content: flex-end;
@@ -102,6 +127,17 @@
 					height: auto;
 				}
 			}
+		}
+
+		@media (max-width: 1440px) {
+			height: rem(425);
+		}
+		@media (max-width: 1300px) {
+			height: rem(378);
+		}
+
+		@media (max-width: rem(991)) {
+			height: 365px;
 		}
 
 		&-img {
@@ -137,7 +173,6 @@
 			display: flex;
 			flex-direction: column;
 			justify-content: space-between;
-			gap: rem(10);
 
 			@media (max-width: rem(450)) {
 				gap: 0;
@@ -149,23 +184,32 @@
 		}
 
 		&-pos {
+			max-width: 100%;
+			height: rem(35);
 			font-size: var(--font13);
 			font-weight: 600;
 			color: var(--color-text-bloq);
 			overflow: hidden;
 
-			@media (max-width: rem(450)) {
+			@media (max-width: rem(1300)) {
 				font-size: var(--font12);
 			}
 		}
 
 		&-name {
+			margin: 0;
+			display: flex;
 			height: rem(50);
 			font-size: var(--font18);
 			overflow: hidden;
+			margin-top: rem(10);
 
-			@media (max-width: $w_mob_tbl) {
-				font-size: var(--font16);
+			@media (max-width: rem(1300)) {
+				font-weight: 400;
+				font-size: rem(16);
+				color: #333;
+				height: rem(42);
+				margin: 0;
 			}
 		}
 
