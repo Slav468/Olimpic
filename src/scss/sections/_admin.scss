@@ -25,7 +25,7 @@
 			font-weight: 400;
 			font-size: 16px;
 			line-height: 150%;
-			color: #333;
+			color: $textWhite;
 
 			@media (max-width: rem(360)) {
 				font-weight: 400;
@@ -65,6 +65,8 @@
 		margin-bottom: 10px;
 
 		box-sizing: border-box;
+		border-radius: var(--radius8);
+		border: 1px solid #666;
 
 		@media (max-width: 1440px) {
 			max-width: rem(332);
@@ -93,7 +95,6 @@
 		transition: 0.3s;
 		border-radius: var(--radius8);
 		overflow: hidden;
-		border: 1px solid var(--color-border3);
 
 		&:hover {
 			box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);

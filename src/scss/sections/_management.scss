@@ -28,6 +28,8 @@
 	}
 
 	&__slide {
+		// border: 1px solid $cardBorderDark;
+		border-radius: 8px;
 		@media (max-width: rem(360)) {
 			width: 288px;
 		}
@@ -97,6 +99,7 @@
 		}
 
 		p {
+			color: $textWhite;
 			b {
 				font-weight: 600;
 			}
@@ -107,7 +110,7 @@
 
 			font-weight: 600;
 			font-size: var(--font17);
-			color: var(--color-bul);
+			color: $blokBackDark;
 			font-style: italic;
 
 			@media (max-width: rem(1440)) {

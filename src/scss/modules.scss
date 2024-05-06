@@ -60,7 +60,7 @@
 
 	&-second {
 		color: var(--color-white);
-		background-color: var(--color-bul);
+		background-color: $blokBackDark;
 		border-radius: var(--radius5);
 
 		&:hover {
@@ -69,11 +69,12 @@
 	}
 
 	&-bord {
-		border: 1px solid var(--color-bul);
-		color: var(--color-bul);
+		border: 1px solid $blokBackDark;
+		color: $blokBackDark;
+		background-color: $sectionBackDark;
 
 		&:hover {
-			background-color: var(--color-bul);
+			background-color: $blokBackDark;
 			color: var(--c-white);
 		}
 	}
@@ -198,7 +199,7 @@
 			&:hover {
 				& svg {
 					& path {
-						fill: var(--color-bul);
+						fill: $blokBackDark;
 					}
 				}
 			}
@@ -285,7 +286,7 @@
 			}
 
 			&-active {
-				background: var(--color-bul);
+				background: $blokBackDark;
 			}
 
 			.banner-main & {
@@ -293,7 +294,7 @@
 				background: var(--c-white);
 
 				&-active {
-					background: var(--color-bul) !important;
+					background: $blokBackDark;
 				}
 			}
 		}
@@ -345,7 +346,7 @@
 			display: inline-flex;
 			align-items: center;
 			margin-bottom: 0;
-			color: var(--color-bul);
+			color: $blokBackDark;
 			font-size: var(--font15);
 
 			@media (max-width: $w_mob_tbl) {
@@ -356,7 +357,7 @@
 				color: var(--color-bred);
 
 				&:hover {
-					color: var(--color-bul);
+					color: $blokBackDark;
 				}
 			}
 
@@ -533,6 +534,7 @@
 		padding: 27px 30px;
 		box-sizing: border-box;
 		border: 1px solid var(--color-border2);
+		background-color: $textWhite;
 	}
 
 	&__content {
@@ -925,7 +927,7 @@
 
 		&.active {
 			font-weight: 600;
-			color: var(--color-bul);
+			color: $blokBackDark;
 		}
 
 		@media (max-width: $w_mob_tbl) {
@@ -975,7 +977,7 @@
 				left: 0;
 				z-index: 3;
 
-				background: var(--color-bul);
+				background: $blokBackDark;
 				opacity: 0;
 
 				@media (max-width: $w_mob_tbl) {
@@ -1040,7 +1042,7 @@ img {
 	&__link {
 		font-weight: 600;
 		font-size: var(--font20);
-		color: var(--color-bul);
+		color: $blokBackDark;
 
 		@media (max-width: $w_mob_tbl) {
 			display: none;
@@ -1063,6 +1065,7 @@ img {
 		font-weight: 500;
 		font-size: var(--font18);
 		line-height: 156%;
+		color: $textWhite;
 		@media (max-width: rem(1300)) {
 			font-size: var(--font16);
 		}
@@ -1076,7 +1079,7 @@ img {
 	font-weight: 700;
 	font-size: 14px;
 	line-height: 129%;
-	color: #333;
+	color: $textWhite;
 }
 
 .page {
@@ -1119,11 +1122,11 @@ img {
 .scroll-container::-webkit-scrollbar {
 	display: block;
 	height: 2px;
-	background-color: #e5e5e5;
+	background-color: $scrollTrackDark;
 }
 
 .scroll-container::-webkit-scrollbar-thumb {
-	background-color: #727272;
+	background-color: $scrollThumbDark;
 	opacity: 1;
 	display: block;
 }

@@ -66,7 +66,7 @@
 
 			font-size: var(--font20);
 			font-weight: 600;
-			color: var(--color-text);
+			color: $textWhite;
 
 			@media (max-width: rem(360)) {
 				font-size: rem(16);
@@ -78,10 +78,11 @@
 			width: 100%;
 			display: block;
 			font-size: var(--font13);
-			color: var(--color-text2);
+			color: $textWhite;
 		}
 
 		&-tx {
+			color: $textWhite;
 			max-width: 680px;
 			font-size: var(--font18);
 
@@ -97,6 +98,7 @@
 			display: flex;
 			align-items: center;
 			flex-wrap: wrap;
+			gap: rem(23);
 			font-size: var(--font18);
 
 			@media (max-width: $w_mob_tbl) {
@@ -117,6 +119,7 @@
 
 			& span,
 			& a {
+				color: $textWhite;
 				font-size: var(--font18);
 				@media (max-width: rem(1440)) {
 					font-size: var(--font16);

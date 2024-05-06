@@ -179,6 +179,7 @@ body {
 
 // Подключение стилей общих элементов проекта
 //  ===================================================================
+@import 'variable';
 @import 'common';
 // @import 'common-concept';
 
@@ -190,7 +191,6 @@ body {
 // Подключение стилей отдельных страниц
 //  ===================================================================
 @import 'layout';
-@import 'variable';
 @import 'swiper';
 @import 'sections/index';
 @import 'modules';

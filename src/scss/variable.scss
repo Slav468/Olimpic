@@ -14,6 +14,8 @@ $w_laptop: 1500px;
 
 $w_min: 320px;
 $w_max: 2560px;
+
+// color scheme
 $header-main-back-color: rgba(255, 255, 255, 0.2);
 $header-white-back: rgb(51, 51, 51);
 $swiperBtnBack: rgba(255, 255, 255, 0.3);
@@ -23,6 +25,23 @@ $borderCard: #eaeaea;
 
 $shadow: rgba(0, 0, 0, 0.15);
 
+$bodyDark: #464646;
+$headerMenuDark: #242424;
+$menuDark: #333333;
+$menuDarkBorder: #555555;
+$sectionBackDark: #393838;
+$blokBackDark: #427ae2;
+$textWhite: #ffffff;
+$textBlack: #000000;
+$textLightBlack: #666666;
+
+$cardBorderDark: #eeeeee;
+
+$scrollTrackDark: #3f3f3f;
+$scrollThumbDark: #1f1f1f;
+
+// Radius
+$radius8: 8px;
 html {
 	--doc-padding: 40px;
 	--doc-font-size: 16px;

@@ -359,7 +359,7 @@ function initSliders() {
 			},
 			breakpoints: {
 				1550: {
-					spaceBetween: 30,
+					spaceBetween: 20,
 					slidesPerView: 5,
 				},
 				1200: {

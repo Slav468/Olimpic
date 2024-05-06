@@ -77,8 +77,12 @@
 			width: 100%;
 			max-width: none !important;
 		}
+		& h2 {
+			color: $menuDark;
+		}
 
 		p {
+			color: $menuDark;
 			& a {
 				color: #427ae2;
 				text-decoration: underline;
@@ -122,6 +126,7 @@
 	&__tx {
 		font-size: var(--font18);
 		font-weight: 500;
+		color: $menuDark;
 
 		@media (max-width: rem(1300)) {
 			font-size: rem(16);

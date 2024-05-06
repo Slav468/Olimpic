@@ -125,13 +125,11 @@
 			padding: 10px 40px 10px 20px;
 			font-size: 14px;
 			font-weight: 600;
-
+			color: $textWhite;
 			position: relative;
 			text-transform: uppercase;
-
 			border: 2px solid var(--color-btn);
 			border-radius: var(--radius8);
-
 			cursor: pointer;
 
 			&:after {
@@ -151,6 +149,8 @@
 				background-repeat: no-repeat;
 				background-position: center;
 				transition: 0.3s;
+
+				filter: brightness(5);
 
 				.opn & {
 					transform: rotate(180deg);
@@ -208,18 +208,20 @@
 		&-item {
 			max-width: 205px;
 			padding: 10px 10px 10px 32px;
-
 			position: relative;
-
-			border: 2px solid var(--color-border);
+			border: 2px solid $textWhite;
 			border-radius: var(--radius6);
 
+			background-color: $blokBackDark;
 			@media (max-width: rem(1300)) {
 				padding: 10px 10px 10px 20px;
 				max-width: rem(170);
 				&:last-child {
 					max-width: rem(145);
 				}
+			}
+			@media (max-width: rem(1200)) {
+				background-color: transparent;
 			}
 			@media (max-width: $w_mob_tbl) {
 				border: none;
@@ -257,6 +259,7 @@
 			&_address {
 				&:before {
 					background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTMiIGhlaWdodD0iMTUiIHZpZXdCb3g9IjAgMCAxMyAxNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTYuNTI1NDcgMEMxMC4xMDkyIDAuMDEzODEyMiAxMy4wMTQgMi44ODE0OCAxMi45OTk5IDYuMzkxNzRWNi40NjE0NkMxMi45NTE2IDguOTcwMDEgMTEuNDEzOSAxMS4wNTE3IDEwLjEzMjcgMTIuMzU2QzkuNzY4MDUgMTIuNzI4OSA5LjM3OTk0IDEzLjA4NjcgOC45Nzk3MyAxMy40MjA4QzguNzQwMDEgMTMuNjIxNCA4LjM4MDEgMTMuNTkzOCA4LjE3NTMgMTMuMzU5QzcuOTcwNSAxMy4xMjM1IDcuOTk5MzcgMTIuNzcxIDguMjM5MDkgMTIuNTcwNEM4LjYwOTc1IDEyLjI2MDYgOC45NzAzMyAxMS45Mjc4IDkuMzA5NDMgMTEuNTgxMkMxMC40NDk2IDEwLjQyMDkgMTEuODE2NyA4LjU4NjU2IDExLjg1ODQgNi40NDEwN0MxMS44Njk4IDMuNDkzODIgOS40NzU5NiAxLjEyOTMxIDYuNTIwNzYgMS4xMTc0N0g2LjQ5OTk1QzMuNTU0ODMgMS4xMTc0NyAxLjE1Mjk0IDMuNDU4OTYgMS4xNDE1MiA2LjM0NTdDMS4xOTE4OCA3Ljc3MTY0IDEuNjgzNDEgOS4xMjcyIDIuNTYzNzIgMTAuMjY0NEMzLjU5MTA5IDExLjYwNjIgNS4xNDk2IDEzLjAyNjggNi42MzA4OSAxMy45NzI2QzYuODk1NDUgMTQuMTQxIDYuOTY5OTkgMTQuNDg3IDYuNzk3NDIgMTQuNzQ2MUM2LjY4ODY0IDE0LjkxMDYgNi41MDUzMiAxNSA2LjMxODY1IDE1QzYuMjExODggMTUgNi4xMDQ0NSAxNC45NzExIDYuMDA3NzUgMTQuOTA5MkM0LjQyMTcxIDEzLjg5NyAyLjc1MjQxIDEyLjM3NSAxLjY1MTg1IDEwLjkzNzlDMC42MzA1MjIgOS42MTc4NiAwLjA1OTA5MDUgOC4wNDI2MiAwIDYuMzg0NUMwLjAxNDEwMTEgMi44MzkzOCAyLjkyNzY2IDAgNi40OTk5NSAwSDYuNTI1NDdaTTYuNDk3OTMgNC4wMzc1NkM3Ljg2MTcyIDQuMDM3NTYgOC45NzE2OCA1LjEyNDExIDguOTcxNjggNi40NjA2QzguOTcxNjggNy43OTY0NCA3Ljg2MTcyIDguODgyOTkgNi40OTc5MyA4Ljg4Mjk5QzUuMTM0MTUgOC44ODI5OSA0LjAyNDE5IDcuNzk2NDQgNC4wMjQxOSA2LjQ2MDZDNC4wMjQxOSA2LjE1MTQ3IDQuMjgwMDMgNS45MDE1NCA0LjU5NDk1IDUuOTAxNTRDNC45MDk4OCA1LjkwMTU0IDUuMTY1NzEgNi4xNTE0NyA1LjE2NTcxIDYuNDYwNkM1LjE2NTcxIDcuMTc5NDkgNS43NjMzMyA3Ljc2NTUyIDYuNDk3OTMgNy43NjU1MkM3LjIzMjU0IDcuNzY1NTIgNy44MzAxNiA3LjE3OTQ5IDcuODMwMTYgNi40NjA2QzcuODMwMTYgNS43NDEwNiA3LjIzMjU0IDUuMTU1MDMgNi40OTc5MyA1LjE1NTAzQzYuMTgzMDEgNS4xNTUwMyA1LjkyNzE4IDQuOTA1MDkgNS45MjcxOCA0LjU5NjYyQzUuOTI3MTggNC4yODc0OSA2LjE4MzAxIDQuMDM3NTYgNi40OTc5MyA0LjAzNzU2WiIgZmlsbD0iIzkyOTI5MiIvPgo8L3N2Zz4K');
+					filter: brightness(3);
 				}
 			}
 
@@ -303,23 +306,28 @@
 
 		&-tt {
 			margin-bottom: 2px;
-
 			font-size: var(--font14);
-			font-weight: 500;
+			font-weight: 700;
+			color: $textWhite;
 			@media (max-width: rem(1440)) {
 				font-size: 12px;
-				font-weight: 500;
 				line-height: 14.63px;
+			}
+			@media (max-width: rem(1200)) {
+				color: $menuDark;
 			}
 		}
 
 		&-tx {
 			font-size: var(--font14);
-			font-weight: 700;
+			font-weight: 500;
+			color: $textWhite;
 			@media (max-width: rem(1440)) {
 				font-size: 12px;
-				font-weight: 700;
 				line-height: 14.63px;
+			}
+			@media (max-width: rem(1200)) {
+				color: $textLightBlack;
 			}
 		}
 	}
@@ -365,6 +373,10 @@
 			height: rem(10);
 			transform: rotate(90deg);
 			transition: all 0.3s ease-in;
+
+			& path {
+				fill: $textWhite;
+			}
 		}
 
 		&.op {
@@ -380,12 +392,10 @@
 			padding-left: 25px;
 			display: inline-flex;
 			align-items: center;
-
 			position: relative;
-
 			font-size: var(--font16);
 			font-weight: 700;
-			color: var(--color-text);
+			color: $textWhite;
 			cursor: pointer;
 
 			@media (max-width: rem(1300)) {
@@ -412,7 +422,7 @@
 				background-position: center;
 				background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIHZpZXdCb3g9IjAgMCAxNSAxNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xLjcyNjE4IDIuMjM5OTRDMS43Mjc2NCAyLjIzOTk0IDEuNjkxMDUgMi4yNzc5OSAxLjY0NDk2IDIuMzIzMzZDMS40Njc4OSAyLjQ5NTMxIDEuMTAxMzEgMi44NTMxMSAxLjA5NzYyIDMuNjAxNjNDMS4wOTE4IDQuNjQ4NjkgMS43ODAzMiA2LjU5MjgxIDUuMDk1NiA5LjkwNzM5QzguMzk1NTIgMTMuMjA1OSAxMC4zMzY3IDEzLjkwMjUgMTEuMzg1OSAxMy45MDI1SDExLjQwMTNDMTIuMTQ5OCAxMy44OTg4IDEyLjUwNjkgMTMuNTMxNSAxMi42Nzk2IDEzLjM1NTFDMTIuNzMyMiAxMy4zMDEgMTIuNzc0NyAxMy4yNjE1IDEyLjgwNDcgMTMuMjM2NkMxMy41MzM0IDEyLjUwMzUgMTMuOTA2NiAxMS45NTc2IDEzLjkwMyAxMS42MDc5QzEzLjg5NzggMTEuMjUwOCAxMy40NTM3IDEwLjgyODYgMTIuODM5OCAxMC4yNDQ3QzEyLjY0NDQgMTAuMDU4OSAxMi40MzIyIDkuODU2OSAxMi4yMDgzIDkuNjMzMDFDMTEuNjI4MSA5LjA1NDIzIDExLjM0MDYgOS4xNTMwMSAxMC43MDg0IDkuMzc1NDVDOS44MzQwMiA5LjY4MjAzIDguNjM0MDUgMTAuMDk5MSA2Ljc2OTcgOC4yMzRDNC45MDI0NCA2LjM2ODE4IDUuMzIwMjMgNS4xNjk2NiA1LjYyNjA4IDQuMjk1MjhDNS44NDcwNSAzLjY2MzA5IDUuOTQ4MDIgMy4zNzQ4MSA1LjM2NzA2IDIuNzkzODRDNS4xMzk1IDIuNTY3MDEgNC45MzUzNiAyLjM1MTg5IDQuNzQ3MzIgMi4xNTQzNEM0LjE2NzA5IDEuNTQ0MSAzLjc0ODU2IDEuMTAyODkgMy4zOTM2OSAxLjA5Nzc3SDMuMzg3ODRDMy4wMzczNiAxLjA5Nzc3IDIuNDkyOTkgMS40NzIzOSAxLjcyMjUyIDIuMjQyODdDMS43MjQ3MSAyLjI0MDY4IDEuNzI1NDQgMi4yMzk5NCAxLjcyNjE4IDIuMjM5OTRaTTExLjM4NjcgMTVDOS41NjMyOSAxNSA3LjE4NjA0IDEzLjU0ODMgNC4zMjAwMSAxMC42ODM3QzEuNDQzMDEgNy44MDc0MiAtMC4wMTA4NTI3IDUuNDIyODIgNi4wOTg4ZS0wNSAzLjU5NTc4QzAuMDA2NzA3ODYgMi4zODg0OCAwLjYzOTYxOCAxLjc3MDIgMC44Nzc0MTcgMS41MzgyNUMwLjg4OTg1NiAxLjUyMjg4IDAuOTMyMjk0IDEuNDgxMTggMC45NDY5MjggMS40NjY1NEMxLjk5NjE3IDAuNDE2NTU3IDIuNzAzNzEgLTAuMDA3ODI3MzQgMy40MDc2IDAuMDAwMTA5MTIzQzQuMjI0ODkgMC4wMTExOTY4IDQuODA2NTggMC42MjI4OTUgNS41NDI2NiAxLjM5Nzc2QzUuNzI0ODUgMS41ODk0NyA1LjkyMjQxIDEuNzk4IDYuMTQyNjUgMi4wMTc1MUM3LjIxMDkxIDMuMDg1NzkgNi45MDY1MyAzLjk1NzI0IDYuNjYyMTUgNC42NTY3NEM2LjM5NTgxIDUuNDE5OSA2LjE2NTMzIDYuMDc4NDIgNy41NDUyOSA3LjQ1ODRDOC45MjY3MiA4LjgzODM4IDkuNTg1MjQgOC42MDc5IDEwLjM0NTUgOC4zMzkzN0MxMS4wNDU3IDguMDk0OTggMTEuOTE0OSA3Ljc4OTEzIDEyLjk4NDcgOC44NTc0MUMxMy4yMDEyIDkuMDczOTkgMTMuNDA2OSA5LjI2OTM1IDEzLjU5NjQgOS40NTAwOEMxNC4zNzQ5IDEwLjE4OTggMTQuOTg5NSAxMC43NzQ1IDE0Ljk5OTkgMTEuNTk0QzE1LjAwODUgMTIuMjkyNyAxNC41ODQxIDEzLjAwNDcgMTMuNTM2NCAxNC4wNTMyTDEzLjA3MjUgMTMuNzM4NkwxMy40NjQ3IDE0LjEyMkMxMy4yMzI3IDE0LjM1OTggMTIuNjE1MiAxNC45OTM0IDExLjQwNzEgMTVIMTEuMzg2N1oiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=');
 
-				filter: brightness(0);
+				filter: brightness(3);
 			}
 
 			// &:after {
@@ -489,7 +499,7 @@
 		padding: 15px 0;
 
 		box-sizing: border-box;
-		background: var(--color-text);
+		background: $menuDark;
 
 		@media (max-width: $w_mob_tbl) {
 			padding: 80px 0 70px;
@@ -840,7 +850,7 @@
 				height: 2px;
 				display: block;
 
-				background: var(--color-text);
+				background: $textWhite;
 
 				& + span {
 					margin-top: 5px;

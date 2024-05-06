@@ -16,6 +16,11 @@
 			overflow: hidden;
 		}
 
+		& .tabs {
+			background-color: $sectionBackDark;
+			border-color: $menuDarkBorder;
+		}
+
 		.cl-3 {
 			padding: 0;
 			width: calc((100% - 32px) / 3);
@@ -53,7 +58,7 @@
 	}
 
 	&__item {
-		border: 1px solid var(--color-border2);
+		// border: 1px solid var(--color-border2);
 		border-radius: var(--radius8);
 		background: var(--c-white);
 
@@ -152,9 +157,9 @@
 
 	&__menu {
 		width: 305px;
-
+		background-color: $menuDark;
 		flex-shrink: 0;
-		border: 1px solid var(--color-border2);
+		border: 1px solid $menuDarkBorder;
 		border-radius: var(--radius8);
 
 		@media (max-width: $w_tab) {
@@ -169,6 +174,7 @@
 		}
 
 		&-item {
+			background: transparent;
 			padding: 14px 20px;
 			box-sizing: border-box;
 			display: flex;
@@ -176,11 +182,11 @@
 
 			position: relative;
 
-			color: var(--color-text);
+			color: $textWhite;
 			font-size: var(--font14);
 
 			& + .blog__menu-item {
-				border-top: 1px solid var(--color-border2);
+				border-top: 1px solid $menuDarkBorder;
 			}
 
 			span {
@@ -209,12 +215,12 @@
 				left: -1px;
 				z-index: 2;
 
-				background: var(--color-bul);
+				background: $blokBackDark;
 				opacity: 0;
 			}
 
 			&:hover {
-				color: var(--color-bul);
+				color: $blokBackDark;
 			}
 
 			&.active {
@@ -248,7 +254,7 @@
 			margin-right: 45px;
 
 			font-size: var(--font12);
-			color: var(--color-bul);
+			color: $blokBackDark;
 			font-weight: 500;
 			text-transform: uppercase;
 		}
@@ -263,6 +269,7 @@
 			color: var(--color-text);
 
 			p {
+				color: $textWhite;
 				& + p {
 					margin-top: 20px;
 				}
@@ -273,6 +280,7 @@
 			}
 
 			ul {
+				color: $textWhite;
 				& + p {
 					margin-top: 20px;
 				}

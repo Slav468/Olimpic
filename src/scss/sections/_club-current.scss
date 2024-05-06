@@ -69,7 +69,7 @@
 			font-weight: 400;
 			font-size: 16px;
 			line-height: 150%;
-			color: #666;
+			color: $textWhite;
 
 			@media (max-width: rem(1440)) {
 				font-weight: 400;
@@ -101,7 +101,12 @@
 	}
 
 	&__slider {
+		& .swiper-slide {
+			background-color: $textWhite;
+			border-radius: $radius8;
+		}
 		&-item {
+			padding: rem(6);
 			height: 100%;
 			display: flex;
 			flex-direction: column;
@@ -122,13 +127,15 @@
 		}
 
 		&-title {
+			display: flex;
+			height: rem(52);
 			margin-top: 5px;
 			align-self: flex-start;
 			font-weight: 600;
 			font-size: var(--font20);
 			color: var(--color-text);
 			padding-left: rem(16);
-
+			overflow: hidden;
 			@media (max-width: $w_tab) {
 				font-size: var(--font16);
 			}

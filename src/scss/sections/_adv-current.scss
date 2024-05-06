@@ -1,6 +1,6 @@
 .adv {
 	padding: rem(60) 0;
-	background: var(--color-bg);
+	background: $sectionBackDark;
 
 	&.section {
 		margin: 0 !important;
@@ -73,6 +73,7 @@
 			height: rem(62);
 			overflow: hidden;
 			text-overflow: ellipsis;
+			color: $textWhite;
 			@media (max-width: rem(1300)) {
 				font-size: rem(15);
 				height: rem(58);
@@ -104,7 +105,7 @@
 
 		font-weight: 600;
 		font-size: var(--font18);
-		color: var(--color-text);
+		color: $textWhite;
 
 		@media (max-width: rem(1440)) {
 			font-size: rem(16);

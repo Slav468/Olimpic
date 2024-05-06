@@ -1,7 +1,7 @@
 body,
 html {
-	background: var(--c-white);
-	color: var(--color-main);
+	background: $bodyDark;
+	$textWhite: #ffffff;
 
 	font-family: $font;
 	font-size: var(--doc-font-size);
@@ -41,6 +41,7 @@ h1,
 	line-height: 1.3;
 	margin: 0;
 	font-weight: 600;
+	color: $textWhite;
 
 	@media (max-width: $w_mob_tbl) {
 		font-size: var(--font24);
@@ -55,7 +56,7 @@ h2,
 	font-size: var(--font28);
 	line-height: 1.3;
 	font-weight: 600;
-	color: var(--color-text);
+	color: $textWhite;
 
 	@media (max-width: $w_mob_tbl) {
 		font-size: var(--font20);
@@ -68,7 +69,7 @@ h2,
 		height: 3px;
 		margin-top: 15px;
 
-		background: var(--color-bul);
+		background: $blokBackDark;
 	}
 }
 
@@ -78,7 +79,7 @@ h3,
 	line-height: 1.3;
 	font-weight: 600;
 	margin-bottom: 40px;
-	color: var(--color-text);
+	color: $textWhite;
 
 	@media (max-width: $w_mob_tbl) {
 		font-size: var(--font21);
@@ -91,6 +92,7 @@ h4,
 	font-size: var(--font20);
 	line-height: 1.3;
 	font-weight: 600;
+	color: $textWhite;
 }
 
 h5,
@@ -99,6 +101,7 @@ h5,
 	line-height: 1.3;
 	font-weight: 500;
 	margin: 0;
+	color: $textWhite;
 }
 
 .p-big {

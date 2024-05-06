@@ -25,7 +25,10 @@
 		justify-content: space-between;
 		box-sizing: inherit;
 		border-radius: var(--radius8);
-		border: 1px solid var(--color-border2);
+		// border: 1px solid $cardBorderDark;
+		border: 1px solid #f2f2f2;
+		overflow: hidden;
+		background-color: $textWhite;
 
 		&-img {
 			display: flex;
@@ -33,6 +36,7 @@
 			justify-content: center;
 			padding: rem(20) rem(26) 0 rem(26);
 			flex: 1 0 auto;
+			background: transparent;
 		}
 
 		&-title {
@@ -43,6 +47,8 @@
 			height: 65px;
 			overflow: hidden;
 			text-overflow: ellipsis;
+			background: transparent;
+			color: $menuDark;
 			@media (max-width: rem(1300)) {
 				font-size: rem(15);
 			}

@@ -153,15 +153,15 @@
 	&__list {
 		display: flex;
 		flex-wrap: wrap;
-		margin: 0 -15px -30px;
+		gap: rem(30);
 
 		@media (max-width: $w_mob_tbl) {
 			display: block;
 		}
 
 		&-cell {
-			padding: 0 15px 30px;
-
+			border-radius: var(--radius8);
+			background-color: $textWhite;
 			@media (max-width: $w_mob_tbl) {
 				width: 100%;
 			}
@@ -190,6 +190,8 @@
 		&-img {
 			width: 100px;
 			flex: 0 0 rem(100);
+
+			border-radius: 100%;
 
 			position: relative;
 			overflow: hidden;
@@ -271,6 +273,7 @@
 			.button {
 				margin-top: 25px !important;
 				display: table;
+				background-color: $textWhite;
 				@media (max-width: rem(360)) {
 					font-weight: 600;
 					font-size: 12px;
@@ -363,6 +366,7 @@
 
 		box-sizing: border-box;
 
+		background-color: $textWhite;
 		border: 1px solid var(--color-bg2);
 		border-radius: var(--radius8);
 		transition: 0.3s;
@@ -388,6 +392,7 @@
 		.button {
 			max-width: rem(250);
 			align-self: flex-start;
+			background-color: $textWhite;
 			@media (max-width: rem(1440)) {
 				margin-top: rem(15);
 				margin-left: rem(30);
@@ -415,9 +420,8 @@
 	&__img {
 		width: 100px;
 		height: 100px;
-
+		border-radius: 100%;
 		position: relative;
-
 		overflow: hidden;
 
 		@media (max-width: $w_mob_tbl) {

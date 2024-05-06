@@ -47,6 +47,11 @@
 		position: relative;
 	}
 
+	& .js-slider__slide {
+		border-radius: $radius8;
+		overflow: hidden;
+	}
+
 	& .js-history-pagination {
 		position: absolute;
 		bottom: 0;
@@ -69,6 +74,7 @@
 	& .text {
 		width: 100%;
 		& p {
+			color: $textWhite;
 			@media (max-width: rem(360)) {
 				font-weight: 400;
 				font-size: 12px;
@@ -91,7 +97,7 @@
 
 		& svg {
 			& path {
-				stroke: var(--color-bul);
+				stroke: $blokBackDark;
 			}
 		}
 
