@@ -156,7 +156,7 @@
 		gap: rem(30);
 
 		@media (max-width: $w_mob_tbl) {
-			display: block;
+			display: flex;
 		}
 
 		&-cell {

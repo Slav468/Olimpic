@@ -900,7 +900,7 @@
 
 	box-sizing: border-box;
 	border: 1px solid var(--color-border2);
-	background: var(--c-white);
+	background: $menuDark;
 	border-radius: var(--radius8);
 
 	@media (max-width: $w_mob_tbl) {
@@ -912,6 +912,7 @@
 	}
 
 	&_tw {
+		background: $menuDark;
 		@media (max-width: $w_mob_tbl) {
 			overflow: auto;
 		}
@@ -927,6 +928,7 @@
 
 		&.active {
 			font-weight: 600;
+
 			color: $blokBackDark;
 		}
 
@@ -947,8 +949,9 @@
 		padding: 0;
 
 		border-radius: 0;
-		background: var(--color-bg);
-		border: 1px solid var(--color-border2);
+		background: $menuDark;
+
+		border: none;
 
 		li {
 			margin: 0;
@@ -961,10 +964,12 @@
 			box-sizing: border-box;
 
 			position: relative;
-
-			color: var(--c-black);
 			font-weight: 500;
-			border-right: 1px solid var(--color-border2);
+			border: 1px solid $menuDarkBorder;
+
+			&:not(li:last-child) {
+				border-right: none;
+			}
 
 			&:before {
 				content: '';
@@ -986,26 +991,28 @@
 			}
 
 			&.active {
-				color: var(--color-text);
-				background: var(--c-white);
+				color: $textWhite;
+				background: $bodyDark;
 
-				&:after {
-					content: '';
-					width: 100%;
-					height: 1px;
-					display: block;
+				border-bottom: none;
 
-					position: absolute;
-					bottom: -1px;
-					left: 0;
-					z-index: 3;
+				// &:after {
+				// 	content: '';
+				// 	width: 100%;
+				// 	height: 1px;
+				// 	display: block;
 
-					background: var(--c-white);
+				// 	position: absolute;
+				// 	bottom: -1px;
+				// 	left: 0;
+				// 	z-index: 3;
 
-					@media (max-width: $w_mob_tbl) {
-						display: none;
-					}
-				}
+				// 	background: var(--c-white);
+
+				// 	@media (max-width: $w_mob_tbl) {
+				// 		display: none;
+				// 	}
+				// }
 
 				&:before {
 					opacity: 1;

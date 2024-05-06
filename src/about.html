@@ -5,10 +5,10 @@
 		<div id="top"></div>
 
 		<div class="wrapper">
-			@@include('html/_header-white.htm',{})
+			@@include('html/_header.htm',{})
 
-			<div class="bread">
-				<div class="container">
+			<div class="bread__container">
+				<div class="bread">
 					<ul>
 						<li><a href="#">Главная</a></li>
 						<li>Наш центр</li>
@@ -19,14 +19,17 @@
 			</div>
 
 			<section class="main">
-				<div class="container">
+				<div class="main__container">
 					<div class="main__inner">
 						<div class="main__menu">
-							<div class="menu">
-								<div class="menu__item active">
-									<a href="#" class="menu__link active">Наш центр</a>
-									<a href="#" class="menu__link">Тренеры</a>
+							<div class="main__menu">
+								<div class="menu">
+									<a href="#" class="menu__link active">О клубе</a>
+									<a href="#" class="menu__link">История клуба</a>
 									<a href="#" class="menu__link">Администрация</a>
+									<a href="#" class="menu__link">Сертификаты</a>
+									<a href="#" class="menu__link">Вакансии</a>
+									<a href="#" class="menu__link">Отзывы</a>
 									<a href="#" class="menu__link">Правила клуба</a>
 									<a href="#" class="menu__link">Публичный договор</a>
 									<a href="#" class="menu__link">Политика конфиденциальности</a>
@@ -83,9 +86,6 @@
 										обществу.
 									</p>
 									<img src="@img/content/im2.jpg" alt="" />
-
-									<h4>Наша миссия</h4>
-									<blockquote>Делать качественное доступным!</blockquote>
 								</div>
 							</article>
 						</div>

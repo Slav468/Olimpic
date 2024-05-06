@@ -98,8 +98,9 @@
 			display: flex;
 			align-items: center;
 			flex-wrap: wrap;
-			gap: rem(23);
+
 			font-size: var(--font18);
+			font-weight: 400;
 
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
@@ -107,6 +108,10 @@
 
 			img {
 				margin-right: 23px;
+			}
+
+			svg {
+				margin-right: rem(23);
 			}
 
 			a {

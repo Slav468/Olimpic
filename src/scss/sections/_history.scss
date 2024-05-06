@@ -4,7 +4,7 @@
 	background: url('@img/content/history-bg.jpg');
 
 	@media (max-width: rem(991)) {
-		background: #ffffff !important;
+		background: $bodyDark;
 	}
 	&.section {
 		margin: 0 !important;
@@ -76,13 +76,21 @@
 			padding: 0;
 			width: 100%;
 			max-width: none !important;
+			background: $bodyDark;
 		}
+
 		& h2 {
 			color: $menuDark;
+			@media (max-width: $w_mob_tbl) {
+				color: $textWhite;
+			}
 		}
 
 		p {
 			color: $menuDark;
+			@media (max-width: $w_mob_tbl) {
+				color: $textWhite;
+			}
 			& a {
 				color: #427ae2;
 				text-decoration: underline;
@@ -127,13 +135,12 @@
 		font-size: var(--font18);
 		font-weight: 500;
 		color: $menuDark;
-
 		@media (max-width: rem(1300)) {
 			font-size: rem(16);
 		}
-
 		@media (max-width: $w_mob_tbl) {
 			font-size: var(--font16);
+			color: $textWhite;
 		}
 		@media (max-width: rem(360)) {
 			font-size: 14px;
@@ -145,7 +152,6 @@
 		width: 500px;
 		height: auto;
 		align-self: center;
-
 		overflow: hidden;
 		position: relative;
 		@media (max-width: rem(1440)) {

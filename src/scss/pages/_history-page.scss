@@ -75,6 +75,7 @@
 		width: 100%;
 		& p {
 			color: $textWhite;
+			font-weight: 400;
 			@media (max-width: rem(360)) {
 				font-weight: 400;
 				font-size: 12px;

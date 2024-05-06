@@ -5,12 +5,12 @@
 		p {
 			font-size: var(--font16);
 			color: $textWhite;
+			font-weight: 400;
 
 			@media (max-width: rem(1440)) {
 				font-size: var(--font14);
 			}
 			@media (max-width: rem(360)) {
-				font-weight: 400;
 				font-size: 12px;
 				line-height: 167%;
 			}

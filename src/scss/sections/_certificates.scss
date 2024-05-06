@@ -40,15 +40,18 @@
 		}
 
 		&-title {
-			margin-top: 18px;
-			font-weight: 500;
+			display: flex;
+
 			padding-left: rem(8);
-			padding-bottom: rem(12);
-			height: 65px;
+			margin-top: rem(10);
+			margin-bottom: rem(10);
+
+			height: 70px;
 			overflow: hidden;
 			text-overflow: ellipsis;
 			background: transparent;
 			color: $menuDark;
+			font-weight: 500;
 			@media (max-width: rem(1300)) {
 				font-size: rem(15);
 			}
