@@ -1,5 +1,13 @@
 .certificates {
 	padding-top: 0;
+	overflow: hidden;
+	width: 100%;
+
+	& .rw {
+		overflow: auto;
+		display: flex;
+		width: 100%;
+	}
 
 	&__slider {
 		position: relative;

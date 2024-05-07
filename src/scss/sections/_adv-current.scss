@@ -1,5 +1,5 @@
 .adv {
-	padding: rem(60) 0;
+	padding: rem(60) 0 0 0;
 	background: $sectionBackDark;
 
 	&.section {
@@ -7,7 +7,7 @@
 	}
 
 	@media (max-width: rem(991)) {
-		padding: rem(30) 0;
+		padding: rem(30) 0 0 0;
 	}
 	&__container {
 		@media (max-width: rem(991)) {
@@ -56,10 +56,14 @@
 		width: 25%;
 		padding: 0;
 		box-sizing: border-box;
+		margin-bottom: rem(60);
 
 		@media (max-width: rem(1190)) {
 			width: 284px;
 			flex: 0 0 284px;
+		}
+		@media (max-width: rem(991)) {
+			margin-bottom: rem(30);
 		}
 	}
 

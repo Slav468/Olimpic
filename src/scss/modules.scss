@@ -299,6 +299,13 @@
 			}
 		}
 	}
+
+	&-scrollbar {
+		background: $scrollTrackDark;
+		&-drag {
+			background: $scrollThumbDark;
+		}
+	}
 }
 
 .bread {
