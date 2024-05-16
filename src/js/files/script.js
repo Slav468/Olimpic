@@ -15,7 +15,7 @@ window.ResizeObserver = ResizeObserver;
 
 console.log(isMobile, flsModules);
 
-const toggle = document.querySelector('.header__toggle');
+const toggle = document.querySelector('.menu__toggle');
 const header = document.querySelector('.header');
 const body = document.querySelector('body');
 const closeMenu = document.querySelector('.js-close-menu');

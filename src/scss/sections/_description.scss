@@ -24,7 +24,7 @@
 		flex-basis: 49%;
 
 		box-sizing: border-box;
-		color: var(--color-main);
+		color: var(--text);
 
 		@media (max-width: rem(1440)) {
 			flex-basis: 41%;
@@ -36,7 +36,6 @@
 		}
 
 		p {
-			color: $textWhite;
 			@media (max-width: rem(1440)) {
 				font-weight: 400;
 				font-size: 15px;
@@ -69,7 +68,7 @@
 				font-weight: 400;
 				font-size: 15px;
 				line-height: 160%;
-				color: $textWhite;
+
 				@media (max-width: rem(1300)) {
 					font-size: rem(14);
 					font-weight: 400;
@@ -113,7 +112,6 @@
 		font-weight: 500;
 		font-size: 16px;
 		line-height: 150%;
-		color: $textWhite;
 
 		@media (max-width: rem(1300)) {
 			font-weight: 500;
@@ -131,7 +129,6 @@
 			font-weight: 400;
 			font-size: 16px;
 			line-height: 150%;
-			color: $textWhite;
 
 			@media (max-width: rem(1440)) {
 				font-size: rem(15);

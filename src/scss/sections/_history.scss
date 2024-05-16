@@ -92,7 +92,7 @@
 				color: $textWhite;
 			}
 			& a {
-				color: #427ae2;
+				color: var(--buttonBlock);
 				text-decoration: underline;
 				@media (min-width: rem(1441)) {
 					display: none;

@@ -10,6 +10,7 @@
 	&__main {
 		display: flex;
 		justify-content: space-between;
+		gap: rem(40);
 
 		padding-top: 50px;
 		padding-bottom: rem(20);
@@ -34,14 +35,15 @@
 		}
 
 		&-left {
-			width: 75%;
-			padding-right: 40px;
 			display: flex;
+			width: 100%;
+			display: flex;
+			gap: rem(175);
 
 			box-sizing: border-box;
 
 			@media (max-width: rem(1440)) {
-				display: flex;
+				gap: rem(75);
 			}
 
 			@media (max-width: $w_mob_tbl) {
@@ -54,7 +56,6 @@
 		}
 
 		&-right {
-			width: 25%;
 			position: relative;
 
 			@media (max-width: $w_mob_tbl) {
@@ -103,7 +104,7 @@
 
 	&__logo {
 		display: table;
-		margin-right: 175px;
+		min-width: fit-content;
 
 		@media (max-width: rem(1440)) {
 			display: flex;
@@ -131,10 +132,10 @@
 
 	&__menu {
 		display: flex;
-		@media (max-width: rem(1440)) {
-			flex: 1 0 auto;
-			display: flex;
-			justify-content: center;
+		gap: rem(30);
+
+		@media (max-width: rem(1220)) {
+			flex-wrap: wrap;
 		}
 
 		@media (max-width: $w_mob_tbl) {
@@ -142,19 +143,19 @@
 			display: none;
 		}
 
-		&-col {
-			& + .footer__menu-col {
-				margin-left: 130px;
+		// &-col {
+		// 	& + .footer__menu-col {
+		// 		margin-left: 130px;
 
-				@media (max-width: 1200px) {
-					margin-left: 50px;
-				}
+		// 		@media (max-width: 1200px) {
+		// 			margin-left: 50px;
+		// 		}
 
-				@media (max-width: $w_mob_tbl) {
-					margin-left: 0;
-				}
-			}
-		}
+		// 		@media (max-width: $w_mob_tbl) {
+		// 			margin-left: 0;
+		// 		}
+		// 	}
+		// }
 
 		&-title {
 			margin-bottom: 20px;

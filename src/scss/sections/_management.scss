@@ -19,7 +19,7 @@
 	}
 
 	&__inner {
-		color: var(--color-text);
+		color: var(--text);
 
 		& .button-center.mob {
 			@media (max-width: rem(360)) {
@@ -100,7 +100,6 @@
 		}
 
 		p {
-			color: $textWhite;
 			b {
 				font-weight: 600;
 			}
@@ -111,7 +110,7 @@
 
 			font-weight: 600;
 			font-size: var(--font17);
-			color: $blokBackDark;
+			color: var(--buttonBlock);
 			font-style: italic;
 
 			@media (max-width: rem(1440)) {

@@ -1,6 +1,6 @@
 .menu {
-	border: 1px solid $menuDarkBorder;
-	background-color: $menuDark;
+	border: 1px solid var(--menuBorder);
+	background-color: var(--menu);
 
 	&__wrap {
 		display: flex;
@@ -10,7 +10,7 @@
 
 	&__item {
 		& + .menu__item {
-			border-top: 1px solid $menuDarkBorder;
+			border-top: 1px solid var(--menuBorder);
 		}
 
 		&:hover {
@@ -39,7 +39,7 @@
 		width: 100%;
 		padding: 15px 20px;
 
-		color: $textWhite;
+		color: var(--text);
 		font-size: var(--font14);
 
 		&.active {
@@ -48,7 +48,7 @@
 		}
 
 		& + .menu__link {
-			border-top: 1px solid $menuDarkBorder;
+			border-top: 1px solid var(--menuBorder);
 		}
 
 		&:hover {
@@ -72,6 +72,10 @@
 		& .menu-svg {
 			transform: rotate(0deg);
 
+			& path {
+				stroke: var(--textLight);
+			}
+
 			.active & {
 				transform: rotate(90deg);
 			}
@@ -92,7 +96,7 @@
 
 			box-sizing: border-box;
 			font-size: var(--font13);
-			color: $textWhite;
+			color: var(--text);
 
 			&.active {
 				font-weight: 600;
@@ -107,7 +111,6 @@
 
 	&-svg {
 		& path {
-			stroke: $textWhite;
 		}
 	}
 }
@@ -149,7 +152,7 @@
 		width: 100%;
 		padding: 15px 20px;
 
-		color: $textWhite;
+		color: var(--text);
 		font-size: var(--font14);
 
 		&:hover,
@@ -187,7 +190,7 @@
 
 			box-sizing: border-box;
 			font-size: var(--font13);
-			color: $textWhite;
+			color: var(--text);
 
 			&.active {
 				font-weight: 600;

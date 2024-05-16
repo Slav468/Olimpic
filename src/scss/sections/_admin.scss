@@ -1,5 +1,5 @@
 .admin {
-	color: var(--color-text);
+	color: var(--text);
 	width: 100%;
 
 	&__item {
@@ -25,7 +25,6 @@
 			font-weight: 400;
 			font-size: 16px;
 			line-height: 150%;
-			color: $textWhite;
 
 			@media (max-width: rem(360)) {
 				font-weight: 400;
@@ -66,7 +65,7 @@
 
 		box-sizing: border-box;
 		border-radius: var(--radius8);
-		border: 1px solid #666;
+		border: 1px solid var(--menuBorder);
 
 		@media (max-width: 1440px) {
 			max-width: rem(332);

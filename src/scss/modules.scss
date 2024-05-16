@@ -60,7 +60,7 @@
 
 	&-second {
 		color: var(--color-white);
-		background-color: $blokBackDark;
+		background-color: var(--buttonBlock);
 		border-radius: var(--radius5);
 
 		&:hover {
@@ -70,11 +70,11 @@
 
 	&-bord {
 		border: 1px solid $blokBackDark;
-		color: $blokBackDark;
-		background-color: $sectionBackDark;
+		color: var(--buttonBlock);
+		background-color: var(--blokBack);
 
 		&:hover {
-			background-color: $blokBackDark;
+			background-color: var(--buttonBlock);
 			color: var(--c-white);
 		}
 	}
@@ -286,7 +286,7 @@
 			}
 
 			&-active {
-				background: $blokBackDark;
+				background: var(--buttonBlock);
 			}
 
 			.banner-main & {
@@ -294,7 +294,7 @@
 				background: var(--c-white);
 
 				&-active {
-					background: $blokBackDark;
+					background: var(--buttonBlock);
 				}
 			}
 		}
@@ -353,7 +353,7 @@
 			display: inline-flex;
 			align-items: center;
 			margin-bottom: 0;
-			color: $blokBackDark;
+			color: var(--buttonBlock);
 			font-size: var(--font15);
 
 			@media (max-width: $w_mob_tbl) {
@@ -364,7 +364,7 @@
 				color: var(--color-bred);
 
 				&:hover {
-					color: $blokBackDark;
+					color: var(--buttonBlock);
 				}
 			}
 
@@ -424,7 +424,7 @@
 }
 
 .text {
-	color: var(--color-text2);
+	color: var(--text);
 
 	img {
 		margin-bottom: 36px;
@@ -541,7 +541,7 @@
 		padding: 27px 30px;
 		box-sizing: border-box;
 		border: 1px solid var(--color-border2);
-		background-color: $textWhite;
+		background-color: var(--c-white);
 	}
 
 	&__content {
@@ -549,7 +549,7 @@
 		display: none;
 		margin-top: 35px;
 
-		color: var(--color-text);
+		color: var(--text);
 
 		@media (max-width: $w_mob_tbl) {
 			width: 100%;
@@ -907,7 +907,7 @@
 
 	box-sizing: border-box;
 	border: 1px solid var(--color-border2);
-	background: $menuDark;
+	background: var(--body);
 	border-radius: var(--radius8);
 
 	@media (max-width: $w_mob_tbl) {
@@ -919,7 +919,6 @@
 	}
 
 	&_tw {
-		background: $menuDark;
 		@media (max-width: $w_mob_tbl) {
 			overflow: auto;
 		}
@@ -928,15 +927,14 @@
 	li {
 		margin-right: 45px;
 		position: relative;
-		color: var(--color-bred);
+		color: var(--textLight);
 		font-size: var(--font14);
 		cursor: pointer;
 		transition: 0.3s;
 
 		&.active {
+			color: var(--buttonBlock);
 			font-weight: 600;
-
-			color: $blokBackDark;
 		}
 
 		@media (max-width: $w_mob_tbl) {
@@ -954,10 +952,8 @@
 
 	&_tw {
 		padding: 0;
-
 		border-radius: 0;
-		background: $menuDark;
-
+		background: var(--body);
 		border: none;
 
 		li {
@@ -972,7 +968,7 @@
 
 			position: relative;
 			font-weight: 500;
-			border: 1px solid $menuDarkBorder;
+			border: 1px solid var(--menuBorder);
 
 			&:not(li:last-child) {
 				border-right: none;
@@ -989,7 +985,7 @@
 				left: 0;
 				z-index: 3;
 
-				background: $blokBackDark;
+				background: var(--buttonBlock);
 				opacity: 0;
 
 				@media (max-width: $w_mob_tbl) {
@@ -998,8 +994,8 @@
 			}
 
 			&.active {
-				color: $textWhite;
-				background: $bodyDark;
+				color: var(--text);
+				background: var(--body);
 
 				border-bottom: none;
 
@@ -1056,7 +1052,7 @@ img {
 	&__link {
 		font-weight: 600;
 		font-size: var(--font20);
-		color: $blokBackDark;
+		color: var(--buttonBlock);
 
 		@media (max-width: $w_mob_tbl) {
 			display: none;
@@ -1079,7 +1075,7 @@ img {
 		font-weight: 500;
 		font-size: var(--font18);
 		line-height: 156%;
-		color: $textWhite;
+		color: var(--text);
 		@media (max-width: rem(1300)) {
 			font-size: var(--font16);
 		}
@@ -1093,7 +1089,7 @@ img {
 	font-weight: 700;
 	font-size: 14px;
 	line-height: 129%;
-	color: $textWhite;
+	color: var(--text);
 }
 
 .page {
