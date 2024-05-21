@@ -36,6 +36,7 @@ function initSliders() {
 	// Проверяем, есть ли слайдер на стронице
 	if (
 		document.querySelector('.js-banner-main-slider') ||
+		document.querySelector('.js-banner-concept-slider') ||
 		document.querySelector('.card__swiper') ||
 		document.querySelector('.js-foto-slider') ||
 		document.querySelector('.js-history-slider') ||
@@ -46,7 +47,11 @@ function initSliders() {
 		document.querySelector('.js-reviews-main-slider') ||
 		document.querySelector('.insta__slider') ||
 		document.querySelector('.js-club-slider') ||
-		document.querySelector('.hall-universal__slider')
+		document.querySelector('.hall-universal__slider') ||
+		document.querySelector('.club-card__slider') ||
+		document.querySelector('.trainer__slider') ||
+		document.querySelector('.directions-slider') ||
+		document.querySelector('.projects__swiper')
 	) {
 		// Указываем скласс нужного слайдера
 		// Создаем слайдер
@@ -60,6 +65,19 @@ function initSliders() {
 			},
 			pagination: {
 				el: '.js-banner-main-slider-pagination',
+				clickable: true,
+			},
+		});
+		const conceptBannerSlider = new Swiper('.js-banner-concept-slider', {
+			modules: [Navigation, Pagination, Autoplay],
+			spaceBetween: 1,
+			slidesPerView: 1,
+			navigation: {
+				nextEl: '.js-banner-concept-slider-next',
+				prevEl: '.js-banner-concept-slider-prev',
+			},
+			pagination: {
+				el: '.js-banner-concept-slider-pagination',
 				clickable: true,
 			},
 		});
@@ -84,19 +102,11 @@ function initSliders() {
 				991: {
 					slidesPerView: 3,
 				},
-				860: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-				450: {
-					spaceBetween: 8,
-					slidesPerView: 2,
-				},
 			},
 		});
 		const photoSlider = new Swiper('.js-foto-slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
-			spaceBetween: 10,
+			spaceBetween: 16,
 			slidesPerView: 'auto',
 			freeMode: true,
 			scrollbar: {
@@ -151,7 +161,7 @@ function initSliders() {
 		});
 		const directionSlider = new Swiper('.js-directions-slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
-			spaceBetween: 10,
+			spaceBetween: 16,
 			slidesPerView: 'auto',
 			freeMode: true,
 			scrollbar: {
@@ -299,7 +309,6 @@ function initSliders() {
 				},
 			},
 		});
-
 		const instagramSlider = new Swiper('.insta__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			spaceBetween: 10,
@@ -333,7 +342,6 @@ function initSliders() {
 				hide: false,
 			},
 		});
-
 		const hallCurrentSlider = new Swiper('.hall-universal__slider', {
 			modules: [Navigation, Pagination, Autoplay],
 			spaceBetween: 1,
@@ -347,7 +355,6 @@ function initSliders() {
 				clickable: true,
 			},
 		});
-
 		const swiper8 = new Swiper('.js-club-slider', {
 			modules: [Navigation, Pagination, Scrollbar, FreeMode],
 			spaceBetween: 16,
@@ -376,26 +383,120 @@ function initSliders() {
 				},
 			},
 		});
-
-		const swiper11 = new Swiper('.projects__swiper', {
-			modules: [Navigation, Pagination],
-			// slidesPerView: 'auto',
-			slidesPerView: 1,
-			spaceBetween: 22,
+		const trainerSlider = new Swiper('.trainer__slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			slidesPerView: 'auto',
+			freeMode: true,
+			spaceBetween: 16,
+			scrollbar: {
+				el: '.trainer__scrollbar',
+				hide: false,
+			},
 			breakpoints: {
-				991: {
-					spaceBetween: 20,
+				1301: {
+					spaceBetween: 34,
+					slidesPerView: 4,
+				},
+				1201: {
+					spaceBetween: 16,
 					slidesPerView: 3,
 				},
-				600: {
-					spaceBetween: 20,
+				991: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+			},
+		});
+		const clubCardSlider = new Swiper('.club-card__slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			slidesPerView: 'auto',
+			freeMode: true,
+			spaceBetween: 16,
+			scrollbar: {
+				el: '.club-card__scrollbar',
+				hide: false,
+			},
+			breakpoints: {
+				1301: {
+					spaceBetween: 25,
+					slidesPerView: 5,
+				},
+				1201: {
+					spaceBetween: 16,
+					slidesPerView: 4,
+				},
+				991: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				860: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				450: {
+					spaceBetween: 8,
 					slidesPerView: 2,
 				},
 			},
+		});
+		const directionsSlider = new Swiper('.directions-slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			spaceBetween: 16,
+			slidesPerView: 3,
+			freeMode: true,
 
-			navigation: {
-				nextEl: '.swiper-button-next',
-				prevEl: '.swiper-button-prev',
+			scrollbar: {
+				el: '.directions-slider__scrollbar',
+				hide: false,
+			},
+			breakpoints: {
+				1301: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				1201: {
+					slidesPerView: 3,
+				},
+				991: {
+					slidesPerView: 2,
+				},
+				450: {
+					slidesPerView: 2,
+				},
+				320: {
+					spaceBetween: 16,
+					slidesPerView: 1,
+				},
+			},
+		});
+		const projectsSlider = new Swiper('.projects__swiper', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			spaceBetween: 16,
+			slidesPerView: 3,
+			freeMode: true,
+
+			scrollbar: {
+				el: '.projects__scrollbar',
+				hide: false,
+			},
+			breakpoints: {
+				1301: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				1201: {
+					slidesPerView: 3,
+				},
+				991: {
+					slidesPerView: 2,
+				},
+				450: {
+					slidesPerView: 'auto',
+				},
+				320: {
+					spaceBetween: 16,
+					slidesPerView: 'auto',
+				},
 			},
 		});
 	}

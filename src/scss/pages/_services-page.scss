@@ -350,9 +350,6 @@
 			}
 
 			& li {
-				@media (max-width: rem(768)) {
-					color: $textWhite;
-				}
 				@media (max-width: rem(360)) {
 					width: fit-content;
 				}
@@ -397,15 +394,28 @@
 
 		.im {
 			// margin-top: 50px;
-			width: 100%;
+			// width: 100%;
 			display: flex;
 			// justify-content: space-between;
 			gap: rem(15);
 			flex-wrap: wrap;
 			@media (max-width: rem(991)) {
+				width: 100vw;
 				flex-wrap: nowrap;
 				overflow: auto;
 				gap: rem(15);
+				margin-left: -58px !important;
+				&.scroll-container > div:first-child {
+					margin-left: 4rem !important;
+				}
+			}
+
+			@media (max-width: rem(598)) {
+				width: 100vw;
+				margin-left: -14px !important;
+				&.scroll-container > div:first-child {
+					margin-left: 1rem !important;
+				}
 			}
 
 			&__cell {
@@ -413,9 +423,6 @@
 				margin-bottom: 5px;
 				// margin-right: 50px;
 
-				&:last-of-type {
-					margin-right: 0;
-				}
 				@media (max-width: rem(1440)) {
 					width: calc((100% - (15px * 2)) / 3);
 				}

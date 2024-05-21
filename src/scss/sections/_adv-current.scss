@@ -10,29 +10,6 @@
 		padding: rem(30) 0 0 0;
 	}
 	&__container {
-		@media (max-width: rem(991)) {
-			padding-right: 0;
-			padding-left: 0;
-
-			& .adv__cell:first-child {
-				padding-left: rem(32);
-			}
-			& .adv__cell:last-child {
-				padding-right: rem(32);
-			}
-		}
-
-		@media (max-width: rem(598)) {
-			padding-right: 0;
-			padding-left: 0;
-
-			& .adv__cell:first-child {
-				padding-left: rem(16);
-			}
-			& .adv__cell:last-child {
-				padding-right: rem(16);
-			}
-		}
 	}
 
 	&__row {

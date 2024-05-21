@@ -56,14 +56,14 @@ backMenu.addEventListener('click', e => {
 });
 
 $(document).ready(function () {
-	$('.header__info-tit').on('click', function () {
+	$('.header__info-tit, .header-concept__info-tit').on('click', function () {
 		$(this).parent().toggleClass('opn');
 	});
 
 	$('.footer__contacts-tel .tel-ico').on('click', function () {
 		$(this).parent().parent().toggleClass('op');
 	});
-	$('.header__tel .tel-ico').on('click', function () {
+	$('.tel-ico').on('click', function () {
 		$(this).parent().toggleClass('op');
 	});
 	$(' .footer__contacts_on').on('click', function () {

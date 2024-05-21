@@ -4,7 +4,7 @@
 	background: url('@img/content/history-bg.jpg');
 
 	@media (max-width: rem(991)) {
-		background: $bodyDark;
+		background: var(--body);
 	}
 	&.section {
 		margin: 0 !important;
@@ -63,7 +63,6 @@
 
 		background: var(--c-white);
 		border-radius: var(--radius8);
-		color: var(--color-text);
 
 		@media (max-width: rem(1440)) {
 			max-width: rem(1045);
@@ -76,21 +75,9 @@
 			padding: 0;
 			width: 100%;
 			max-width: none !important;
-			background: $bodyDark;
-		}
-
-		& h2 {
-			color: $menuDark;
-			@media (max-width: $w_mob_tbl) {
-				color: $textWhite;
-			}
 		}
 
 		p {
-			color: $menuDark;
-			@media (max-width: $w_mob_tbl) {
-				color: $textWhite;
-			}
 			& a {
 				color: var(--buttonBlock);
 				text-decoration: underline;

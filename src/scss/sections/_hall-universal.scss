@@ -173,7 +173,6 @@
 		@media (max-width: rem(991)) {
 			& .tabs {
 				display: flex;
-				width: 100%;
 				overflow: auto;
 			}
 		}
@@ -296,7 +295,8 @@
 		font-weight: 400;
 		font-size: 14px;
 		line-height: 157%;
-		color: #666;
+		color: var(--textLight);
+
 		@media (max-width: rem(670)) {
 			text-align: start;
 		}
@@ -428,6 +428,7 @@
 	}
 
 	&__file-details {
+		color: var(--textLight);
 		@media (max-width: rem(360)) {
 			// width: 100%;
 			display: flex;
@@ -440,12 +441,16 @@
 			font-size: rem(14);
 			font-weight: 500;
 			line-height: rem(17);
-			color: $textWhite;
+			color: var(--textLight);
 		}
 		& p {
-			color: $textWhite;
+			color: var(--textLight);
 			@media (max-width: rem(360)) {
 				align-self: flex-start;
+			}
+
+			& span {
+				color: var(--textLight);
 			}
 		}
 	}

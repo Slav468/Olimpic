@@ -23,34 +23,88 @@
 	&__logo {
 		display: flex;
 		align-items: center;
-		margin-right: 10px;
-
-		@media (max-width: 1370px) {
-			margin-right: 5px;
+		justify-content: center;
+		flex-shrink: 0;
+		gap: rem(60);
+		@media (max-width: rem(1520)) {
+			gap: rem(40);
 		}
 
-		@media (max-width: $w_tab) {
-			display: block;
+		@media (max-width: rem(1440)) {
+			gap: rem(32);
+		}
+
+		@media (max-width: rem(1360)) {
+			gap: rem(13);
+		}
+
+		@media (max-width: rem(1300)) {
+			gap: rem(13);
 		}
 
 		@media (max-width: $w_mob_tbl) {
+			gap: 0;
 			margin: 0;
 			.drp & {
 				display: none;
 			}
 		}
+
 		@media (max-width: rem(360)) {
+		}
+
+		&-img {
+			width: 90px;
+			height: 92px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			@media (max-width: rem(1355)) {
+				width: 75px;
+				height: 73px;
+			}
+
+			@media (max-width: rem(991)) {
+				width: 65px;
+				height: 65px;
+			}
+
+			& img {
+				width: 100%;
+			}
+		}
+
+		&-text {
+			display: flex;
+			flex-direction: column;
+			& p {
+				font-weight: 500;
+				font-size: rem(14);
+				color: #fff;
+				@media (max-width: rem(1300)) {
+					font-weight: 500;
+					font-size: 10px;
+				}
+				@media (max-width: rem(991)) {
+					display: none;
+				}
+			}
+			&_dark {
+				& p {
+					color: #333333;
+				}
+			}
 		}
 
 		img {
 			@media (max-width: $w_mob_tbl) {
-				width: fit-content;
+				max-width: rem(63);
 
 				position: relative;
 				z-index: 999;
 
-				.open & {
-				}
+				// .open & {
+				// }
 			}
 		}
 

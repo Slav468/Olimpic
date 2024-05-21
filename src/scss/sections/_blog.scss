@@ -13,29 +13,102 @@
 
 		@media (max-width: $w_mob_tbl) {
 			padding-right: 0;
+			// overflow: hidden;
+			// margin-left: -28px;
+		}
+		@media (max-width: 768) {
+			padding-right: 0;
 			overflow: hidden;
+			margin-left: -28px;
+		}
+		@media (max-width: rem(598)) {
+			margin-left: -14px;
+		}
+		@media (max-width: rem(598)) {
+			margin-left: 0;
+		}
+
+		& .scroll-container {
+			@media (max-width: rem(991)) {
+				width: 100%;
+				margin-left: 0;
+				& > div:first-child {
+					margin-left: 0;
+				}
+			}
+			@media (max-width: rem(798)) {
+				& > div:first-child {
+					margin-left: 16px;
+				}
+			}
 		}
 
 		& .tabs {
 			background-color: var(--body);
 			border-color: var(--menuBorder);
+
+			@media (max-width: rem(798)) {
+				& {
+					margin-left: 28px;
+					margin-right: 28px;
+					width: 93vw;
+				}
+			}
+
+			@media (max-width: rem(598)) {
+				& {
+					margin-left: 0px;
+					// margin-right: 14px;
+					width: 100vw;
+				}
+			}
+
+			&_container {
+				&.scroll-container {
+					& > div:first-child {
+						margin-left: 0;
+					}
+					& > div:last-child {
+						margin-right: rem(32);
+					}
+				}
+			}
+
+			& .tab_content {
+				width: 100%;
+			}
 		}
 
 		.cl-3 {
 			padding: 0;
 			width: calc((100% - 32px) / 3);
+
+			border-radius: var(--radius8);
+			@media (max-width: rem(991)) {
+				width: calc((100% - 28px) / 3);
+			}
 			@media (max-width: rem(798)) {
 				min-width: rem(288);
-				margin-bottom: rem(10);
 			}
 		}
 
 		.rw {
 			flex-wrap: wrap;
+			@media (max-width: rem(991)) {
+				&.scroll-container {
+					& > div:last-child {
+						margin-right: 0;
+					}
+				}
+			}
 			@media (max-width: rem(798)) {
 				flex-wrap: nowrap;
-				// width: 100%;
 				overflow: auto;
+				&.scroll-container {
+					& > div:last-child {
+						margin-right: 16px;
+					}
+				}
 			}
 		}
 	}
@@ -43,6 +116,14 @@
 	&__holder {
 		display: flex;
 		align-items: flex-start;
+
+		@media (max-width: rem(798)) {
+			width: 100vw;
+			margin-left: -28px;
+		}
+		@media (max-width: rem(598)) {
+			margin-left: -14px;
+		}
 	}
 
 	&__text {
@@ -58,7 +139,7 @@
 	}
 
 	&__item {
-		// border: 1px solid var(--color-border2);
+		border: 1px solid var(--cardBorder);
 		border-radius: var(--radius8);
 		background: var(--c-white);
 
@@ -68,8 +149,8 @@
 
 		display: flex;
 		flex-direction: column;
-		height: 100%;
-		margin-bottom: rem(10);
+		height: auto;
+		margin-bottom: rem(5);
 
 		a {
 			width: 100%;
@@ -84,9 +165,7 @@
 
 		&-img {
 			height: 230px;
-
 			position: relative;
-
 			overflow: hidden;
 
 			@media (max-width: rem(1440)) {
@@ -235,6 +314,14 @@
 
 	&__article {
 		padding-bottom: rem(60);
+		@media (max-width: rem(798)) {
+			padding-left: 32px;
+			padding-right: 32px;
+		}
+		@media (max-width: rem(598)) {
+			padding-left: 16px;
+			padding-right: 16px;
+		}
 		&-img {
 			width: 100%;
 			border-radius: var(--radius8);

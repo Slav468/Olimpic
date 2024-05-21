@@ -1,7 +1,9 @@
 // base
 
 @import '_header';
+@import '_header-concept';
 @import '_banner-main';
+@import '_banner-concept';
 @import '_card';
 @import '_description';
 // @import '_adv';
@@ -23,10 +25,10 @@
 @import '../pages/all-pages';
 
 // @import '_footer-current';
-// @import '_trainer';
+@import '_trainer';
 // @import '_trainer-card';
 // @import '_trainers-page';
-// @import '_news';
+@import '_news';
 // @import '_news-page';
 // @import '_news-details';
 @import '_map';
@@ -35,10 +37,10 @@
 @import '_vacancies';
 @import '_contacts';
 @import '_corporate';
-// @import '_schedule';
+@import '_schedule';
 // @import '_club';
 @import '_club-current';
-// @import '_club-card';
+@import '_club-card';
 // @import '_club-details';
 @import '_admin';
 // @import '_description-current';
@@ -57,6 +59,7 @@
 @import '_header-concept';
 // @import '_header-concept-white';
 @import '_directions-concept';
+@import '_directions-slider';
 // @import '_projects-concept';
 // @import '_form-concept';
 @import '_services-concept';

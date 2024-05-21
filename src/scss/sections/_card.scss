@@ -13,59 +13,17 @@
 		}
 	}
 
+	&__swiper {
+		position: relative;
+	}
+
 	&__cell {
 		width: percent(405, 1700);
 		height: auto;
 		min-height: 100%;
 		aspect-ratio: 415 / 485;
-
-		@media (max-width: rem(991)) {
-			width: 288px;
-			height: 338px;
-			aspect-ratio: 288 / 338;
-		}
-	}
-
-	&__pagination {
-		left: 50%;
-		transform: translate(-50%);
-	}
-
-	&__item {
-		padding: 20px 30px 43px;
-		height: auto;
-		min-height: 100%;
-		display: flex;
-		align-items: flex-end;
-		justify-content: space-between;
-
-		position: relative;
 		overflow: hidden;
-
-		box-sizing: border-box;
-		transition: 0.3s;
 		border-radius: var(--radius8);
-
-		@media (max-width: rem(1440)) {
-			padding: rem(20) rem(20);
-			max-height: none;
-		}
-
-		&:after {
-			content: '';
-			width: 46px;
-			height: 12px;
-			display: block;
-
-			position: relative;
-			z-index: 3;
-
-			flex-shrink: 0;
-			background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDYiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCA0NiAxMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQ1LjUzMDMgNi41MzAzM0M0NS44MjMyIDYuMjM3NDQgNDUuODIzMiA1Ljc2MjU2IDQ1LjUzMDMgNS40Njk2N0w0MC43NTc0IDAuNjk2Njk5QzQwLjQ2NDUgMC40MDM4MDYgMzkuOTg5NiAwLjQwMzgwNiAzOS42OTY3IDAuNjk2Njk5QzM5LjQwMzggMC45ODk1OTIgMzkuNDAzOCAxLjQ2NDQ3IDM5LjY5NjcgMS43NTczNkw0My45MzkzIDZMMzkuNjk2NyAxMC4yNDI2QzM5LjQwMzggMTAuNTM1NSAzOS40MDM4IDExLjAxMDQgMzkuNjk2NyAxMS4zMDMzQzM5Ljk4OTYgMTEuNTk2MiA0MC40NjQ1IDExLjU5NjIgNDAuNzU3NCAxMS4zMDMzTDQ1LjUzMDMgNi41MzAzM1pNMCA2Ljc1TDQ1IDYuNzVWNS4yNUwwIDUuMjVMMCA2Ljc1WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==');
-			background-repeat: no-repeat;
-			background-position: center;
-		}
-
 		&:hover {
 			box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 
@@ -80,29 +38,85 @@
 					}
 				}
 
+				&__item {
+					padding: 0;
+				}
+
+				&__title {
+					padding: rem(30);
+					display: none;
+				}
+
 				&__content {
-					margin-top: 15px;
+					height: 100%;
+				}
+
+				&__bottom {
+					max-height: 100%;
 					height: auto;
 				}
 			}
+		}
+
+		@media (max-width: rem(991)) {
+			width: 288px;
+			height: 338px;
+			aspect-ratio: 288 / 338;
+		}
+	}
+
+	&__wrapper {
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+	}
+
+	&__pagination {
+		left: 50%;
+		transform: translate(-50%);
+	}
+
+	&__item {
+		padding: 20px 30px 43px;
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+		justify-content: flex-end;
+
+		color: var(--c-white);
+
+		position: relative;
+		overflow: hidden;
+		box-sizing: border-box;
+		transition: height 0.3s;
+		border-radius: var(--radius8);
+
+		@media (max-width: rem(1440)) {
+			padding: rem(20) rem(20);
+			max-height: none;
 		}
 
 		a {
 			width: 100%;
 			height: 100%;
 			display: block;
+			border-radius: var(--radius8);
 
 			position: absolute;
 			top: 0;
 			left: 0;
-			z-index: 5;
+			z-index: 3;
 		}
 	}
 
 	&__bottom {
-		width: 75%;
-		padding-right: 15px;
-
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+		max-height: 100%;
+		height: 0;
+		overflow: auto;
 		box-sizing: border-box;
 		position: relative;
 		z-index: 3;
@@ -110,6 +124,7 @@
 
 		p {
 			margin-top: 15px;
+			color: var(--c-white);
 		}
 
 		ul {
@@ -122,13 +137,33 @@
 	}
 
 	&__title {
+		position: relative;
+		z-index: 4;
 		font-weight: 600;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		width: 100%;
+		&:after {
+			content: '';
+			width: 46px;
+			height: 12px;
+			display: block;
+
+			position: relative;
+			z-index: 3;
+
+			flex-shrink: 0;
+			background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDYiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCA0NiAxMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQ1LjUzMDMgNi41MzAzM0M0NS44MjMyIDYuMjM3NDQgNDUuODIzMiA1Ljc2MjU2IDQ1LjUzMDMgNS40Njk2N0w0MC43NTc0IDAuNjk2Njk5QzQwLjQ2NDUgMC40MDM4MDYgMzkuOTg5NiAwLjQwMzgwNiAzOS42OTY3IDAuNjk2Njk5QzM5LjQwMzggMC45ODk1OTIgMzkuNDAzOCAxLjQ2NDQ3IDM5LjY5NjcgMS43NTczNkw0My45MzkzIDZMMzkuNjk2NyAxMC4yNDI2QzM5LjQwMzggMTAuNTM1NSAzOS40MDM4IDExLjAxMDQgMzkuNjk2NyAxMS4zMDMzQzM5Ljk4OTYgMTEuNTk2MiA0MC40NjQ1IDExLjU5NjIgNDAuNzU3NCAxMS4zMDMzTDQ1LjUzMDMgNi41MzAzM1pNMCA2Ljc1TDQ1IDYuNzVWNS4yNUwwIDUuMjVMMCA2Ljc1WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==');
+			background-repeat: no-repeat;
+			background-position: center;
+		}
 	}
 
 	&__content {
 		height: 0;
 		transition: 0.3s;
-		overflow: hidden;
+		// overflow: hidden;
 
 		@media (max-width: $w_mob_tbl) {
 			display: none;
@@ -144,6 +179,8 @@
 		top: 0;
 		left: 0;
 		z-index: 1;
+
+		border-radius: var(--radius8);
 
 		&:before {
 			content: '';

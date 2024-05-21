@@ -30,7 +30,7 @@
 			align-items: center;
 		}
 		@media (max-width: rem(450)) {
-			padding-top: rem(0);
+			padding-top: rem(20);
 			gap: rem(30);
 		}
 
@@ -52,6 +52,7 @@
 			}
 			@media (max-width: rem(710)) {
 				align-self: flex-start;
+				flex: initial;
 			}
 		}
 
@@ -105,6 +106,7 @@
 	&__logo {
 		display: table;
 		min-width: fit-content;
+		height: fit-content;
 
 		@media (max-width: rem(1440)) {
 			display: flex;
