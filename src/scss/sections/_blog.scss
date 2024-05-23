@@ -324,10 +324,12 @@
 		}
 		&-img {
 			width: 100%;
+			max-height: rem(520);
 			border-radius: var(--radius8);
 			overflow: hidden;
 			& img {
 				width: 100%;
+				object-fit: contain;
 			}
 		}
 

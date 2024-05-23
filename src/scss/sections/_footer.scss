@@ -36,9 +36,8 @@
 
 		&-left {
 			display: flex;
-			width: 100%;
-			display: flex;
 			gap: rem(175);
+			flex: 1 0 auto;
 
 			box-sizing: border-box;
 
@@ -134,30 +133,25 @@
 
 	&__menu {
 		display: flex;
+		flex-wrap: wrap;
+		flex: 1 0 auto;
 		gap: rem(30);
 
 		@media (max-width: rem(1220)) {
 			flex-wrap: wrap;
 		}
 
-		@media (max-width: $w_mob_tbl) {
+		@media (max-width: rem(1360)) {
 			align-items: flex-start;
 			display: none;
 		}
 
-		// &-col {
-		// 	& + .footer__menu-col {
-		// 		margin-left: 130px;
-
-		// 		@media (max-width: 1200px) {
-		// 			margin-left: 50px;
-		// 		}
-
-		// 		@media (max-width: $w_mob_tbl) {
-		// 			margin-left: 0;
-		// 		}
-		// 	}
-		// }
+		&-col {
+			display: flex;
+			flex-direction: column;
+			flex: 1 0 auto;
+			max-width: 27%;
+		}
 
 		&-title {
 			margin-bottom: 20px;
@@ -563,7 +557,7 @@
 		width: 100%;
 		padding-bottom: rem(30);
 		display: none;
-		@media (max-width: rem(991)) {
+		@media (max-width: rem(1360)) {
 			display: flex;
 		}
 		@media (max-width: rem(798)) {
