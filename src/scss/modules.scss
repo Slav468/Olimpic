@@ -899,6 +899,14 @@
 			}
 		}
 	}
+
+	& button:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+		pointer-events: none;
+		color: var(--color-white);
+		background-color: #c4c4c4;
+	}
 }
 
 .tabs {
@@ -1192,7 +1200,7 @@ img {
 		display: flex;
 		flex-direction: column;
 		height: 100%;
-		transition: height 0.3s;
+		transition: 0.3s;
 
 		&__text {
 			margin: 15px 0;
@@ -1343,7 +1351,6 @@ img {
 			}
 		}
 	}
-
 	&:hover {
 		box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 

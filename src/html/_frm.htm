@@ -4,22 +4,24 @@
 	</div>
 	<div class="frm__container">
 		<div class="frm__inner">
-			<form>
+			<form id="form-general" enctype="multipart/form-data" data-form>
 				<div class="form">
-					<div class="form__title">Стать членом клуба Олимпик</div>
+					<div class="form__title" data-formTitle>
+						Стать членом клуба Олимпик
+					</div>
 					<div class="form__tx">
 						Приобрести общеклубную карту можно, вступив в клуб
 					</div>
 
-					<div class="form__cell">
+					<div class="form__cell" data-formData>
 						<label>Ваше имя*</label>
 						<input type="text" />
 					</div>
-					<div class="form__cell">
+					<div class="form__cell" data-formData>
 						<label>Телефон*</label>
 						<input type="text" class="js-tel" />
 					</div>
-					<div class="form__cell">
+					<div class="form__cell form__select" data-formSelect>
 						<label>Выбрать центр*</label>
 						<div class="select">
 							<select>
@@ -62,17 +64,17 @@
 						</span>
 					</div>
 
-					<div class="form__cell">
-						<button type="submit" class="button button-prym">
+					<div class="form__cell form__cell-check" data-formCheckbox>
+						<input type="checkbox" id="check2" />
+						<label for="check2"
+							>я согласен(а) на <a href="#">обработку персональных данных</a>
+						</label>
+					</div>
+
+					<div class="form__cell form__button" data-formBtn>
+						<button disabled type="submit" class="button button-prym">
 							Вступить в клуб
 						</button>
-
-						<div class="form__cell form__cell-check">
-							<input checked type="checkbox" id="check2" />
-							<label for="check2"
-								>я согласен(а) на <a href="#">обработку персональных данных</a>
-							</label>
-						</div>
 					</div>
 				</div>
 			</form>

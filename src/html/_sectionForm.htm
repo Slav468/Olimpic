@@ -11,9 +11,15 @@
 					ближайшее время!
 				</p>
 
-				<form class="section-form__main" method="post">
+				<form
+					class="section-form__main"
+					method="post"
+					id="form-horizontal"
+					data-form
+				>
 					<div class="section-form__list">
-						<div class="section-form__item">
+						<div hidden data-formTitle>Оформить заказ</div>
+						<div class="section-form__item" data-formData>
 							<label for="name">Ваше имя<span>*</span></label>
 							<input
 								type="text"
@@ -23,7 +29,7 @@
 								required
 							/>
 						</div>
-						<div class="section-form__item">
+						<div class="section-form__item" data-formData>
 							<label for="phone">Телефон<span>*</span></label>
 							<input
 								name="phone"
@@ -34,7 +40,7 @@
 								required
 							/>
 						</div>
-						<div class="section-form__item">
+						<div class="section-form__item" data-formData>
 							<label for="email">E-mail<span>*</span></label>
 							<input
 								type="text"
@@ -46,16 +52,20 @@
 						</div>
 					</div>
 
-					<button type="submit" class="button button-prym section-form__button">
+					<div class="form__cell form__cell-check">
+						<input type="checkbox" id="check3" />
+						<label for="check3"
+							>я согласен(а) на <a href="#">обработку персональных данных</a>
+						</label>
+					</div>
+
+					<button
+						disabled
+						type="submit"
+						class="button button-prym section-form__button"
+					>
 						Отправить
 					</button>
-
-					<p>
-						Нажимая на кнопку, Вы соглашаетесь с
-						<a href="#" class="section-form__link"
-							>политикой конфиценциальности</a
-						>
-					</p>
 				</form>
 			</div>
 		</div>
