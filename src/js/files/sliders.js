@@ -57,7 +57,6 @@ function initSliders() {
 		// Создаем слайдер
 		const bannerSlider = new Swiper('.js-banner-main-slider', {
 			modules: [Navigation, Pagination, Autoplay],
-			spaceBetween: 1,
 			slidesPerView: 1,
 			navigation: {
 				nextEl: '.js-banner-main-slider-next',

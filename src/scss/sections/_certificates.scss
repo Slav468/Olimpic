@@ -3,10 +3,31 @@
 	overflow: hidden;
 	width: 100%;
 
+	&__scroll {
+		@media (max-width: rem(991)) {
+			overflow: visible;
+		}
+	}
+
 	& .rw {
 		overflow: auto;
 		display: flex;
 		width: 100%;
+	}
+
+	& .rw-scroll {
+		display: flex;
+		flex-wrap: wrap;
+		gap: rem(16);
+		@media (max-width: rem(991)) {
+			flex-wrap: nowrap;
+			overflow: auto;
+		}
+
+		& .cl-4 {
+			width: rem(288);
+			margin-bottom: rem(5);
+		}
 	}
 
 	&__slider {
@@ -22,6 +43,9 @@
 
 	.cl-4 {
 		margin-bottom: 20px;
+		@media (max-width: rem(991)) {
+			min-width: rem(288);
+		}
 	}
 
 	&__item {

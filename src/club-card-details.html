@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+	@@include('html/_head.htm',{})
+	<body>
+		<div id="top"></div>
+
+		<div class="wrapper">
+			@@include('html/_header.htm',{})
+
+			<div class="bread__container club-details__bread">
+				<div class="bread">
+					<ul>
+						<li><a href="#">Главная</a></li>
+						<li><a href="#">Клубные карты</a></li>
+						<li>Клубная карта Universal</li>
+					</ul>
+
+					<h1>Клубная карта Universal</h1>
+				</div>
+			</div>
+
+			<section class="main">
+				<div class="main__container">
+					<div class="main__inner">
+						<div class="main__menu">
+							<div class="menu">
+								<a href="#" class="menu__link active">Universal</a>
+								<a href="#" class="menu__link">Fight</a>
+								<a href="#" class="menu__link">Junior</a>
+								<a href="#" class="menu__link">Fitness</a>
+								<a href="#" class="menu__link">Family</a>
+								<a href="#" class="menu__link">GYM</a>
+							</div>
+						</div>
+
+						<div class="main__content club-details">
+							@@include('html/_club-card-details.htm',{})
+						</div>
+					</div>
+				</div>
+			</section>
+
+			@@include('html/_footer.htm',{})
+		</div>
+
+		@@include('html/_dialogs.htm',{}) @@include('html/_button-link.htm',{})
+		@@include('html/_js.htm',{})
+	</body>
+</html>
