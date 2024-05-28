@@ -204,3 +204,83 @@ popupUploadButtons.forEach(button => {
 		});
 	});
 });
+
+// Enable button if form
+
+function toggleBtnForm() {
+	const checkBoxes = document.querySelectorAll('[data-formCheckbox]');
+	checkBoxes.forEach(item => {
+		item.addEventListener('change', e => {
+			const currTarget = e.currentTarget;
+			const parentElement = currTarget.closest('[data-form]');
+			const currBtn = parentElement.querySelector('[data-formBtn]');
+			const currCheck = item.querySelector('input');
+			const isChecked = !currCheck.getAttribute('checked') ? true : false;
+
+			console.log(isChecked);
+			// if () {
+			// 	console.log('Yes');
+			// } else {
+			// 	console.log('No');
+			// }
+		});
+	});
+}
+
+if (document.querySelector('[data-formCheckbox]')) {
+	toggleBtnForm();
+}
+
+// $('#form01_check').change(function () {
+// 	this.checked
+// 		? ($('#form01_submit').prop('disabled', !1),
+// 			$('#form01_submit').toggleClass('button-prym', !0),
+// 			$('#form01_submit').toggleClass('button-noprym', !1))
+// 		: ($('#form01_submit').prop('disabled', !0),
+// 			$('#form01_submit').toggleClass('button-prym', !1),
+// 			$('#form01_submit').toggleClass('button-noprym', !0));
+// });
+
+// async function sendFormData(data) {
+// 	console.log('In send');
+// 	const response = await fetch('../../formData.json', {
+// 		method: 'POST',
+// 		body: data,
+// 	});
+// 	const result = await response.json();
+// 	console.log(result);
+// }
+
+// function getFormDataVerticalForm(id) {
+// 	const form = document.getElementById(id);
+// 	const formsBtn = form.querySelector('[data-formBtn]');
+// 	const formData = new FormData(form);
+// 	const formTitle = form.querySelector('[data-formTitle]').textContent;
+// 	const formItems = form.querySelectorAll('[data-formData]');
+// 	formData.append('title', formTitle);
+// 	formItems.forEach(item => {
+// 		const label = item.querySelector('label').textContent;
+// 		const value = item.querySelector('input').value;
+// 		formData.append(label, value);
+// 	});
+
+// 	if (form.querySelector('[data-formSelect]')) {
+// 		const selects = document.querySelectorAll('[data-formSelect]');
+// 		selects.forEach(item => {
+// 			const label = item.querySelector('label').textContent;
+// 			const value = item.querySelector('select').value;
+// 			const valueOptions = item.querySelectorAll('option')[value].textContent;
+// 			formData.append(label, valueOptions);
+// 		});
+// 	}
+
+// 	formsBtn.addEventListener('click', e => {
+// 		e.preventDefault();
+// 		console.log('to Send');
+// 		sendFormData(formData);
+// 	});
+// }
+
+// if (document.querySelector('#form-general')) {
+// 	getFormDataVerticalForm('form-general');
+// }

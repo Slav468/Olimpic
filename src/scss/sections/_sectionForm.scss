@@ -101,6 +101,13 @@
 		@media (max-width: $w_mob_tbl) {
 			min-width: rem(200);
 		}
+		&:disabled {
+			opacity: 0.5;
+			cursor: not-allowed;
+			pointer-events: none;
+			color: var(--color-white);
+			background-color: #c4c4c4;
+		}
 	}
 	&__link {
 		font-size: 14px;
