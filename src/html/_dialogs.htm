@@ -31,8 +31,8 @@
 			<div class="popup__inner">
 				<div class="popup__title">Заказать звонок</div>
 
-				<form>
-					<div class="form" data-form>
+				<form data-form>
+					<div class="form">
 						<div class="popup__title" hidden data-formTitle>
 							Заказать звонок
 						</div>
@@ -107,19 +107,25 @@
 				</svg>
 			</div>
 			<div class="popup__inner">
-				<div class="popup__title">Записаться к тренеру</div>
+				<div class="popup__title" data-formTitle>Записаться к тренеру</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
-						<div class="form__cell">
+						<div class="popup__title" hidden data-formTitle>
+							Записаться к тренеру
+						</div>
+						<!-- name -->
+						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
-						<div class="form__cell">
+						<!-- phone -->
+						<div class="form__cell" data-formData>
 							<label>Телефон*</label>
 							<input type="text" class="js-tel" />
 						</div>
-						<div class="form__cell">
+						<!-- select -->
+						<div class="form__cell" data-formSelect>
 							<label>Тренер</label>
 							<div class="select">
 								<select name="trainer">
@@ -129,7 +135,8 @@
 								</select>
 							</div>
 						</div>
-						<div class="form__cell">
+						<!-- select -->
+						<div class="form__cell" data-formSelect>
 							<label>Выбрать направление*</label>
 							<div class="select">
 								<select>
@@ -139,19 +146,19 @@
 								</select>
 							</div>
 						</div>
-
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
+						<!-- check box -->
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input type="checkbox" id="checkP2" />
+							<label for="checkP2"
+								>я согласен(а) на
+								<a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+						<!-- button -->
+						<div class="form__cell" data-formBtn>
+							<button disabled type="submit" class="button button-prym">
 								Записаться
 							</button>
-
-							<div class="form__cell form__cell-check">
-								<input checked type="checkbox" id="checkP2" />
-								<label for="checkP2"
-									>я согласен(а) на
-									<a href="#">обработку персональных данных</a>
-								</label>
-							</div>
 						</div>
 					</div>
 				</form>
@@ -201,18 +208,20 @@
 			<div class="popup__inner">
 				<div class="popup__title">Записаться</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
-						<div class="form__cell">
+						<!-- name -->
+						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
-						<div class="form__cell">
+						<!-- phone -->
+						<div class="form__cell" data-formData>
 							<label>Телефон*</label>
 							<input type="text" class="js-tel" />
 						</div>
-
-						<div class="form__cell">
+						<!-- select -->
+						<div class="form__cell" data-formSelect>
 							<label>Выбрать направление*</label>
 							<div class="select">
 								<select>
@@ -222,25 +231,25 @@
 								</select>
 							</div>
 						</div>
-
-						<div class="form__cell">
+						<!-- check box -->
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input checked type="checkbox" id="checkP2" />
+							<label for="checkP2"
+								>я согласен(а) на
+								<a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+						<!-- button -->
+						<div class="form__cell" data-formBtn>
 							<button type="submit" class="button button-prym">
 								Записаться
 							</button>
-
-							<div class="form__cell form__cell-check">
-								<input checked type="checkbox" id="checkP2" />
-								<label for="checkP2"
-									>я согласен(а) на
-									<a href="#">обработку персональных данных</a>
-								</label>
-							</div>
 						</div>
 					</div>
 				</form>
 			</div>
 		</div>
-		<div class="popup" id="call2">
+		<div class="popup" id="join">
 			<svg
 				class="close"
 				width="22"
@@ -270,21 +279,26 @@
 			<div class="popup__inner">
 				<div class="popup__title">Стать членом клуба Олимпик</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
+						<div class="popup__title" hidden data-formTitle>
+							Стать членом клуба Олимпик
+						</div>
 						<div class="form__tx">
 							Приобрести общеклубную карту можно, вступив в клуб
 						</div>
-
-						<div class="form__cell">
+						<!-- name -->
+						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
-						<div class="form__cell">
+						<!-- phone -->
+						<div class="form__cell" data-formData>
 							<label>Телефон*</label>
 							<input type="text" class="js-tel" />
 						</div>
-						<div class="form__cell">
+						<!-- select -->
+						<div class="form__cell" data-formSelect>
 							<label>Выбрать центр*</label>
 							<div class="select">
 								<select>
@@ -300,23 +314,23 @@
 								</select>
 							</div>
 						</div>
-						<div class="form__cell">
+						<!-- date -->
+						<div class="form__cell" data-formData>
 							<label>Дата рождения*</label>
 							<input type="text" placeholder="__.__.____(день.месяц.год)" />
 						</div>
-
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
+						<!-- check box -->
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input type="checkbox" id="joinClub" />
+							<label for="joinClub"
+								>я согласен(а) на <a href="#">обработку персональных данных</a>
+							</label>
+						</div>
+						<!-- button -->
+						<div class="form__cell" data-formBtn="">
+							<button disabled type="submit" class="button button-prym">
 								Вступить в клуб
 							</button>
-
-							<div class="form__cell form__cell-check">
-								<input type="checkbox" id="checkP2" />
-								<label for="checkP2"
-									>я согласен(а) на
-									<a href="#">обработку персональных данных</a>
-								</label>
-							</div>
 						</div>
 					</div>
 				</form>
@@ -354,10 +368,12 @@
 
 				<form>
 					<div class="form">
+						<!-- name -->
 						<div class="form__cell">
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
+						<!-- phone -->
 						<div class="form__cell">
 							<label>Ваш телефон*</label>
 							<input
@@ -366,6 +382,7 @@
 								placeholder="+375 (__)___-__-__"
 							/>
 						</div>
+						<!-- text area -->
 						<div class="form__cell">
 							<label>Текст сообщения*</label>
 							<textarea
@@ -375,14 +392,14 @@
 								required
 							></textarea>
 						</div>
-
+						<!-- check box -->
 						<div class="form__cell form__cell-check">
 							<input type="checkbox" id="checkP3" checked />
 							<label for="checkP3"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
-
+						<!-- button -->
 						<div class="form__cell">
 							<button type="submit" class="button button-prym">
 								Отправить
@@ -424,14 +441,17 @@
 
 				<form>
 					<div class="form">
+						<!-- name -->
 						<div class="form__cell">
 							<label for="name">Ваше имя*</label>
 							<input type="text" name="name" id="name" required />
 						</div>
+						<!-- profession -->
 						<div class="form__cell">
 							<label for="profession">Должность</label>
 							<input type="text" name="profession" id="profession" />
 						</div>
+						<!-- file photo -->
 						<div class="form__cell">
 							<label>Ваша фотография</label>
 							<input type="file" name="photo" id="photo" class="upload" files />
@@ -443,6 +463,7 @@
 								</button>
 							</div>
 						</div>
+						<!-- email -->
 						<div class="form__cell">
 							<label for="email">Ваш e-mail*</label>
 							<input type="email" name="email" id="email" required />
@@ -468,13 +489,14 @@
 								</button>
 							</div>
 						</div>
+						<!-- check box -->
 						<div class="form__cell form__cell-check">
 							<input type="checkbox" id="checkP3" checked />
 							<label for="checkP3"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
-
+						<!-- button -->
 						<div class="form__cell">
 							<button type="submit" class="button button-prym">
 								Отправить
@@ -562,7 +584,6 @@
 								required
 							></textarea>
 						</div>
-
 						<!-- Checkbox -->
 						<div class="form__cell form__cell-check">
 							<input type="checkbox" id="checkP3" checked />
@@ -570,7 +591,7 @@
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
-
+						<!-- button -->
 						<div class="form__cell">
 							<button type="submit" class="button button-prym">
 								Отправить
@@ -580,7 +601,6 @@
 				</form>
 			</div>
 		</div>
-
 		<div class="popup" id="current-resume">
 			<svg
 				class="close"
@@ -665,7 +685,6 @@
 								required
 							></textarea>
 						</div>
-
 						<!-- Checkbox -->
 						<div class="form__cell form__cell-check">
 							<input type="checkbox" id="checkP3" checked />
@@ -673,7 +692,7 @@
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
-
+						<!-- button -->
 						<div class="form__cell">
 							<button type="submit" class="button button-prym">
 								Отправить
@@ -683,7 +702,6 @@
 				</form>
 			</div>
 		</div>
-
 		<div class="popup trainer-card" id="trainer">
 			<div class="trainer-card__nav">
 				<svg

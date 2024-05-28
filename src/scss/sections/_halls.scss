@@ -4,7 +4,7 @@
 	&__row {
 		display: flex;
 		flex-wrap: wrap;
-		column-gap: rem(25);
+		gap: rem(20);
 
 		@media (max-width: $w_mob_tbl) {
 			overflow: auto;
@@ -14,14 +14,21 @@
 		@media (max-width: rem(360)) {
 			gap: rem(16);
 		}
+
+		&_no-wrap {
+			flex-wrap: nowrap;
+			overflow: auto;
+		}
 	}
 
 	&__cell {
 		width: calc((100% - 50px) / 3);
 		aspect-ratio: 550 / 350;
 		height: 100%;
-		margin-bottom: 20px;
+		margin-bottom: 5px;
 		box-sizing: border-box;
+		border-radius: var(--radius8);
+		overflow: hidden;
 
 		@media (max-width: rem(1440)) {
 		}
@@ -38,9 +45,8 @@
 		flex-direction: column;
 		justify-content: space-between;
 		gap: rem(25);
-		padding-bottom: rem(60);
+
 		@media (max-width: $w_mob_tbl) {
-			padding-bottom: rem(30);
 		}
 		@media (max-width: rem(360)) {
 			gap: rem(60);

@@ -18,7 +18,7 @@
 		display: flex;
 		flex-direction: column;
 		gap: rem(40);
-		max-width: rem(1270);
+
 		margin: 0 auto;
 		padding: rem(45) rem(55);
 		box-shadow: 0 10px 24px 0 rgba(0, 0, 0, 0.2);
@@ -29,8 +29,9 @@
 			padding: rem(45) rem(0);
 			box-shadow: none;
 		}
-		@media (max-width: rem(698)) {
-			padding: rem(27) rem(0);
+		@media (max-width: rem(991)) {
+			padding: rem(0);
+			box-shadow: none;
 		}
 	}
 
@@ -69,12 +70,24 @@
 		}
 
 		&-item {
-			@media (max-width: rem(420)) {
+			width: auto;
+			height: 100%;
+
+			& a {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				width: 100%;
 				height: 100%;
+				& img {
+					height: auto;
+					width: auto;
+				}
 			}
 		}
 
 		&-prev {
+			display: none;
 			position: absolute;
 			top: 50%;
 			transform: translateY(-50%);
@@ -82,7 +95,6 @@
 			width: 3.25rem;
 			background: rgba(146, 146, 146, 0.2) !important;
 			z-index: 5;
-			display: flex;
 			align-items: center;
 			justify-content: center;
 			height: 3.25rem;
@@ -100,6 +112,7 @@
 		}
 
 		&-next {
+			display: none;
 			position: absolute;
 			top: 50%;
 			transform: translateY(-50%);
@@ -107,7 +120,6 @@
 			width: 3.25rem;
 			background: rgba(146, 146, 146, 0.2) !important;
 			z-index: 5;
-			display: flex;
 			align-items: center;
 			justify-content: center;
 			height: 3.25rem;
@@ -161,6 +173,7 @@
 	}
 	&__slide {
 		width: 100%;
+		height: auto;
 		@media (max-width: rem(420)) {
 			height: 222px;
 		}
@@ -174,6 +187,24 @@
 			& .tabs {
 				display: flex;
 				overflow: auto;
+				& li {
+					margin-bottom: rem(5);
+				}
+
+				& li:first-child {
+					margin-left: rem(32);
+
+					@media (max-width: rem(598)) {
+						margin-left: rem(16);
+					}
+				}
+
+				& li:last-child {
+					margin-right: rem(32);
+					@media (max-width: rem(598)) {
+						margin-right: rem(16);
+					}
+				}
 			}
 		}
 	}

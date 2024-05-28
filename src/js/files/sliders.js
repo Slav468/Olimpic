@@ -343,7 +343,6 @@ function initSliders() {
 		});
 		const hallCurrentSlider = new Swiper('.hall-universal__slider', {
 			modules: [Navigation, Pagination, Autoplay],
-			spaceBetween: 1,
 			slidesPerView: 1,
 			navigation: {
 				nextEl: '.hall-universal__slider-next',

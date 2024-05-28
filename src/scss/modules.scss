@@ -880,6 +880,7 @@
 			padding: 5px 10px;
 			height: 113px;
 			width: 100%;
+			resize: none;
 
 			box-sizing: border-box;
 			border-radius: var(--radius5);
@@ -1496,6 +1497,42 @@ img {
 		}
 		@media (max-width: rem(698)) {
 			align-self: center;
+		}
+	}
+}
+
+.social {
+	display: flex;
+	@media (max-width: rem(450)) {
+		order: 1;
+	}
+	&__wrap {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: rem(20);
+	}
+
+	&__item {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: rem(20);
+		height: rem(20);
+		& a {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		&:hover {
+			& a {
+				& svg {
+					& path {
+						fill: var(--color-btn);
+					}
+				}
+			}
 		}
 	}
 }

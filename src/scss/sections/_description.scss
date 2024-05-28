@@ -95,7 +95,7 @@
 
 			@media (max-width: $w_mob_tbl) {
 				margin-top: 15px;
-
+				text-wrap: nowrap;
 				position: absolute;
 				left: 50%;
 				transform: translateX(-50%);

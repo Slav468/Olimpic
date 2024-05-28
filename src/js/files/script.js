@@ -134,7 +134,7 @@ $(document).ready(function () {
 	);
 
 	// closing popups
-	$('.dialogs').on('click touch', '.close, .close-bg', function () {
+	$('.dialogs').on('click touch', '.close, #close, .close-bg', function () {
 		$('.dialogs .popup').removeClass('active');
 		$('.dialogs').animate({ opacity: 0 }, 200, function () {
 			$('.dialogs').hide();
@@ -144,7 +144,7 @@ $(document).ready(function () {
 		$('body').css({ 'overflow-y': 'auto' });
 	});
 	$(document).keyup(function (e) {
-		if (e.keyCode === 27) $('.dialogs .popup.active .close').click(); // esc
+		if (e.keyCode === 27) $('.dialogs, .popup.active, .close, #close').click(); // esc
 	});
 });
 
@@ -213,16 +213,14 @@ function toggleBtnForm() {
 		item.addEventListener('change', e => {
 			const currTarget = e.currentTarget;
 			const parentElement = currTarget.closest('[data-form]');
-			const currBtn = parentElement.querySelector('[data-formBtn]');
+			const currBtn = parentElement.querySelector('[data-formBtn] button');
 			const currCheck = item.querySelector('input');
-			const isChecked = !currCheck.getAttribute('checked') ? true : false;
-
-			console.log(isChecked);
-			// if () {
-			// 	console.log('Yes');
-			// } else {
-			// 	console.log('No');
-			// }
+			const isChecked = currCheck.checked;
+			if (isChecked) {
+				currBtn.removeAttribute('disabled');
+			} else {
+				currBtn.setAttribute('disabled', '');
+			}
 		});
 	});
 }
@@ -230,16 +228,6 @@ function toggleBtnForm() {
 if (document.querySelector('[data-formCheckbox]')) {
 	toggleBtnForm();
 }
-
-// $('#form01_check').change(function () {
-// 	this.checked
-// 		? ($('#form01_submit').prop('disabled', !1),
-// 			$('#form01_submit').toggleClass('button-prym', !0),
-// 			$('#form01_submit').toggleClass('button-noprym', !1))
-// 		: ($('#form01_submit').prop('disabled', !0),
-// 			$('#form01_submit').toggleClass('button-prym', !1),
-// 			$('#form01_submit').toggleClass('button-noprym', !0));
-// });
 
 // async function sendFormData(data) {
 // 	console.log('In send');
