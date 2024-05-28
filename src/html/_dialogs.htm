@@ -32,12 +32,15 @@
 				<div class="popup__title">Заказать звонок</div>
 
 				<form>
-					<div class="form">
-						<div class="form__cell">
+					<div class="form" data-form>
+						<div class="popup__title" hidden data-formTitle>
+							Заказать звонок
+						</div>
+						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label>Ваш телефон*</label>
 							<input
 								type="text"
@@ -46,15 +49,15 @@
 							/>
 						</div>
 
-						<div class="form__cell form__cell-check">
-							<input type="checkbox" id="checkP1" checked />
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input type="checkbox" id="checkP1" />
 							<label for="checkP1"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
+						<div class="form__cell" data-formBtn>
+							<button disabled type="submit" class="button button-prym">
 								Отправить
 							</button>
 						</div>

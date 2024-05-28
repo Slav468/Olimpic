@@ -96,6 +96,13 @@
 			}
 		}
 	}
+	& .form__cell-check {
+		@media (max-width: rem(878)) {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+	}
 	&__button {
 		max-width: rem(200);
 		@media (max-width: $w_mob_tbl) {
