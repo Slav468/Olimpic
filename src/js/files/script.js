@@ -215,7 +215,7 @@ function toggleBtnForm() {
 			const currBtn = parentElement.querySelector('[data-formBtn] button');
 			const currCheck = item.querySelector('input');
 			const isChecked = currCheck.checked;
-			toggleBtnInForm(isChecked, currBtn);
+			toggleBtnAttr(isChecked, currBtn);
 		});
 	});
 }
