@@ -33,13 +33,16 @@
 
 				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
 						<div class="popup__title" hidden data-formTitle>
 							Заказать звонок
 						</div>
+						<!-- name -->
 						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
+						<!-- phone -->
 						<div class="form__cell" data-formData>
 							<label>Ваш телефон*</label>
 							<input
@@ -48,14 +51,14 @@
 								placeholder="+375 (__)___-__-__"
 							/>
 						</div>
-
+						<!-- check box -->
 						<div class="form__cell form__cell-check" data-formCheckbox>
-							<input type="checkbox" id="checkP1" />
-							<label for="checkP1"
+							<input type="checkbox" id="checkCall" />
+							<label for="checkCall"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
-
+						<!-- Button -->
 						<div class="form__cell" data-formBtn>
 							<button disabled type="submit" class="button button-prym">
 								Отправить
@@ -111,6 +114,7 @@
 
 				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
 						<div class="popup__title" hidden data-formTitle>
 							Записаться к тренеру
 						</div>
@@ -148,8 +152,8 @@
 						</div>
 						<!-- check box -->
 						<div class="form__cell form__cell-check" data-formCheckbox>
-							<input type="checkbox" id="checkP2" />
-							<label for="checkP2"
+							<input type="checkbox" id="checkCall4" />
+							<label for="checkCall4"
 								>я согласен(а) на
 								<a href="#">обработку персональных данных</a>
 							</label>
@@ -210,6 +214,8 @@
 
 				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
+						<div hidden data-formTitle class="popup__title">Записаться</div>
 						<!-- name -->
 						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
@@ -233,15 +239,15 @@
 						</div>
 						<!-- check box -->
 						<div class="form__cell form__cell-check" data-formCheckbox>
-							<input checked type="checkbox" id="checkP2" />
-							<label for="checkP2"
+							<input hidden type="checkbox" id="checSign" />
+							<label for="checSign"
 								>я согласен(а) на
 								<a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 						<!-- button -->
 						<div class="form__cell" data-formBtn>
-							<button type="submit" class="button button-prym">
+							<button disabled type="submit" class="button button-prym">
 								Записаться
 							</button>
 						</div>
@@ -281,7 +287,8 @@
 
 				<form data-form>
 					<div class="form">
-						<div class="popup__title" hidden data-formTitle>
+						<!-- Hidden Title -->
+						<div hidden data-formTitle class="popup__title">
 							Стать членом клуба Олимпик
 						</div>
 						<div class="form__tx">
@@ -321,13 +328,13 @@
 						</div>
 						<!-- check box -->
 						<div class="form__cell form__cell-check" data-formCheckbox>
-							<input type="checkbox" id="joinClub" />
-							<label for="joinClub"
+							<input hidden type="checkbox" id="checkJoin" />
+							<label for="checkJoin"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 						<!-- button -->
-						<div class="form__cell" data-formBtn="">
+						<div class="form__cell" data-formBtn>
 							<button disabled type="submit" class="button button-prym">
 								Вступить в клуб
 							</button>
@@ -366,15 +373,19 @@
 			<div class="popup__inner">
 				<div class="popup__title">Написать письмо руководителю</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
+						<div hidden data-formTitle class="popup__title">
+							Написать письмо руководителю
+						</div>
 						<!-- name -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label>Ваше имя*</label>
 							<input type="text" />
 						</div>
 						<!-- phone -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label>Ваш телефон*</label>
 							<input
 								type="text"
@@ -383,7 +394,7 @@
 							/>
 						</div>
 						<!-- text area -->
-						<div class="form__cell">
+						<div class="form__cell" data-textArea>
 							<label>Текст сообщения*</label>
 							<textarea
 								rows="5"
@@ -393,16 +404,16 @@
 							></textarea>
 						</div>
 						<!-- check box -->
-						<div class="form__cell form__cell-check">
-							<input type="checkbox" id="checkP3" checked />
-							<label for="checkP3"
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input type="checkbox" id="checkLetter" />
+							<label for="checkLetter"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 						<!-- button -->
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
-								Отправить
+						<div class="form__cell" data-formBtn>
+							<button disabled type="submit" class="button button-prym">
+								Вступить в клуб
 							</button>
 						</div>
 					</div>
@@ -439,20 +450,22 @@
 			<div class="popup__inner">
 				<div class="popup__title">Оставить отзыв</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
+						<div hidden data-formTitle class="popup__title">Оставить отзыв</div>
 						<!-- name -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="name">Ваше имя*</label>
 							<input type="text" name="name" id="name" required />
 						</div>
 						<!-- profession -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="profession">Должность</label>
 							<input type="text" name="profession" id="profession" />
 						</div>
 						<!-- file photo -->
-						<div class="form__cell">
+						<div class="form__cell" data-formFile>
 							<label>Ваша фотография</label>
 							<input type="file" name="photo" id="photo" class="upload" files />
 							<div class="upload__wrapper">
@@ -464,11 +477,11 @@
 							</div>
 						</div>
 						<!-- email -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="email">Ваш e-mail*</label>
 							<input type="email" name="email" id="email" required />
 						</div>
-						<div class="form__cell">
+						<div class="form__cell" data-textArea>
 							<label>Текст сообщения*</label>
 							<textarea
 								rows="5"
@@ -478,7 +491,7 @@
 							></textarea>
 						</div>
 						<!-- File -->
-						<div class="form__cell">
+						<div class="form__cell" data-formFile>
 							<label>Файл</label>
 							<input type="file" name="file" id="file" class="upload" files />
 							<div class="upload__wrapper">
@@ -490,15 +503,15 @@
 							</div>
 						</div>
 						<!-- check box -->
-						<div class="form__cell form__cell-check">
-							<input type="checkbox" id="checkP3" checked />
-							<label for="checkP3"
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input type="checkbox" id="checkReview" />
+							<label for="checkReview"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 						<!-- button -->
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
+						<div class="form__cell" data-formBtn>
+							<button disabled type="submit" class="button button-prym">
 								Отправить
 							</button>
 						</div>
@@ -536,20 +549,24 @@
 			<div class="popup__inner">
 				<div class="popup__title">Отправить резюме</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
+						<div hidden data-formTitle class="popup__title">
+							Отправить резюме
+						</div>
 						<!-- name -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="name">Ваше имя и фамилия*</label>
 							<input type="text" name="name" id="name" required />
 						</div>
 						<!-- Profession -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="profession">Желаемая должность</label>
 							<input type="text" name="profession" id="profession" />
 						</div>
 						<!-- Resume -->
-						<div class="form__cell">
+						<div class="form__cell" data-formFile>
 							<label>Ваше резюме</label>
 							<input type="file" name="photo" id="photo" class="upload" files />
 							<div class="upload__wrapper">
@@ -561,12 +578,12 @@
 							</div>
 						</div>
 						<!-- Email -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="email">Ваш e-mail*</label>
 							<input type="email" name="email" id="email" required />
 						</div>
 						<!-- Phone -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label>Ваш телефон*</label>
 							<input
 								type="text"
@@ -575,7 +592,7 @@
 							/>
 						</div>
 						<!-- Textarea -->
-						<div class="form__cell">
+						<div class="form__cell" data-textArea>
 							<label>Текст сообщения*</label>
 							<textarea
 								rows="5"
@@ -585,15 +602,15 @@
 							></textarea>
 						</div>
 						<!-- Checkbox -->
-						<div class="form__cell form__cell-check">
-							<input type="checkbox" id="checkP3" checked />
-							<label for="checkP3"
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input hidden type="checkbox" id="checkResume" />
+							<label for="checkResume"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 						<!-- button -->
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
+						<div class="form__cell" data-formBtn>
+							<button disabled type="submit" class="button button-prym">
 								Отправить
 							</button>
 						</div>
@@ -631,15 +648,19 @@
 			<div class="popup__inner">
 				<div class="popup__title">Отправить резюме</div>
 
-				<form>
+				<form data-form>
 					<div class="form">
+						<!-- Hidden Title -->
+						<div hidden data-formTitle class="popup__title">
+							Отправить резюме
+						</div>
 						<!-- name -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="name">Ваше имя и фамилия*</label>
 							<input type="text" name="name" id="name" required />
 						</div>
 						<!-- Profession -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="profession">Должность</label>
 							<input
 								type="text"
@@ -650,7 +671,7 @@
 							/>
 						</div>
 						<!-- Resume -->
-						<div class="form__cell">
+						<div class="form__cell" data-formFile>
 							<label>Ваше резюме</label>
 							<input type="file" name="photo" id="photo" class="upload" files />
 							<div class="upload__wrapper">
@@ -662,12 +683,12 @@
 							</div>
 						</div>
 						<!-- Email -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label for="email">Ваш e-mail*</label>
 							<input type="email" name="email" id="email" required />
 						</div>
 						<!-- Phone -->
-						<div class="form__cell">
+						<div class="form__cell" data-formData>
 							<label>Ваш телефон*</label>
 							<input
 								type="text"
@@ -676,25 +697,20 @@
 							/>
 						</div>
 						<!-- Textarea -->
-						<div class="form__cell">
+						<div class="form__cell" data-textArea>
 							<label>Текст сообщения*</label>
-							<textarea
-								rows="5"
-								spellcheck="true"
-								id="textarea"
-								required
-							></textarea>
+							<textarea rows="5" spellcheck="true" id="textarea"></textarea>
 						</div>
 						<!-- Checkbox -->
-						<div class="form__cell form__cell-check">
-							<input type="checkbox" id="checkP3" checked />
-							<label for="checkP3"
+						<div class="form__cell form__cell-check" data-formCheckbox>
+							<input hidden type="checkbox" id="checkCurrentResume" />
+							<label for="checkCurrentResume"
 								>я согласен(а) на <a href="#">обработку персональных данных</a>
 							</label>
 						</div>
 						<!-- button -->
-						<div class="form__cell">
-							<button type="submit" class="button button-prym">
+						<div class="form__cell" data-formBtn>
+							<button disabled type="submit" class="button button-prym">
 								Отправить
 							</button>
 						</div>
@@ -785,6 +801,39 @@
 							<div class="trainer-card__text">14 лет</div>
 						</div>
 					</div>
+				</div>
+			</div>
+		</div>
+		<div class="popup" id="thanks">
+			<svg
+				class="close"
+				width="22"
+				height="22"
+				viewBox="0 0 22 22"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
+				<path
+					d="M5.34766 5.34717L16.6532 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+				<path
+					d="M16.6532 5.34717L5.34766 16.6527"
+					stroke="#929292"
+					stroke-width="2"
+					stroke-miterlimit="10"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+
+			<div class="popup__inner">
+				<div class="popup__title">
+					Форма отправлена! Скоро мы свяжемся с Вами.
 				</div>
 			</div>
 		</div>

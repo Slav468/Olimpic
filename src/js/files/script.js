@@ -79,20 +79,20 @@ $(document).ready(function () {
 		$('.header').addClass('drp');
 	});
 
-	$('.accordion__title').on('click', function (e) {
-		e.preventDefault();
-		var $this = $(this);
+	// $('.accordion__item').on('click', function (e) {
+	// 	e.preventDefault();
+	// 	var $this = $(this);
 
-		if (!$this.hasClass('accordion-active')) {
-			$('.accordion__content').slideUp(400);
-			$('.accordion__title').removeClass('accordion-active');
-			$('.accordion__arrow').removeClass('accordion__rotate');
-		}
+	// 	if (!$this.hasClass('accordion-active')) {
+	// 		$('.accordion__content').slideUp(400);
+	// 		$('.accordion__item').removeClass('accordion-active');
+	// 		$('.accordion__arrow').removeClass('accordion__rotate');
+	// 	}
 
-		$this.toggleClass('accordion-active');
-		$this.next().slideToggle();
-		$('.accordion__arrow', this).toggleClass('accordion__rotate');
-	});
+	// 	$this.toggleClass('accordion-active');
+	// 	$this.next().slideToggle();
+	// 	$('.accordion__arrow', this).toggleClass('accordion__rotate');
+	// });
 
 	$('ul.tabs li').click(function () {
 		var $this = $(this);
@@ -206,7 +206,6 @@ popupUploadButtons.forEach(button => {
 });
 
 // Enable button if form
-
 function toggleBtnForm() {
 	const checkBoxes = document.querySelectorAll('[data-formCheckbox]');
 	checkBoxes.forEach(item => {
@@ -216,16 +215,29 @@ function toggleBtnForm() {
 			const currBtn = parentElement.querySelector('[data-formBtn] button');
 			const currCheck = item.querySelector('input');
 			const isChecked = currCheck.checked;
-			if (isChecked) {
-				currBtn.removeAttribute('disabled');
-			} else {
-				currBtn.setAttribute('disabled', '');
-			}
+			toggleBtnInForm(isChecked, currBtn);
 		});
 	});
 }
+function setBtnState() {
+	const forms = document.querySelectorAll('[data-form]');
+	forms.forEach(form => {
+		const formCheckBox = form.querySelector('[data-formCheckbox] input');
+		const formBtn = form.querySelector('[data-formBtn] button');
+		const isChecked = formCheckBox.checked;
+		toggleBtnAttr(isChecked, formBtn);
+	});
+}
+function toggleBtnAttr(state, btn) {
+	if (state) {
+		btn.removeAttribute('disabled');
+	} else {
+		btn.setAttribute('disabled', '');
+	}
+}
 
 if (document.querySelector('[data-formCheckbox]')) {
+	setBtnState();
 	toggleBtnForm();
 }
 
@@ -272,3 +284,22 @@ if (document.querySelector('[data-formCheckbox]')) {
 // if (document.querySelector('#form-general')) {
 // 	getFormDataVerticalForm('form-general');
 // }
+
+function eventAccord() {
+	const accordingAll = document.querySelectorAll('.accordion');
+	accordingAll.forEach(accordion => {
+		const accordionItems = accordion.children;
+		for (let item of accordionItems) {
+			item.addEventListener('click', e => {
+				const targetChild = e.currentTarget;
+				targetChild.classList.toggle('accordion-active');
+			});
+		}
+	});
+}
+
+function removeAccordActive() {}
+
+if (document.querySelector('.accordion')) {
+	eventAccord();
+}
