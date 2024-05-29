@@ -37,13 +37,13 @@
 		width: calc((100% - 16px * 3) / 4);
 		max-height: rem(535);
 		height: auto;
-		aspect-ratio: 410 / 535;
 		box-sizing: border-box;
 		@media (max-width: rem(1200)) {
 			width: calc((100% - 16px * 2) / 3);
 		}
 		@media (max-width: rem(991)) {
-			min-width: rem(288);
+			min-width: 288px;
+			width: 288px;
 			margin-bottom: rem(5);
 		}
 	}
@@ -77,12 +77,15 @@
 			margin: 0;
 			padding-left: rem(14);
 			padding-top: rem(10);
-			padding-bottom: rem(32);
-			font-family: var(--font-family);
+			height: 5.25rem;
 			font-weight: 600;
 			font-size: var(--font16);
 			line-height: 162%;
 			text-transform: uppercase;
+			overflow: hidden;
+			@media (max-width: rem(991)) {
+				font-size: var(--font13);
+			}
 		}
 
 		& p {
@@ -92,6 +95,9 @@
 			font-size: var(--font14);
 			text-transform: uppercase;
 			color: var(----color-bred);
+			@media (max-width: rem(991)) {
+				font-size: var(--font10);
+			}
 		}
 	}
 
