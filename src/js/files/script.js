@@ -14,45 +14,234 @@ import '../jQuery371.js';
 // window.ResizeObserver = ResizeObserver;
 
 console.log(isMobile, flsModules);
+document.addEventListener('DOMContentLoaded', () => {
+	const EMAIL_PATTERN = new RegExp(/[a-z0-9._%+-]+@[a-z0-9.-]+.[a-z]{2,4}$/);
+	const PHONE_PATTERN = new RegExp(
+		/^\+375[\s|-]?[0-9]{2}[\s|-]?[0-9]{3}[\s|-]?[0-9]{2}[\s|-]?[0-9]{2}$/
+	);
 
-const toggle = document.querySelector('.menu__toggle');
-const header = document.querySelector('.header');
-const body = document.querySelector('body');
-const closeMenu = document.querySelector('.js-close-menu');
-const backMenu = document.querySelector('.js-back-menu');
-const listDrop = document.querySelectorAll('.header__menu ul li.drop');
-const ifoDrop = document.querySelector('.header__info-drp');
+	const toggle = document.querySelector('.menu__toggle');
+	const header = document.querySelector('.header');
+	const body = document.querySelector('body');
+	const closeMenu = document.querySelector('.js-close-menu');
+	const backMenu = document.querySelector('.js-back-menu');
+	const listDrop = document.querySelectorAll('.header__menu ul li.drop');
+	const ifoDrop = document.querySelector('.header__info-drp');
 
-toggle.addEventListener('click', () => {
-	header.classList.add('open');
-	body.classList.add('overfl');
-});
-
-closeMenu.addEventListener('click', () => {
-	header.classList.remove('open');
-	header.classList.remove('drp');
-	listDrop.forEach(drop => {
-		drop.classList.remove('op');
+	toggle.addEventListener('click', () => {
+		header.classList.add('open');
+		body.classList.add('overfl');
 	});
-	body.classList.remove('overfl');
-});
 
-const listDropBtn = document.querySelectorAll('.header__menu ul li .ar');
-
-listDropBtn.forEach(el => {
-	el.addEventListener('click', e => {
-		const target = e.currentTarget;
-		target.parentNode.classList.add('op');
-		header.classList.add('drp');
+	closeMenu.addEventListener('click', () => {
+		header.classList.remove('open');
+		header.classList.remove('drp');
+		listDrop.forEach(drop => {
+			drop.classList.remove('op');
+		});
+		body.classList.remove('overfl');
 	});
-});
 
-backMenu.addEventListener('click', e => {
-	listDrop.forEach(drop => {
-		drop.classList.remove('op');
+	const listDropBtn = document.querySelectorAll('.header__menu ul li .ar');
+
+	listDropBtn.forEach(el => {
+		el.addEventListener('click', e => {
+			const target = e.currentTarget;
+			target.parentNode.classList.add('op');
+			header.classList.add('drp');
+		});
 	});
-	header.classList.remove('drp');
-	ifoDrop.classList.remove('opn');
+
+	backMenu.addEventListener('click', e => {
+		listDrop.forEach(drop => {
+			drop.classList.remove('op');
+		});
+		header.classList.remove('drp');
+		ifoDrop.classList.remove('opn');
+	});
+
+	const dropDown = document.querySelectorAll('.drop__wrap .ar');
+
+	dropDown.forEach(item => {
+		item.addEventListener('click', e => {
+			const target = e.currentTarget;
+			const dropUl = target.parentNode.nextElementSibling;
+
+			if (dropUl.matches('.open')) {
+				dropUl.classList.remove('open');
+			} else {
+				closeDrop();
+				dropUl.classList.add('open');
+			}
+		});
+	});
+
+	function closeDrop() {
+		const openDrop = document.querySelectorAll('.open');
+		openDrop.forEach(item => {
+			item.classList.remove('open');
+		});
+	}
+
+	const popupUploadButtons = document.querySelectorAll('.upload__button');
+
+	popupUploadButtons.forEach(button => {
+		button.addEventListener('click', e => {
+			e.preventDefault();
+
+			const target = e.currentTarget;
+			const inputTarget = target.parentElement.previousElementSibling;
+			inputTarget.click();
+			inputTarget.addEventListener('change', e => {
+				let currentFileName = '';
+				const spanText =
+					e.currentTarget.nextElementSibling.querySelector('span');
+
+				console.log(spanText);
+
+				if (e.currentTarget.files.length > 0) {
+					const fileName = e.currentTarget.files[0].name;
+					currentFileName = fileName.split('.')[0];
+
+					spanText.textContent = '';
+					spanText.textContent = `${currentFileName}`;
+				} else {
+					spanText.textContent = '';
+					currentFileName = 'Файл не выбран';
+					spanText.textContent = `${currentFileName}`;
+				}
+			});
+		});
+	});
+
+	// Enable button if form
+	function toggleBtnForm() {
+		const checkBoxes = document.querySelectorAll('[data-formCheckbox]');
+		checkBoxes.forEach(item => {
+			item.addEventListener('change', e => {
+				const currTarget = e.currentTarget;
+				const parentElement = currTarget.closest('[data-form]');
+				const currBtn = parentElement.querySelector('[data-formBtn] button');
+				const currCheck = item.querySelector('input');
+				const isChecked = currCheck.checked;
+				toggleBtnAttr(isChecked, currBtn);
+			});
+		});
+	}
+	function setBtnState() {
+		const forms = document.querySelectorAll('[data-form]');
+		forms.forEach(form => {
+			const formCheckBox = form.querySelector('[data-formCheckbox] input');
+			const formBtn = form.querySelector('[data-formBtn] button');
+			const isChecked = formCheckBox.checked;
+			toggleBtnAttr(isChecked, formBtn);
+		});
+	}
+	function toggleBtnAttr(state, btn) {
+		if (state) {
+			btn.removeAttribute('disabled');
+		} else {
+			btn.setAttribute('disabled', '');
+		}
+	}
+
+	if (document.querySelector('[data-formCheckbox]')) {
+		setBtnState();
+		toggleBtnForm();
+	}
+
+	// async function sendFormData(data) {
+	// 	console.log('In send');
+	// 	const response = await fetch('../../formData.json', {
+	// 		method: 'POST',
+	// 		body: data,
+	// 	});
+	// 	const result = await response.json();
+	// 	console.log(result);
+	// }
+
+	// function getFormDataVerticalForm(id) {
+	// 	const form = document.getElementById(id);
+	// 	const formsBtn = form.querySelector('[data-formBtn]');
+	// 	const formData = new FormData(form);
+	// 	const formTitle = form.querySelector('[data-formTitle]').textContent;
+	// 	const formItems = form.querySelectorAll('[data-formData]');
+	// 	formData.append('title', formTitle);
+	// 	formItems.forEach(item => {
+	// 		const label = item.querySelector('label').textContent;
+	// 		const value = item.querySelector('input').value;
+	// 		formData.append(label, value);
+	// 	});
+
+	// 	if (form.querySelector('[data-formSelect]')) {
+	// 		const selects = document.querySelectorAll('[data-formSelect]');
+	// 		selects.forEach(item => {
+	// 			const label = item.querySelector('label').textContent;
+	// 			const value = item.querySelector('select').value;
+	// 			const valueOptions = item.querySelectorAll('option')[value].textContent;
+	// 			formData.append(label, valueOptions);
+	// 		});
+	// 	}
+
+	// 	formsBtn.addEventListener('click', e => {
+	// 		e.preventDefault();
+	// 		console.log('to Send');
+	// 		sendFormData(formData);
+	// 	});
+	// }
+
+	// if (document.querySelector('#form-general')) {
+	// 	getFormDataVerticalForm('form-general');
+	// }
+
+	// Accordion toggle
+	function eventAccord() {
+		const accordingAll = document.querySelectorAll('.accordion');
+		accordingAll.forEach(accordion => {
+			const accordionItems = accordion.children;
+			for (let item of accordionItems) {
+				item.addEventListener('click', e => {
+					const targetChild = e.currentTarget;
+					targetChild.classList.toggle('accordion-active');
+				});
+			}
+		});
+	}
+
+	if (document.querySelector('.accordion')) {
+		eventAccord();
+	}
+
+	// Form validate
+	function inputValidate(selector, pattern) {
+		const emailInputs = document.querySelectorAll(selector);
+
+		emailInputs.forEach(input => {
+			input.addEventListener('change', e => {
+				const currentInput = e.currentTarget;
+				const value = currentInput.value;
+				const isValidate = validateAny(value, pattern);
+
+				if (isValidate) {
+					currentInput.parentElement.setAttribute('valid', '');
+					currentInput.parentElement.removeAttribute('inValid', '');
+				} else {
+					currentInput.parentElement.setAttribute('inValid', '');
+					currentInput.parentElement.removeAttribute('valid', '');
+				}
+			});
+		});
+	}
+
+	function validateAny(value, pattern) {
+		const isValidate = pattern.test(value);
+		return isValidate;
+	}
+
+	if (document.querySelector('[data-formData]')) {
+		inputValidate('[data-formData] input[type="email"]', EMAIL_PATTERN);
+		inputValidate('[data-formData] input[type="tel"]', PHONE_PATTERN);
+	}
 });
 
 $(document).ready(function () {
@@ -151,155 +340,3 @@ $(document).ready(function () {
 Fancybox.bind('[data-fancybox]', {
 	// Your custom options
 });
-
-const dropDown = document.querySelectorAll('.drop__wrap .ar');
-
-dropDown.forEach(item => {
-	item.addEventListener('click', e => {
-		const target = e.currentTarget;
-		const dropUl = target.parentNode.nextElementSibling;
-
-		if (dropUl.matches('.open')) {
-			dropUl.classList.remove('open');
-		} else {
-			closeDrop();
-			dropUl.classList.add('open');
-		}
-	});
-});
-
-function closeDrop() {
-	const openDrop = document.querySelectorAll('.open');
-	openDrop.forEach(item => {
-		item.classList.remove('open');
-	});
-}
-
-const popupUploadButtons = document.querySelectorAll('.upload__button');
-
-popupUploadButtons.forEach(button => {
-	button.addEventListener('click', e => {
-		e.preventDefault();
-
-		const target = e.currentTarget;
-		const inputTarget = target.parentElement.previousElementSibling;
-		inputTarget.click();
-		inputTarget.addEventListener('change', e => {
-			let currentFileName = '';
-			const spanText = e.currentTarget.nextElementSibling.querySelector('span');
-
-			console.log(spanText);
-
-			if (e.currentTarget.files.length > 0) {
-				const fileName = e.currentTarget.files[0].name;
-				currentFileName = fileName.split('.')[0];
-
-				spanText.textContent = '';
-				spanText.textContent = `${currentFileName}`;
-			} else {
-				spanText.textContent = '';
-				currentFileName = 'Файл не выбран';
-				spanText.textContent = `${currentFileName}`;
-			}
-		});
-	});
-});
-
-// Enable button if form
-function toggleBtnForm() {
-	const checkBoxes = document.querySelectorAll('[data-formCheckbox]');
-	checkBoxes.forEach(item => {
-		item.addEventListener('change', e => {
-			const currTarget = e.currentTarget;
-			const parentElement = currTarget.closest('[data-form]');
-			const currBtn = parentElement.querySelector('[data-formBtn] button');
-			const currCheck = item.querySelector('input');
-			const isChecked = currCheck.checked;
-			toggleBtnAttr(isChecked, currBtn);
-		});
-	});
-}
-function setBtnState() {
-	const forms = document.querySelectorAll('[data-form]');
-	forms.forEach(form => {
-		const formCheckBox = form.querySelector('[data-formCheckbox] input');
-		const formBtn = form.querySelector('[data-formBtn] button');
-		const isChecked = formCheckBox.checked;
-		toggleBtnAttr(isChecked, formBtn);
-	});
-}
-function toggleBtnAttr(state, btn) {
-	if (state) {
-		btn.removeAttribute('disabled');
-	} else {
-		btn.setAttribute('disabled', '');
-	}
-}
-
-if (document.querySelector('[data-formCheckbox]')) {
-	setBtnState();
-	toggleBtnForm();
-}
-
-// async function sendFormData(data) {
-// 	console.log('In send');
-// 	const response = await fetch('../../formData.json', {
-// 		method: 'POST',
-// 		body: data,
-// 	});
-// 	const result = await response.json();
-// 	console.log(result);
-// }
-
-// function getFormDataVerticalForm(id) {
-// 	const form = document.getElementById(id);
-// 	const formsBtn = form.querySelector('[data-formBtn]');
-// 	const formData = new FormData(form);
-// 	const formTitle = form.querySelector('[data-formTitle]').textContent;
-// 	const formItems = form.querySelectorAll('[data-formData]');
-// 	formData.append('title', formTitle);
-// 	formItems.forEach(item => {
-// 		const label = item.querySelector('label').textContent;
-// 		const value = item.querySelector('input').value;
-// 		formData.append(label, value);
-// 	});
-
-// 	if (form.querySelector('[data-formSelect]')) {
-// 		const selects = document.querySelectorAll('[data-formSelect]');
-// 		selects.forEach(item => {
-// 			const label = item.querySelector('label').textContent;
-// 			const value = item.querySelector('select').value;
-// 			const valueOptions = item.querySelectorAll('option')[value].textContent;
-// 			formData.append(label, valueOptions);
-// 		});
-// 	}
-
-// 	formsBtn.addEventListener('click', e => {
-// 		e.preventDefault();
-// 		console.log('to Send');
-// 		sendFormData(formData);
-// 	});
-// }
-
-// if (document.querySelector('#form-general')) {
-// 	getFormDataVerticalForm('form-general');
-// }
-
-function eventAccord() {
-	const accordingAll = document.querySelectorAll('.accordion');
-	accordingAll.forEach(accordion => {
-		const accordionItems = accordion.children;
-		for (let item of accordionItems) {
-			item.addEventListener('click', e => {
-				const targetChild = e.currentTarget;
-				targetChild.classList.toggle('accordion-active');
-			});
-		}
-	});
-}
-
-function removeAccordActive() {}
-
-if (document.querySelector('.accordion')) {
-	eventAccord();
-}

@@ -51,34 +51,47 @@
 			<img src="@img/content/corporate-img2.jpg" alt="" />
 		</div>
 		<div class="container">
-			<form>
-				<div class="form">
-					<div class="form__title">Записаться на корпоративную программу</div>
-					<div class="form__cell">
+			<form data-form>
+				<div class="form" id="corporate-form">
+					<!-- title -->
+					<div class="form__title" data-formTitle>
+						Записаться на корпоративную программу
+					</div>
+					<!-- name -->
+					<div class="form__cell" data-formData>
 						<label>Название компании*</label>
-						<input type="text" />
+						<input type="text" required />
 					</div>
-					<div class="form__cell">
+					<!-- name -->
+					<div class="form__cell" data-formData>
 						<label>Ф.И.О.</label>
-						<input type="text" />
+						<input type="text" required />
 					</div>
-					<div class="form__cell">
+					<!-- phone -->
+					<div class="form__cell" data-formData>
 						<label>Телефон*</label>
-						<input type="text" class="js-tel" />
+						<input
+							type="tel"
+							class="js-tel"
+							placeholder="+375 (__)___-__-__"
+							required
+						/>
 					</div>
-					<div class="form__cell">
+					<!-- textarea -->
+					<div class="form__cell" data-textArea>
 						<label>Комментарий</label>
 						<textarea></textarea>
 					</div>
-
-					<div class="form__cell">
-						<div class="form__cell form__cell-check">
-							<input type="checkbox" id="check" />
-							<label for="check"
-								>я согласен(а) на <a href="#">обработку персональных данных</a>
-							</label>
-						</div>
-						<button type="submit" class="button button-prym">
+					<!-- check box -->
+					<div class="form__cell form__cell-check" data-formCheckbox>
+						<input type="checkbox" id="corporate-formCheck" />
+						<label for="corporate-formCheck"
+							>я согласен(а) на <a href="#">обработку персональных данных</a>
+						</label>
+					</div>
+					<!-- button -->
+					<div class="form__cell" data-formBtn>
+						<button disabled type="submit" class="button button-prym">
 							Вступить в клуб
 						</button>
 					</div>

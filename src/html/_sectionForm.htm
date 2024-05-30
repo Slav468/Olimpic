@@ -34,19 +34,20 @@
 							<input
 								name="phone"
 								id="phone"
-								type="text"
+								type="tel"
 								class="js-tel"
-								placeholder="+375 (__) ___-__-__"
+								placeholder="+375 33 000 00 00"
 								required
 							/>
 						</div>
 						<div class="section-form__item" data-formData>
 							<label for="email">E-mail<span>*</span></label>
 							<input
-								type="text"
+								type="email"
 								name="email"
 								id="email"
 								placeholder="ivan@mail.ru"
+								pattern="/[a-z0-9._%+-]+@[a-z0-9.-]+.[a-z]{2,4}$/"
 								required
 							/>
 						</div>
