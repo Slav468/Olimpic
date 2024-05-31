@@ -109,5 +109,13 @@
 		max-height: 45px;
 		overflow: hidden;
 		text-overflow: ellipsis;
+		font-size: var(--font16);
+		@media (max-width: rem(1200)) {
+			font-size: var(--font14);
+			line-height: 140%;
+		}
+		@media (max-width: rem(680)) {
+			max-height: 40px;
+		}
 	}
 }

@@ -51,7 +51,8 @@ function initSliders() {
 		document.querySelector('.club-card__slider') ||
 		document.querySelector('.trainer__slider') ||
 		document.querySelector('.directions-slider') ||
-		document.querySelector('.projects__swiper')
+		document.querySelector('.projects__swiper') ||
+		document.querySelector('.previos-slider')
 	) {
 		// Указываем скласс нужного слайдера
 		// Создаем слайдер
@@ -494,6 +495,30 @@ function initSliders() {
 				320: {
 					spaceBetween: 16,
 					slidesPerView: 'auto',
+				},
+			},
+		});
+		const previosSlider = new Swiper('.previous-slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			slidesPerView: 'auto',
+			freeMode: true,
+			spaceBetween: 20,
+			scrollbar: {
+				el: '.previous__scrollbar',
+				hide: false,
+			},
+			breakpoints: {
+				1301: {
+					spaceBetween: 34,
+					slidesPerView: 4,
+				},
+				1201: {
+					spaceBetween: 16,
+					slidesPerView: 3,
+				},
+				991: {
+					spaceBetween: 16,
+					slidesPerView: 3,
 				},
 			},
 		});
