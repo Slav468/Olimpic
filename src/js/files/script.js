@@ -7,12 +7,6 @@ import { flsModules } from './modules.js';
 
 import '../jQuery371.js';
 
-// import 'simplebar/dist/simplebar.css';
-
-// You will need a ResizeObserver polyfill for browsers that don't support it! (iOS Safari, Edge, ...)
-// import ResizeObserver from 'resize-observer-polyfill';
-// window.ResizeObserver = ResizeObserver;
-
 console.log(isMobile, flsModules);
 document.addEventListener('DOMContentLoaded', () => {
 	const EMAIL_PATTERN = new RegExp(/[a-z0-9._%+-]+@[a-z0-9.-]+.[a-z]{2,4}$/);
@@ -267,21 +261,6 @@ $(document).ready(function () {
 		$('.header__info-drp').addClass('opn');
 		$('.header').addClass('drp');
 	});
-
-	// $('.accordion__item').on('click', function (e) {
-	// 	e.preventDefault();
-	// 	var $this = $(this);
-
-	// 	if (!$this.hasClass('accordion-active')) {
-	// 		$('.accordion__content').slideUp(400);
-	// 		$('.accordion__item').removeClass('accordion-active');
-	// 		$('.accordion__arrow').removeClass('accordion__rotate');
-	// 	}
-
-	// 	$this.toggleClass('accordion-active');
-	// 	$this.next().slideToggle();
-	// 	$('.accordion__arrow', this).toggleClass('accordion__rotate');
-	// });
 
 	$('ul.tabs li').click(function () {
 		var $this = $(this);
