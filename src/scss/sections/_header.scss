@@ -256,7 +256,7 @@
 		}
 
 		&-item {
-			max-width: 205px;
+			// max-width: 205px;
 			padding: 10px 10px 10px 32px;
 			position: relative;
 			border: 2px solid $textWhite;
@@ -280,7 +280,7 @@
 			}
 
 			& + .header__info-item {
-				margin-left: 60px;
+				// margin-left: 60px;
 
 				@media (max-width: 1550px) {
 					margin-left: 10px;

@@ -19,6 +19,7 @@
 
 	&__inner {
 		color: var(--text);
+		width: 100%;
 
 		& .button-center.mob {
 			@media (max-width: rem(360)) {

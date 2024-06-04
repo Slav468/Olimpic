@@ -144,6 +144,17 @@ document.addEventListener('DOMContentLoaded', () => {
 		toggleBtnForm();
 	}
 
+	if (document.querySelector('[data-form]')) {
+		const forms = document.querySelectorAll('[data-form]');
+		forms.forEach(form => {
+			const btn = form.querySelector('[data-formBtn] button');
+			btn.addEventListener('click', e => {
+				e.preventDefault();
+				console.log('click');
+			});
+		});
+	}
+
 	// async function sendFormData(data) {
 	// 	console.log('In send');
 	// 	const response = await fetch('../../formData.json', {
