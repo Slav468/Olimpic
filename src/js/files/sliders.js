@@ -507,20 +507,6 @@ function initSliders() {
 				el: '.previous__scrollbar',
 				hide: false,
 			},
-			breakpoints: {
-				1301: {
-					spaceBetween: 34,
-					slidesPerView: 4,
-				},
-				1201: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-				991: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-			},
 		});
 	}
 }
