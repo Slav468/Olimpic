@@ -271,7 +271,7 @@
 			.button {
 				margin-top: 25px !important;
 				display: table;
-				background-color: $textWhite;
+				color: var(--color-text);
 				@media (max-width: rem(360)) {
 					font-weight: 600;
 					font-size: 12px;
@@ -391,7 +391,8 @@
 		.button {
 			max-width: rem(250);
 			align-self: flex-start;
-			background-color: $textWhite;
+			background-color: var(--text);
+			color: var(--color-text);
 			@media (max-width: rem(1440)) {
 				margin-top: rem(15);
 				margin-left: rem(30);

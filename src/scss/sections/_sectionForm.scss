@@ -28,6 +28,10 @@
 			align-items: center;
 			justify-content: center;
 		}
+
+		& p {
+			color: var(--color-text);
+		}
 	}
 	&__main {
 		display: flex;
@@ -98,6 +102,7 @@
 		}
 
 		& label {
+			color: var(--color-text);
 			span {
 				color: $header-li-border;
 			}

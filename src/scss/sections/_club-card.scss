@@ -121,6 +121,8 @@
 		border-radius: rem(8);
 		margin-bottom: rem(5);
 
+		background-color: var(--c-white);
+
 		&-wrap {
 			display: flex;
 			flex-direction: column;
@@ -150,6 +152,7 @@
 		padding-left: rem(10);
 		height: 45px;
 		overflow: hidden;
+		color: var(--color-text);
 		@media (max-width: rem(991)) {
 			height: 40px;
 		}

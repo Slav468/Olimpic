@@ -472,16 +472,16 @@
 			font-size: rem(14);
 			font-weight: 500;
 			line-height: rem(17);
-			color: var(--textLight);
+			// color: var(--textLight);
 		}
 		& p {
-			color: var(--textLight);
+			// color: var(--textLight);
 			@media (max-width: rem(360)) {
 				align-self: flex-start;
 			}
 
 			& span {
-				color: var(--textLight);
+				// color: var(--textLight);
 			}
 		}
 	}

@@ -70,8 +70,8 @@
 
 	&-bord {
 		border: 1px solid $blokBackDark;
-		color: var(--buttonBlock);
-		background-color: var(--blokBack);
+		// color: var(--buttonBlock);
+		background-color: var(--body);
 
 		&:hover {
 			background-color: var(--buttonBlock);
@@ -561,7 +561,7 @@
 		height: 0;
 		overflow: hidden;
 
-		color: var(--text);
+		color: var(--color-text);
 		@media (max-width: $w_mob_tbl) {
 			width: 100%;
 		}
@@ -1068,7 +1068,7 @@
 			justify-content: center;
 			padding: 5px 15px;
 			box-sizing: border-box;
-
+			background-color: var(--color-text);
 			position: relative;
 			font-weight: 500;
 			border: 1px solid var(--menuBorder);
@@ -1560,6 +1560,13 @@ img {
 			display: flex;
 			align-items: center;
 			justify-content: center;
+
+			& svg {
+				fill: var(--text);
+				& path {
+					fill: var(--text);
+				}
+			}
 		}
 
 		&:hover {
