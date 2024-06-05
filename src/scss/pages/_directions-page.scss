@@ -58,6 +58,7 @@
 		}
 		@media (max-width: rem(991)) {
 			width: rem(288);
+			min-width: 288px;
 			margin-bottom: rem(10);
 		}
 		@media (max-width: rem(360)) {

@@ -150,54 +150,59 @@ document.addEventListener('DOMContentLoaded', () => {
 			const btn = form.querySelector('[data-formBtn] button');
 			btn.addEventListener('click', e => {
 				e.preventDefault();
-				console.log('click');
+				const targetForm = e.currentTarget.closest('[data-form]');
+
+				getDataFromFrom(targetForm);
 			});
 		});
 	}
 
-	// async function sendFormData(data) {
-	// 	console.log('In send');
-	// 	const response = await fetch('../../formData.json', {
-	// 		method: 'POST',
-	// 		body: data,
-	// 	});
-	// 	const result = await response.json();
-	// 	console.log(result);
-	// }
+	function getDataFromFrom(node) {
+		const formData = new FormData(node);
+		const simpleData = node.querySelectorAll('[data-formData]');
+		simpleData.forEach(data => {
+			const labelText = data.querySelector('label').textContent;
+			const inputValue = data.querySelector('input').value;
+			formData.append(labelText, inputValue);
+		});
 
-	// function getFormDataVerticalForm(id) {
-	// 	const form = document.getElementById(id);
-	// 	const formsBtn = form.querySelector('[data-formBtn]');
-	// 	const formData = new FormData(form);
-	// 	const formTitle = form.querySelector('[data-formTitle]').textContent;
-	// 	const formItems = form.querySelectorAll('[data-formData]');
-	// 	formData.append('title', formTitle);
-	// 	formItems.forEach(item => {
-	// 		const label = item.querySelector('label').textContent;
-	// 		const value = item.querySelector('input').value;
-	// 		formData.append(label, value);
-	// 	});
+		if (node.querySelector('[data-formSelect]')) {
+			const selects = node.querySelectorAll('[data-formSelect]');
+			selects.forEach(item => {
+				const labelText = item.querySelector('label').textContent;
+				const selectValue = item.querySelector('select').value;
+				const selectOptions = item.querySelectorAll('select option');
 
-	// 	if (form.querySelector('[data-formSelect]')) {
-	// 		const selects = document.querySelectorAll('[data-formSelect]');
-	// 		selects.forEach(item => {
-	// 			const label = item.querySelector('label').textContent;
-	// 			const value = item.querySelector('select').value;
-	// 			const valueOptions = item.querySelectorAll('option')[value].textContent;
-	// 			formData.append(label, valueOptions);
-	// 		});
-	// 	}
+				formData.append(
+					labelText,
+					selectOptions[selectValue].textContent.trim()
+				);
+			});
+		}
 
-	// 	formsBtn.addEventListener('click', e => {
-	// 		e.preventDefault();
-	// 		console.log('to Send');
-	// 		sendFormData(formData);
-	// 	});
-	// }
+		if (node.querySelector('[data-textarea]')) {
+			const textAreas = node.querySelectorAll('[data-textarea]');
+			textAreas.forEach(item => {
+				const labelText = item.querySelector('label').textContent;
+				const textareaValue = item.querySelector('textarea').value;
+				formData.append(labelText, textareaValue);
+			});
+		}
 
-	// if (document.querySelector('#form-general')) {
-	// 	getFormDataVerticalForm('form-general');
-	// }
+		async function postFormData(data) {
+			const response = await fetch('/ajax/form.php', {
+				method: 'POST',
+				body: data,
+			});
+
+			const result = await response.json();
+			console.log(result);
+		}
+
+		postFormData(formData);
+
+		return formData;
+	}
 
 	// Accordion toggle
 	function eventAccord() {
