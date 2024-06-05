@@ -313,6 +313,9 @@
 			@media (max-width: rem(768)) {
 				padding: 0;
 			}
+			@media (max-width: rem(460)) {
+				text-align: center;
+			}
 		}
 
 		&-price {

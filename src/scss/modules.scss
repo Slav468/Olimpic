@@ -69,8 +69,8 @@
 	}
 
 	&-bord {
-		border: 1px solid $blokBackDark;
-		// color: var(--buttonBlock);
+		border: 1px solid var(--blokBack);
+		color: var(--blokBack);
 		background-color: var(--body);
 
 		&:hover {

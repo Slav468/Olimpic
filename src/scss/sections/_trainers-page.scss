@@ -1,5 +1,4 @@
 .trainers-page {
-	color: var(--color-text);
 	width: 100%;
 	gap: rem(30);
 	@media (max-width: 1300px) {
@@ -18,7 +17,6 @@
 		font-weight: 400;
 		font-size: 16px;
 		line-height: 150%;
-		color: #333;
 
 		@media (max-width: rem(450)) {
 			font-weight: 400;

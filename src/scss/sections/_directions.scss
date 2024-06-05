@@ -15,13 +15,12 @@
 	}
 	&__holder {
 		position: relative;
-		& p {
-			padding-bottom: rem(20);
-			font-weight: 500;
-			font-size: var(--font16);
-			line-height: 175%;
-			color: #333;
-		}
+		// & p {
+		// 	padding-bottom: rem(20);
+		// 	font-weight: 500;
+		// 	font-size: var(--font16);
+		// 	line-height: 175%;
+		// }
 
 		@media (max-width: $w_mob_tbl) {
 			.swiper-slide {

@@ -103,7 +103,6 @@
 			font-weight: 600;
 			font-size: 18px;
 			line-height: 133%;
-			color: #333;
 		}
 	}
 
@@ -111,12 +110,11 @@
 		font-weight: 400;
 		font-size: 16px;
 		line-height: 140%;
-		color: #333;
+
 		@media (max-width: rem(450)) {
 			font-weight: 400;
 			font-size: 12px;
 			line-height: 167%;
-			color: #333;
 
 			& > li {
 				padding-left: rem(10);
@@ -213,7 +211,6 @@
 				font-weight: 500;
 				font-size: 12px !important;
 				line-height: 167%;
-				color: #333;
 			}
 		}
 		ul {
@@ -271,13 +268,11 @@
 		font-weight: 600;
 		font-size: 20px !important;
 		line-height: 120%;
-		color: #333;
 
 		@media (max-width: rem(450)) {
 			font-weight: 600;
 			font-size: 16px !important;
 			line-height: 125%;
-			color: #333;
 		}
 	}
 

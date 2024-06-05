@@ -5,6 +5,7 @@
 		p {
 			font-size: var(--font16);
 			font-weight: 400;
+			color: var(--text);
 
 			@media (max-width: rem(1440)) {
 				font-size: var(--font14);

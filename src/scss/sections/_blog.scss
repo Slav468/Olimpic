@@ -1,6 +1,6 @@
 .blog {
 	margin-top: 0;
-	@media (max-width:rem(991)){
+	@media (max-width: rem(991)) {
 		display: flex;
 		flex-direction: column;
 		gap: 20px;
@@ -261,6 +261,7 @@
 
 			&__title {
 				font-size: rem(14);
+				color: var(--text);
 			}
 			&__title:before {
 				width: 10px;
@@ -272,6 +273,7 @@
 			&__item {
 				padding: 17px 30px;
 				border: none;
+				background-color: var(--color-text);
 				&.accordion-active {
 					.accordion__title {
 						&:before {
@@ -298,8 +300,8 @@
 			align-items: center;
 
 			position: relative;
-
 			font-size: var(--font14);
+			color: var(--text);
 
 			& + .blog__menu-item {
 				border-top: 1px solid var(--menuBorder);

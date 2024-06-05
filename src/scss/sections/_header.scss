@@ -133,7 +133,7 @@
 
 		&-holder {
 			display: flex;
-
+			gap: rem(10);
 			@media screen and (min-width: $w_mob_tbl) and (max-width: 1200px) {
 				display: none;
 
@@ -243,7 +243,7 @@
 			&-link {
 				display: block;
 				font-weight: 600;
-				color: var(--text);
+				color: var(--color-text);
 
 				&:hover {
 					//color: var(--c-ye);
@@ -252,6 +252,7 @@
 
 			&-tx {
 				font-size: var(--font13);
+				color: var(--color-text);
 			}
 		}
 
@@ -688,7 +689,7 @@
 					font-size: var(--font14);
 
 					@media (max-width: $w_mob_tbl) {
-						color: var(--text);
+						color: var(--color-text);
 
 						position: relative;
 						z-index: 2;

@@ -28,6 +28,22 @@
 		display: flex;
 		width: 100%;
 		min-height: rem(180);
+		overflow: hidden;
+
+		&-gradient {
+			position: absolute;
+			top: 0;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			display: flex;
+			width: 100%;
+			background: linear-gradient(
+				180deg,
+				rgba(255, 255, 255, 0.2) 0%,
+				rgba(70, 70, 70, 1) 95%
+			);
+		}
 		img {
 			object-fit: cover;
 			max-width: none;
