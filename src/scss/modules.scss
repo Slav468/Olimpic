@@ -69,8 +69,8 @@
 	}
 
 	&-bord {
-		border: 1px solid var(--blokBack);
-		color: var(--blokBack);
+		border: 1px solid var(--buttonBlock);
+		color: var(--buttonBlock);
 		background-color: var(--body);
 
 		&:hover {
@@ -1068,7 +1068,7 @@
 			justify-content: center;
 			padding: 5px 15px;
 			box-sizing: border-box;
-			background-color: var(--color-text);
+			background-color: var(--tabs-back);
 			position: relative;
 			font-weight: 500;
 			border: 1px solid var(--menuBorder);
@@ -1134,7 +1134,8 @@
 		width: 100%;
 
 		&.active {
-			display: block;
+			display: flex;
+			flex-direction: column;
 		}
 	}
 }

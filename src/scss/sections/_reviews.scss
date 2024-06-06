@@ -392,7 +392,6 @@
 		.button {
 			max-width: rem(250);
 			align-self: flex-start;
-			background-color: var(--text);
 
 			@media (max-width: rem(1440)) {
 				margin-top: rem(15);

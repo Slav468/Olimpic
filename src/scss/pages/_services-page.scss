@@ -361,25 +361,23 @@
 	}
 
 	&__all {
-		color: $textWhite;
 		display: flex;
 		flex-direction: column;
 		gap: rem(35);
 
 		@media (max-width: rem(768)) {
-			color: $textWhite;
 		}
 
 		p {
 			text-align: start;
 			font-weight: 400;
-			font-size: 14px;
+			font-size: var(--font14);
 			line-height: 157%;
 
 			@media (max-width: rem(450)) {
 				text-align: justify;
 				font-weight: 400;
-				font-size: 12px;
+				font-size: var(--font12);
 				line-height: 167%;
 			}
 

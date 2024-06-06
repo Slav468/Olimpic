@@ -122,6 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
 			});
 		});
 	}
+
 	function setBtnState() {
 		const forms = document.querySelectorAll('[data-form]');
 		forms.forEach(form => {
@@ -131,6 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
 			toggleBtnAttr(isChecked, formBtn);
 		});
 	}
+
 	function toggleBtnAttr(state, btn) {
 		if (state) {
 			btn.removeAttribute('disabled');
@@ -204,24 +206,6 @@ document.addEventListener('DOMContentLoaded', () => {
 		return formData;
 	}
 
-	// Accordion toggle
-	function eventAccord() {
-		const accordingAll = document.querySelectorAll('.accordion');
-		accordingAll.forEach(accordion => {
-			const accordionItems = accordion.children;
-			for (let item of accordionItems) {
-				item.addEventListener('click', e => {
-					const targetChild = e.currentTarget;
-					targetChild.classList.toggle('accordion-active');
-				});
-			}
-		});
-	}
-
-	if (document.querySelector('.accordion')) {
-		eventAccord();
-	}
-
 	// Form validate
 	function inputValidate(selector, pattern) {
 		const emailInputs = document.querySelectorAll(selector);
@@ -251,6 +235,24 @@ document.addEventListener('DOMContentLoaded', () => {
 	if (document.querySelector('[data-formData]')) {
 		inputValidate('[data-formData] input[type="email"]', EMAIL_PATTERN);
 		inputValidate('[data-formData] input[type="tel"]', PHONE_PATTERN);
+	}
+
+	// Accordion toggle
+	function eventAccord() {
+		const accordingAll = document.querySelectorAll('.accordion');
+		accordingAll.forEach(accordion => {
+			const accordionItems = accordion.children;
+			for (let item of accordionItems) {
+				item.addEventListener('click', e => {
+					const targetChild = e.currentTarget;
+					targetChild.classList.toggle('accordion-active');
+				});
+			}
+		});
+	}
+
+	if (document.querySelector('.accordion')) {
+		eventAccord();
 	}
 });
 

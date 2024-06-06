@@ -508,6 +508,18 @@ function initSliders() {
 				hide: false,
 			},
 		});
+		const productSlider = new Swiper('.product-slider', {
+			modules: [Navigation, Pagination, Scrollbar],
+			slidesPerView: 'auto',
+			spaceBetween: 16,
+			pagination: {
+				el: '.product-slider__pagination',
+			},
+			scrollbar: {
+				el: '.previous__scrollbar',
+				hide: false,
+			},
+		});
 	}
 }
 // Скролл на базе слайдера (по классу swiper_scroll для оболочки слайдера)

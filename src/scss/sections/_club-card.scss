@@ -120,7 +120,7 @@
 		border-radius: rem(8);
 		margin-bottom: rem(5);
 
-		background-color: var(--menuBorder);
+		// background-color: var(--menuBorder);
 
 		&-wrap {
 			display: flex;
@@ -136,8 +136,6 @@
 			padding-bottom: rem(15);
 
 			& a {
-				color: var(--blokBack);
-
 				@media (max-width: rem(600)) {
 					padding: rem(5) rem(32);
 					font-size: rem(12);

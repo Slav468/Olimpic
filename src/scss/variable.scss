@@ -55,23 +55,33 @@ html {
 		--doc-font-size: 14px !important;
 	}
 
-	--body: #464646;
+	// --body: #464646;
+	--body: #ffffff;
 	--headerMenu: #242424;
 	--menu: #ffffff;
-	--menuBorder: #555555;
-	--sectionBack: #393838;
+	// --menuBorder: #555555;
+	--menuBorder: #f2f2f2;
+	// --sectionBack: #393838;
+	--sectionBack: #f9f9f9;
 	--blokBack: #ffffff;
-	--text: #ffffffff;
+	// --blokBack: #427ae2;
+	// --text: #ffffffff;
+	--text: #333333;
 	--textLight: #666666;
 	--text-dark: #464646;
 
+	--tabs-back: #f9f9fa;
+
 	--buttonBlock: #427ae2;
-	--blokBack: #427ae2;
 
 	--cardBorder: #eeeeee;
 
 	--scrollTrack: #3f3f3f;
 	--scrollThumb: #1f1f1f;
+
+	--product-available: #6bbf70;
+	--product-not-available: #ed0006;
+	--product-economy: #ffd02e;
 
 	// colors of project
 

@@ -271,7 +271,7 @@
 				}
 
 				.opn & {
-					transform: rotate(180deg);
+					transform: rotate(180deg) translateY(50%);
 				}
 			}
 
@@ -1197,7 +1197,8 @@
 			}
 
 			.header__info {
-				display: block;
+				display: flex;
+				flex-direction: column;
 				margin-top: 20px;
 
 				&-item {
@@ -1217,6 +1218,23 @@
 				&-tx {
 					color: var(--c-black);
 				}
+			}
+
+			& .header-concept__info-tit {
+				&:after {
+					filter: brightness(0);
+				}
+			}
+
+			& .header-concept__info {
+				@media (max-width: 34.375rem) {
+					display: flex;
+				}
+			}
+
+			& .header-concept__info:last-child {
+				display: flex;
+				flex-direction: column;
 			}
 		}
 	}
