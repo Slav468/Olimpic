@@ -1,5 +1,8 @@
 .club-details {
 	overflow: hidden;
+	@media (max-width: rem(991)) {
+		overflow: visible;
+	}
 	@media (max-width: rem(450)) {
 		padding-bottom: rem(35) !important;
 	}
@@ -32,6 +35,7 @@
 		}
 		@media (max-width: rem(991)) {
 			padding-left: 0;
+			overflow: visible;
 		}
 
 		&-wrapper {
@@ -146,6 +150,15 @@
 		display: flex;
 		flex-direction: column;
 		overflow: hidden;
+		@media (max-width: rem(991)) {
+			overflow: visible;
+			width: 100vw;
+			margin-left: -27px;
+		}
+
+		@media (max-width: rem(598)) {
+			margin-left: -14px;
+		}
 	}
 
 	&__tab {
@@ -194,9 +207,14 @@
 		display: flex;
 		flex-direction: column;
 		gap: 30px;
-		padding-left: rem(33);
+		padding-left: rem(32);
+		padding-right: rem(32);
+
+		@media (max-width: rem(598)) {
+			padding-left: rem(16);
+			padding-right: rem(16);
+		}
 		@media (max-width: rem(360)) {
-			padding-left: rem(0);
 			gap: 20px;
 		}
 	}
