@@ -515,10 +515,6 @@ function initSliders() {
 			pagination: {
 				el: '.product-slider__pagination',
 			},
-			scrollbar: {
-				el: '.previous__scrollbar',
-				hide: false,
-			},
 		});
 	}
 }

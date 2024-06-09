@@ -675,6 +675,7 @@
 				&.drop {
 					display: flex;
 					align-items: center;
+					cursor: pointer;
 
 					@media (max-width: $w_mob_tbl) {
 						justify-content: space-between;
