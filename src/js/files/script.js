@@ -314,8 +314,7 @@ $(document).ready(function () {
 			$('.dialogs').animate({ opacity: 1 }, 200, function () {
 				categoryForm.addClass('active');
 			});
-			$('body').css({ 'overflow-y': 'hidden' });
-			return false;
+			$('body').addClass('overfl');
 		}
 	);
 
@@ -327,8 +326,15 @@ $(document).ready(function () {
 			$('.dialogs .popup').hide();
 			$('.dialogs .thanks-popup').hide();
 		});
-		$('body').css({ 'overflow-y': 'auto' });
+
+		if ($('header').hasClass('open')) {
+			console.log('if');
+		} else {
+			console.log('else');
+			$('body').removeClass('overfl');
+		}
 	});
+
 	$(document).keyup(function (e) {
 		if (e.keyCode === 27) $('.dialogs, .popup.active, .close, #close').click(); // esc
 	});

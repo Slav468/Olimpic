@@ -1295,7 +1295,7 @@ img {
 		display: flex;
 		flex-direction: column;
 		height: 100%;
-		transition: 0.3s;
+		transition: height 0.3s;
 
 		&__text {
 			margin: 15px 0;
