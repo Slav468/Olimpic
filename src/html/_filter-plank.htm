@@ -1,0 +1,51 @@
+<div class="filter">
+	<div class="filter__plank">
+		<div class="filter__drop filter-drop">
+			<div class="filter-drop__text">Фильтры</div>
+			<svg
+				width="8"
+				height="14"
+				viewBox="0 0 8 14"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
+				<path
+					d="M1 13L7 7L1 1"
+					stroke="#333333"
+					stroke-width="1"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+		</div>
+		<div class="filter__buttons filter-buttons">
+			<div class="filter-buttons__text">Сортировать по:</div>
+			<button type="button" class="filter-buttons__button">цене</button>
+			<button type="button" class="filter-buttons__button filtered">
+				популярности
+			</button>
+			<button type="button" class="filter-buttons__button">скидке</button>
+		</div>
+	</div>
+
+	<div class="filter__content filter-hidden">
+		<div class="filter-hidden__wrapper">
+			<div class="filter-hidden__item">
+				<div class="filter-hidden__title">Цена, <span>BYN</span></div>
+				<div class="filter-hidden__content">
+					<div class="filter-hidden__inputs filter-inputs">
+						<div class="filter-inputs__item">
+							<label for="minCost">от</label>
+							<input type="text" class="filter-inputs__input" id="minCost" />
+						</div>
+						<div class="filter-inputs__item">
+							<label for="maxCost">до</label>
+							<input type="text" class="filter-inputs__input" id="maxCost" />
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="filter-hidden__item"></div>
+		</div>
+	</div>
+</div>
