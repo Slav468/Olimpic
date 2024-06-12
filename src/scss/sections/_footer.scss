@@ -57,6 +57,8 @@
 
 		&-right {
 			position: relative;
+			flex: 0 0 20%;
+			min-width: fit-content;
 
 			@media (max-width: $w_mob_tbl) {
 				width: 36%;

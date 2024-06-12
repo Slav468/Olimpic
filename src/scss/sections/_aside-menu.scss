@@ -26,6 +26,14 @@
 		&.active {
 			& .menu__wrap {
 				background: var(--color-btn);
+
+				& .menu__tt {
+					& svg {
+						& path {
+							stroke: var(--c-white);
+						}
+					}
+				}
 			}
 
 			& .menu__link {
@@ -38,9 +46,9 @@
 		display: flex;
 		width: 100%;
 		padding: 15px 20px;
-
 		color: var(--text);
 		font-size: var(--font14);
+		transition: none;
 
 		&.active {
 			color: var(--color-white);

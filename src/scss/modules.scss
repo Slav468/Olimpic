@@ -1190,6 +1190,39 @@ img {
 	}
 }
 
+.checkbox {
+	position: absolute;
+	appearance: none;
+
+	&-icon {
+		opacity: 0;
+		transition: 0.3s;
+	}
+
+	&-view {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border: 1px solid var(--cardBorder);
+		border-radius: 2px;
+		width: 22px;
+		height: 22px;
+		box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+		background: var(--body);
+		transition: 0.3s;
+		& svg {
+			padding: 2px;
+		}
+	}
+
+	&:checked + .checkbox-view {
+		background-color: var(--product-available);
+		& .checkbox-icon {
+			opacity: 1;
+		}
+	}
+}
+
 .checked {
 	font-weight: 700;
 	font-size: 14px;
@@ -1233,6 +1266,7 @@ img {
 		display: none;
 	}
 }
+
 [class*='_mobileView'] {
 	display: none;
 
@@ -1265,6 +1299,7 @@ img {
 		}
 	}
 }
+
 .scroll-vertical {
 	&::-webkit-scrollbar {
 		display: block;
@@ -1278,6 +1313,7 @@ img {
 		background-color: var(--scrollThumb);
 	}
 }
+
 .scroll-container::-webkit-scrollbar {
 	display: block;
 	height: 2px;

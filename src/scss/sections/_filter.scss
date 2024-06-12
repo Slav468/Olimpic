@@ -2,14 +2,28 @@
 	display: flex;
 	flex-direction: column;
 	width: 100%;
+	position: relative;
+
+	&__wrapper {
+		padding: rem(17) rem(20);
+		border: 1px solid var(--cardBorder);
+		border-radius: var(--radius8);
+		display: flex;
+		flex-direction: column;
+
+		position: static;
+	}
+
 	&__plank {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
 		width: 100%;
-		padding: rem(17) rem(20);
-		border: 1px solid var(--cardBorder);
-		border-radius: var(--radius8);
+	}
+
+	&__content {
+		height: 0;
+		overflow: hidden;
 	}
 }
 
@@ -45,5 +59,116 @@
 		font-weight: 400;
 		font-size: var(--font12);
 		color: var(--color-bred);
+		&:hover {
+			color: var(--filtered);
+		}
+	}
+}
+
+.filter-hidden {
+	transition: 0.3s;
+	&__wrapper {
+		display: flex;
+		flex-direction: column;
+		gap: rem(35);
+	}
+
+	&__item {
+		display: flex;
+		flex-direction: column;
+		gap: rem(20);
+	}
+
+	&__title {
+		font-weight: 600;
+		font-size: var(--font16);
+		color: var(--text);
+	}
+
+	&__content {
+		display: flex;
+		gap: rem(40);
+	}
+
+	&__inputs {
+		display: flex;
+		gap: rem(15);
+	}
+
+	&__checkbox {
+		display: flex;
+		align-items: center;
+		gap: rem(25);
+	}
+
+	&.open {
+		transition: 0.3s;
+		padding-top: rem(20);
+	}
+}
+
+.filter-inputs {
+	&__item {
+		display: flex;
+		align-items: center;
+		gap: rem(10);
+
+		& label {
+			font-weight: 400;
+			font-size: var(--font14);
+			color: var(--text);
+		}
+
+		& input[type='number']::-webkit-outer-spin-button,
+		input[type='number']::-webkit-inner-spin-button {
+			display: none;
+		}
+	}
+
+	&__input {
+		border-bottom: 2px solid var(--text);
+		padding: rem(5);
+		max-width: rem(100);
+		font-weight: 400;
+		font-size: var(--font14);
+		color: var(--text);
+		&:focus {
+			outline: none;
+			&:invalid {
+				border-bottom: 2px solid var(--color-btn);
+			}
+			&:valid {
+				border-bottom: 2px solid var(--product-available);
+			}
+		}
+	}
+}
+
+.filter-checkbox {
+	&__item {
+	}
+
+	&__label {
+		display: flex;
+		align-items: center;
+		gap: rem(10);
+
+		font-weight: 400;
+		font-size: var(--font12);
+		color: var(--text);
+
+		cursor: pointer;
+	}
+}
+
+.filter-content {
+	&__list {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(115px, 115px));
+		row-gap: rem(10);
+		column-gap: rem(40);
+	}
+
+	&__item {
 	}
 }

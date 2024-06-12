@@ -254,6 +254,23 @@ document.addEventListener('DOMContentLoaded', () => {
 	if (document.querySelector('.accordion')) {
 		eventAccord();
 	}
+
+	// Filter open
+
+	function openFilter() {
+		const filter = document.querySelector('.filter');
+
+		const filterButton = filter.querySelector('.filter-drop');
+		const filterHidden = filter.querySelector('.filter-hidden');
+
+		filterButton.addEventListener('click', e => {
+			filterHidden.classList.toggle('open');
+		});
+	}
+	if (document.querySelector('.filter')) {
+		console.log('yap');
+		openFilter();
+	}
 });
 
 $(document).ready(function () {
