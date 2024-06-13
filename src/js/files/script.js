@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		const filterHidden = filter.querySelector('.filter-hidden');
 
 		filterButton.addEventListener('click', e => {
-			filterHidden.classList.toggle('open');
+			filter.classList.toggle('open');
 		});
 	}
 	if (document.querySelector('.filter')) {

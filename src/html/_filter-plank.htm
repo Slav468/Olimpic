@@ -19,18 +19,33 @@
 					/>
 				</svg>
 			</div>
-			<div class="filter__buttons filter-buttons">
-				<div class="filter-buttons__text">Сортировать по:</div>
-				<button type="button" class="filter-buttons__button">цене</button>
-				<button type="button" class="filter-buttons__button filtered">
+			<div class="filter__sort filter-sort">
+				<div class="filter-sort__text">Сортировать по:</div>
+				<button type="button" class="filter-sort__button">цене</button>
+				<button type="button" class="filter-sort__button filtered">
 					популярности
 				</button>
-				<button type="button" class="filter-buttons__button">скидке</button>
+				<button type="button" class="filter-sort__button">скидке</button>
 			</div>
 		</div>
 
-		<div class="filter__content filter-hidden">
+		<div class="filter__content filter-hidden scroll-vertical">
+			<div class="filter-hidden__buttons filter-buttons">
+				<button
+					class="filter-buttons__button filter-buttons__button_view"
+					type="button"
+				>
+					Показать <span></span>
+				</button>
+				<button
+					class="filter-buttons__button filter-buttons__button_reset"
+					type="button"
+				>
+					Сбросить
+				</button>
+			</div>
 			<div class="filter-hidden__wrapper">
+				<!-- Price -->
 				<div class="filter-hidden__item">
 					<div class="filter-hidden__title">Цена, <span>BYN</span></div>
 					<div class="filter-hidden__content">
@@ -54,6 +69,12 @@
 								/>
 							</div>
 						</div>
+					</div>
+				</div>
+				<!-- Order -->
+				<div class="filter-hidden__item">
+					<div class="filter-hidden__title">Статус</div>
+					<div class="filter-hidden__content">
 						<div class="filter-hidden__checkbox filter-checkbox">
 							<div class="filter-checkbox__item">
 								<label for="checkbox-available" class="filter-checkbox__label">
@@ -101,6 +122,109 @@
 						</div>
 					</div>
 				</div>
+				<!-- Order -->
+				<div class="filter-hidden__item">
+					<div class="filter-hidden__title">Статус</div>
+					<div class="filter-hidden__content">
+						<div class="filter-hidden__checkbox filter-checkbox">
+							<div class="filter-checkbox__item">
+								<label for="checkbox-available" class="filter-checkbox__label">
+									<input
+										type="checkbox"
+										id="checkbox-available"
+										class="checkbox"
+									/>
+									<span class="checkbox-view">
+										<svg
+											class="checkbox-icon"
+											xmlns="http://www.w3.org/2000/svg"
+											width="18"
+											viewBox="0 0 511.985 511.985"
+										>
+											<path
+												fill="#fff"
+												d="M500.088 83.681c-15.841-15.862-41.564-15.852-57.426 0L184.205 342.148 69.332 227.276c-15.862-15.862-41.574-15.862-57.436 0-15.862 15.862-15.862 41.574 0 57.436l143.585 143.585c7.926 7.926 18.319 11.899 28.713 11.899 10.394 0 20.797-3.963 28.723-11.899l287.171-287.181c15.862-15.851 15.862-41.574 0-57.435z"
+											/>
+										</svg>
+									</span>
+									В наличии
+								</label>
+							</div>
+
+							<div class="filter-checkbox__item">
+								<label for="checkbox-order" class="filter-checkbox__label">
+									<input type="checkbox" id="checkbox-order" class="checkbox" />
+									<span class="checkbox-view">
+										<svg
+											class="checkbox-icon"
+											xmlns="http://www.w3.org/2000/svg"
+											width="18"
+											viewBox="0 0 511.985 511.985"
+										>
+											<path
+												fill="#fff"
+												d="M500.088 83.681c-15.841-15.862-41.564-15.852-57.426 0L184.205 342.148 69.332 227.276c-15.862-15.862-41.574-15.862-57.436 0-15.862 15.862-15.862 41.574 0 57.436l143.585 143.585c7.926 7.926 18.319 11.899 28.713 11.899 10.394 0 20.797-3.963 28.723-11.899l287.171-287.181c15.862-15.851 15.862-41.574 0-57.435z"
+											/>
+										</svg>
+									</span>
+									Под заказ
+								</label>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- Order -->
+				<div class="filter-hidden__item">
+					<div class="filter-hidden__title">Статус</div>
+					<div class="filter-hidden__content">
+						<div class="filter-hidden__checkbox filter-checkbox">
+							<div class="filter-checkbox__item">
+								<label for="checkbox-available" class="filter-checkbox__label">
+									<input
+										type="checkbox"
+										id="checkbox-available"
+										class="checkbox"
+									/>
+									<span class="checkbox-view">
+										<svg
+											class="checkbox-icon"
+											xmlns="http://www.w3.org/2000/svg"
+											width="18"
+											viewBox="0 0 511.985 511.985"
+										>
+											<path
+												fill="#fff"
+												d="M500.088 83.681c-15.841-15.862-41.564-15.852-57.426 0L184.205 342.148 69.332 227.276c-15.862-15.862-41.574-15.862-57.436 0-15.862 15.862-15.862 41.574 0 57.436l143.585 143.585c7.926 7.926 18.319 11.899 28.713 11.899 10.394 0 20.797-3.963 28.723-11.899l287.171-287.181c15.862-15.851 15.862-41.574 0-57.435z"
+											/>
+										</svg>
+									</span>
+									В наличии
+								</label>
+							</div>
+
+							<div class="filter-checkbox__item">
+								<label for="checkbox-order" class="filter-checkbox__label">
+									<input type="checkbox" id="checkbox-order" class="checkbox" />
+									<span class="checkbox-view">
+										<svg
+											class="checkbox-icon"
+											xmlns="http://www.w3.org/2000/svg"
+											width="18"
+											viewBox="0 0 511.985 511.985"
+										>
+											<path
+												fill="#fff"
+												d="M500.088 83.681c-15.841-15.862-41.564-15.852-57.426 0L184.205 342.148 69.332 227.276c-15.862-15.862-41.574-15.862-57.436 0-15.862 15.862-15.862 41.574 0 57.436l143.585 143.585c7.926 7.926 18.319 11.899 28.713 11.899 10.394 0 20.797-3.963 28.723-11.899l287.171-287.181c15.862-15.851 15.862-41.574 0-57.435z"
+											/>
+										</svg>
+									</span>
+									Под заказ
+								</label>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!--manufacturer -->
 				<div class="filter-hidden__item">
 					<div class="filter-hidden__title">Производители</div>
 					<div class="filter-hidden__content filter-content__list">
