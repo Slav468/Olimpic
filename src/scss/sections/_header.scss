@@ -631,7 +631,7 @@
 				padding: 0;
 				margin-bottom: 0;
 				margin-right: 57px;
-
+				cursor: pointer;
 				position: relative;
 
 				&.mob {
@@ -675,7 +675,6 @@
 				&.drop {
 					display: flex;
 					align-items: center;
-					cursor: pointer;
 
 					@media (max-width: $w_mob_tbl) {
 						justify-content: space-between;

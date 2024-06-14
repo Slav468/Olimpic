@@ -118,9 +118,6 @@
 		font-size: vaR(--font24);
 		font-weight: 500;
 
-		& + .button {
-			margin-top: 30px;
-		}
 		@media (max-width: rem(1300)) {
 			font-size: rem(22);
 		}
@@ -137,7 +134,7 @@
 		gap: rem(20);
 
 		@media (max-width: $w_mob_tbl) {
-			display: block;
+			display: flex;
 		}
 
 		.button {
