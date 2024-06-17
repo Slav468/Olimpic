@@ -114,6 +114,7 @@
 
 	&__inputs {
 		display: flex;
+		width: 50%;
 		gap: rem(15);
 	}
 
@@ -225,4 +226,8 @@
 			}
 		}
 	}
+}
+
+#slider {
+	width: 100%;
 }

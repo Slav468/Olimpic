@@ -3,9 +3,16 @@ import { isMobile } from './functions.js';
 // Подключение списка активных модулей
 import { Fancybox } from '@fancyapps/ui';
 import '@fancyapps/ui/dist/fancybox/fancybox.css';
+
 import { flsModules } from './modules.js';
 
 import '../jQuery371.js';
+import '../jQueryUI.js';
+import '../jQueryUITouch.js';
+import '../wNumb.js';
+
+import * as noUiSlider from 'nouislider';
+import 'nouislider/dist/nouislider.css';
 
 console.log(isMobile, flsModules);
 document.addEventListener('DOMContentLoaded', () => {
@@ -355,7 +362,30 @@ $(document).ready(function () {
 	$(document).keyup(function (e) {
 		if (e.keyCode === 27) $('.dialogs, .popup.active, .close, #close').click(); // esc
 	});
+
+	// Range Input
 });
+
+if (document.getElementById('slider')) {
+	var slider = document.getElementById('slider');
+
+	noUiSlider.create(slider, {
+		start: [0, 90],
+		step: 30,
+		range: {
+			min: 0,
+			max: 210,
+		},
+		pips: {
+			mode: 'steps',
+			density: 3,
+			format: wNumb({
+				decimals: 2,
+				prefix: '€',
+			}),
+		},
+	});
+}
 
 Fancybox.bind('[data-fancybox]', {
 	// Your custom options
