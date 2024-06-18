@@ -52,7 +52,8 @@ function initSliders() {
 		document.querySelector('.trainer__slider') ||
 		document.querySelector('.directions-slider') ||
 		document.querySelector('.projects__swiper') ||
-		document.querySelector('.previos-slider')
+		document.querySelector('.previos-slider') ||
+		document.querySelector('.characteristic-slider')
 	) {
 		// Указываем скласс нужного слайдера
 		// Создаем слайдер
@@ -514,6 +515,43 @@ function initSliders() {
 			spaceBetween: 16,
 			pagination: {
 				el: '.product-slider__pagination',
+			},
+		});
+		const characteristicSlider = new Swiper('.characteristic-slider-thumb', {
+			loop: true,
+			spaceBetween: 10,
+			slidesPerView: 4,
+			freeMode: true,
+			watchSlidesProgress: true,
+		});
+		const characteristicSliderThumb = new Swiper('.characteristic-slider', {
+			loop: true,
+			spaceBetween: 10,
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+			thumbs: {
+				swiper: characteristicSlider,
+			},
+		});
+
+		const swiper = new Swiper('.mySwiper', {
+			loop: true,
+			spaceBetween: 10,
+			slidesPerView: 4,
+			freeMode: true,
+			watchSlidesProgress: true,
+		});
+		const swiper2 = new Swiper('.mySwiper2', {
+			loop: true,
+			spaceBetween: 10,
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+			thumbs: {
+				swiper: swiper,
 			},
 		});
 	}

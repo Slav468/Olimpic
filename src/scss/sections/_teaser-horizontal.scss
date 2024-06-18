@@ -1,0 +1,44 @@
+.teaser {
+	border: 1px solid #f2f2f2;
+	border-radius: 8px;
+
+	&__inner {
+		width: 100%;
+	}
+
+	&__row {
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+		overflow: auto;
+	}
+
+	&__cell {
+		width: percent(285, 1920);
+		min-width: 225px;
+		padding: rem(40) 0;
+	}
+
+	&__item {
+		display: flex;
+		gap: rem(15);
+	}
+
+	&__ic {
+		display: flex;
+		align-items: center;
+		min-width: 35px;
+		min-height: 35px;
+		& img {
+			display: block;
+			width: 100%;
+		}
+	}
+
+	&__tx {
+		font-weight: 400;
+		font-size: var(--font12);
+		line-height: 167%;
+		color: var(--textLight);
+	}
+}

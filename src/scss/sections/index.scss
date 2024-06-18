@@ -11,7 +11,7 @@
 @import '_directions';
 @import '_program';
 @import '_management';
-@import '_blog'; // block in management
+@import '_blog';
 @import '_certificates';
 @import '_partners';
 @import '_reviews';
@@ -41,6 +41,7 @@
 
 // Olympic 2
 @import '_adv-current';
+@import '_teaser-horizontal';
 
 // Concept
 @import '_header-concept';
@@ -52,6 +53,7 @@
 // Catalog
 @import '_catalog-block.scss';
 @import '_catalog-page.scss';
+@import '_catalog-details.scss';
 @import '_popular-block.scss';
 @import '_previous-slider.scss';
 @import '_products-card.scss';

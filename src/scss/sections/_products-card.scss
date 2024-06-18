@@ -179,6 +179,15 @@
 		line-height: 150%;
 		color: var(--text);
 	}
+	&__reviews {
+		border-bottom: 1px dotted var(--buttonBlock);
+		&-link {
+			color: var(--buttonBlock);
+			&:hover {
+				color: var(--color-bul);
+			}
+		}
+	}
 }
 
 .star {
@@ -498,23 +507,29 @@
 }
 
 .bar-right {
+	display: flex;
+
 	&__item {
 		height: 38px;
 		width: 38px;
 		border-radius: var(--radius3);
 		background: rgba(255, 255, 255, 0.9);
-		cursor: pointer;
-
 		display: flex;
 		align-items: center;
 		justify-content: center;
-
+		cursor: pointer;
 		&:hover {
 			& svg {
 				& path {
-					fill: var(--c-black);
+					fill: var(--buttonBlock);
 				}
 			}
 		}
+	}
+	&__text {
+		font-weight: 400;
+		font-size: var(--font14);
+		line-height: 129%;
+		color: var(--product-bar-text);
 	}
 }
