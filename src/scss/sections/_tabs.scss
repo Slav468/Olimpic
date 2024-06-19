@@ -1,0 +1,151 @@
+.tab {
+	&__wrapper {
+		display: flex;
+		flex-direction: column;
+		gap: rem(30);
+		width: 100%;
+	}
+
+	&__list {
+		display: flex;
+		width: 100%;
+		overflow: auto;
+	}
+}
+
+.tab-list {
+	&__item {
+		position: relative;
+		margin: 0;
+		width: 160px;
+		height: 60px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		padding: 5px 15px;
+		background-color: var(--tabs-back);
+		border: 1px solid var(--menuBorder);
+		cursor: pointer;
+		font-weight: 500;
+		color: var(--textLight);
+		font-size: var(--font14);
+		&.active {
+			color: var(--text);
+			background: var(--body);
+			border-bottom: none;
+			&::before {
+				content: ' ';
+				width: 100%;
+				height: 3px;
+				display: block;
+				position: absolute;
+				top: -1px;
+				left: 0;
+				z-index: 3;
+				background: var(--buttonBlock);
+			}
+		}
+	}
+}
+
+.tab-content {
+	&__list {
+		display: flex;
+		width: 100%;
+	}
+
+	&__item {
+		display: none;
+		&.active {
+			display: flex;
+		}
+	}
+
+	&__wrapper {
+		width: 100%;
+	}
+
+	&__text {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		& p:first-child {
+			padding-bottom: 1.875rem;
+		}
+
+		& p:last-child {
+			padding-top: 2.5rem;
+		}
+	}
+
+	&__mobile-video {
+	}
+
+	&__video {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 100%;
+	}
+
+	&__video-list {
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-wrap: wrap;
+		gap: 1.875rem;
+	}
+
+	&__video-item {
+		display: flex;
+		aspect-ratio: 495 / 297;
+	}
+
+	&__file {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		padding: 2.1875rem;
+	}
+
+	&__file-wrapper {
+		display: flex;
+		align-items: center;
+		gap: 1.25rem;
+		& a {
+			display: flex;
+			align-items: center;
+			gap: 1.25rem;
+			cursor: pointer;
+			color: var(--text);
+		}
+	}
+
+	&__file-img {
+	}
+
+	&__file-details {
+	}
+
+	&__file-item {
+	}
+}
+
+// .accordion {
+// 	// .accordion__item
+
+// 	&__item {
+// 	}
+
+// 	// .accordion__title
+
+// 	&__title {
+// 	}
+
+// 	// .accordion__content
+
+// 	&__content {
+// 	}
+// }

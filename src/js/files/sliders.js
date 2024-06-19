@@ -52,7 +52,9 @@ function initSliders() {
 		document.querySelector('.trainer__slider') ||
 		document.querySelector('.directions-slider') ||
 		document.querySelector('.projects__swiper') ||
-		document.querySelector('.previos-slider') ||
+		document.querySelector('.previous-slider') ||
+		document.querySelector('.product-slider') ||
+		document.querySelector('.accompany-slider') ||
 		document.querySelector('.characteristic-slider')
 	) {
 		// Указываем скласс нужного слайдера
@@ -499,13 +501,23 @@ function initSliders() {
 				},
 			},
 		});
-		const previosSlider = new Swiper('.previous-slider', {
+		const previousSlider = new Swiper('.previous-slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			slidesPerView: 'auto',
 			freeMode: true,
 			spaceBetween: 20,
 			scrollbar: {
 				el: '.previous__scrollbar',
+				hide: false,
+			},
+		});
+		const accompanySlider = new Swiper('.accompany-slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			slidesPerView: 'auto',
+			freeMode: true,
+			spaceBetween: 16,
+			scrollbar: {
+				el: '.accompany__scrollbar',
 				hide: false,
 			},
 		});

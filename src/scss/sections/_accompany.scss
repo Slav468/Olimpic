@@ -1,0 +1,17 @@
+.accompany {
+	&__container {
+	}
+
+	&__inner {
+	}
+
+	&__holder {
+	}
+
+	&-slider {
+	}
+	&-slide {
+		min-width: 288px;
+		max-width: calc((100% - 16px * 4) / 5);
+	}
+}

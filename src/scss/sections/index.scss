@@ -51,16 +51,18 @@
 @import '_sectionForm.scss';
 
 // Catalog
-@import '_catalog-block.scss';
-@import '_catalog-page.scss';
-@import '_catalog-details.scss';
-@import '_popular-block.scss';
-@import '_previous-slider.scss';
-@import '_products-card.scss';
+@import '_catalog-block';
+@import '_catalog-page';
+@import '_catalog-details';
+@import '_popular-block';
+@import '_previous-slider';
+@import '_products-card';
+@import '_accompany';
 
 // General Scss
 @import '_mobile-menu';
 @import '_button-link';
 @import '_aside-menu';
 @import '_filter';
+@import '_tabs';
 @import '_pagination';

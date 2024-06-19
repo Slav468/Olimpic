@@ -252,7 +252,15 @@ document.addEventListener('DOMContentLoaded', () => {
 			for (let item of accordionItems) {
 				item.addEventListener('click', e => {
 					const targetChild = e.currentTarget;
-					targetChild.classList.toggle('accordion-active');
+
+					if (targetChild.matches('.accordion-active')) {
+						targetChild.classList.toggle('accordion-active');
+					} else {
+						for (let item of accordionItems) {
+							item.classList.remove('accordion-active');
+						}
+						targetChild.classList.toggle('accordion-active');
+					}
 				});
 			}
 		});
@@ -277,6 +285,46 @@ document.addEventListener('DOMContentLoaded', () => {
 	if (document.querySelector('.filter')) {
 		console.log('yap');
 		openFilter();
+	}
+
+	// Tabs
+	function eventTabs() {
+		const tabs = document.querySelector('.tab');
+		const tabsList = tabs.querySelector('.tab-list');
+		const tabContent = tabs.querySelector('.tab-content');
+
+		tabsList.addEventListener('click', e => {
+			const target = e.target;
+			if (target.matches('.tab-list__item')) {
+				const attribute = target.getAttribute('data-tab');
+				removeActive(tabsList);
+				removeActive(tabContent);
+				setActiveTab(target);
+				setActiveTabContent(tabContent, attribute);
+			} else {
+				return;
+			}
+		});
+	}
+
+	function removeActive(parent) {
+		const children = parent.children;
+		for (let item of children) {
+			item.classList.remove('active');
+		}
+	}
+
+	function setActiveTab(element) {
+		element.classList.add('active');
+	}
+
+	function setActiveTabContent(parent, attribute) {
+		const tabContentItem = parent.querySelector(`[data-tab="${attribute}"]`);
+		tabContentItem.classList.add('active');
+	}
+
+	if (document.querySelector('.tab')) {
+		eventTabs();
 	}
 });
 
