@@ -11,9 +11,11 @@ import Swiper from 'swiper';
 import {
 	Autoplay,
 	FreeMode,
+	Mousewheel,
 	Navigation,
 	Pagination,
 	Scrollbar,
+	Thumbs,
 } from 'swiper/modules';
 /*
 Основниые модули слайдера:
@@ -516,6 +518,9 @@ function initSliders() {
 			slidesPerView: 'auto',
 			freeMode: true,
 			spaceBetween: 16,
+			pagination: {
+				el: '.product-slider__pagination ',
+			},
 			scrollbar: {
 				el: '.accompany__scrollbar',
 				hide: false,
@@ -529,41 +534,31 @@ function initSliders() {
 				el: '.product-slider__pagination',
 			},
 		});
-		const characteristicSlider = new Swiper('.characteristic-slider-thumb', {
+
+		const characteristicSlider = new Swiper('.slider-thumb', {
+			modules: [
+				Navigation,
+				Pagination,
+				Scrollbar,
+				Thumbs,
+				Navigation,
+				Mousewheel,
+			],
+			direction: 'vertical',
 			loop: true,
+			slidesPerView: 5,
 			spaceBetween: 10,
-			slidesPerView: 4,
 			freeMode: true,
 			watchSlidesProgress: true,
+			mousewheel: true,
 		});
-		const characteristicSliderThumb = new Swiper('.characteristic-slider', {
+		const characteristicSliderThumb = new Swiper('.slider-general', {
+			modules: [Navigation, Pagination, Scrollbar, Thumbs, Navigation],
+			slidesPerView: 1,
 			loop: true,
 			spaceBetween: 10,
-			navigation: {
-				nextEl: '.swiper-button-next',
-				prevEl: '.swiper-button-prev',
-			},
 			thumbs: {
 				swiper: characteristicSlider,
-			},
-		});
-
-		const swiper = new Swiper('.mySwiper', {
-			loop: true,
-			spaceBetween: 10,
-			slidesPerView: 4,
-			freeMode: true,
-			watchSlidesProgress: true,
-		});
-		const swiper2 = new Swiper('.mySwiper2', {
-			loop: true,
-			spaceBetween: 10,
-			navigation: {
-				nextEl: '.swiper-button-next',
-				prevEl: '.swiper-button-prev',
-			},
-			thumbs: {
-				swiper: swiper,
 			},
 		});
 	}
