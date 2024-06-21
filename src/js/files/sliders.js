@@ -72,6 +72,10 @@ function initSliders() {
 				el: '.js-banner-main-slider-pagination',
 				clickable: true,
 			},
+			autoplay: {
+				delay: 100_000_000,
+				disableOnInteraction: false,
+			},
 		});
 		const conceptBannerSlider = new Swiper('.js-banner-concept-slider', {
 			modules: [Navigation, Pagination, Autoplay],
@@ -84,6 +88,10 @@ function initSliders() {
 			pagination: {
 				el: '.js-banner-concept-slider-pagination',
 				clickable: true,
+			},
+			autoplay: {
+				delay: 100_000_000,
+				disableOnInteraction: false,
 			},
 		});
 		const cardSwiper = new Swiper('.card__swiper', {
