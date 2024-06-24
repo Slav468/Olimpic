@@ -153,65 +153,65 @@ document.addEventListener('DOMContentLoaded', () => {
 		toggleBtnForm();
 	}
 
-	if (document.querySelector('[data-form]')) {
-		const forms = document.querySelectorAll('[data-form]');
-		forms.forEach(form => {
-			const btn = form.querySelector('[data-formBtn] button');
-			btn.addEventListener('click', e => {
-				e.preventDefault();
-				const targetForm = e.currentTarget.closest('[data-form]');
+	// if (document.querySelector('[data-form]')) {
+	// 	const forms = document.querySelectorAll('[data-form]');
+	// 	forms.forEach(form => {
+	// 		const btn = form.querySelector('[data-formBtn] button');
+	// 		btn.addEventListener('click', e => {
+	// 			e.preventDefault();
+	// 			const targetForm = e.currentTarget.closest('[data-form]');
 
-				getDataFromFrom(targetForm);
-			});
-		});
-	}
+	// 			getDataFromFrom(targetForm);
+	// 		});
+	// 	});
+	// }
 
-	function getDataFromFrom(node) {
-		const formData = new FormData(node);
-		const simpleData = node.querySelectorAll('[data-formData]');
-		simpleData.forEach(data => {
-			const labelText = data.querySelector('label').textContent;
-			const inputValue = data.querySelector('input').value;
-			formData.append(labelText, inputValue);
-		});
+	// function getDataFromFrom(node) {
+	// 	const formData = new FormData(node);
+	// 	const simpleData = node.querySelectorAll('[data-formData]');
+	// 	simpleData.forEach(data => {
+	// 		const labelText = data.querySelector('label').textContent;
+	// 		const inputValue = data.querySelector('input').value;
+	// 		formData.append(labelText, inputValue);
+	// 	});
 
-		if (node.querySelector('[data-formSelect]')) {
-			const selects = node.querySelectorAll('[data-formSelect]');
-			selects.forEach(item => {
-				const labelText = item.querySelector('label').textContent;
-				const selectValue = item.querySelector('select').value;
-				const selectOptions = item.querySelectorAll('select option');
+	// 	if (node.querySelector('[data-formSelect]')) {
+	// 		const selects = node.querySelectorAll('[data-formSelect]');
+	// 		selects.forEach(item => {
+	// 			const labelText = item.querySelector('label').textContent;
+	// 			const selectValue = item.querySelector('select').value;
+	// 			const selectOptions = item.querySelectorAll('select option');
 
-				formData.append(
-					labelText,
-					selectOptions[selectValue].textContent.trim()
-				);
-			});
-		}
+	// 			formData.append(
+	// 				labelText,
+	// 				selectOptions[selectValue].textContent.trim()
+	// 			);
+	// 		});
+	// 	}
 
-		if (node.querySelector('[data-textarea]')) {
-			const textAreas = node.querySelectorAll('[data-textarea]');
-			textAreas.forEach(item => {
-				const labelText = item.querySelector('label').textContent;
-				const textareaValue = item.querySelector('textarea').value;
-				formData.append(labelText, textareaValue);
-			});
-		}
+	// 	if (node.querySelector('[data-textarea]')) {
+	// 		const textAreas = node.querySelectorAll('[data-textarea]');
+	// 		textAreas.forEach(item => {
+	// 			const labelText = item.querySelector('label').textContent;
+	// 			const textareaValue = item.querySelector('textarea').value;
+	// 			formData.append(labelText, textareaValue);
+	// 		});
+	// 	}
 
-		async function postFormData(data) {
-			const response = await fetch('/ajax/form.php', {
-				method: 'POST',
-				body: data,
-			});
+	// 	async function postFormData(data) {
+	// 		const response = await fetch('/ajax/form.php', {
+	// 			method: 'POST',
+	// 			body: data,
+	// 		});
 
-			const result = await response.json();
-			console.log(result);
-		}
+	// 		const result = await response.json();
+	// 		console.log(result);
+	// 	}
 
-		postFormData(formData);
+	// 	postFormData(formData);
 
-		return formData;
-	}
+	// 	return formData;
+	// }
 
 	// Form validate
 	function inputValidate(selector, pattern) {
