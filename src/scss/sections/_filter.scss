@@ -31,18 +31,12 @@
 			background-color: var(--c-white);
 			top: 40px;
 			left: 0;
-			z-index: 6;
+			z-index: 11;
 			width: 100%;
 			padding: 20px 20px 20px 20px;
 			border: 1px solid var(--cardBorder);
 			border-top: none;
 			border-radius: 0 0 var(--radius5) var(--radius5);
-		}
-		& .filter-buttons {
-			top: 50%;
-			left: 50%;
-			transform: translate(-50%);
-			z-index: 6;
 		}
 	}
 }
@@ -69,10 +63,42 @@
 	display: flex;
 	align-items: center;
 	gap: rem(15);
+	position: relative;
+
+	& svg {
+		transform: rotate(90deg);
+		width: rem(5);
+	}
 	&__text {
 		font-weight: 400;
 		font-size: var(--font12);
 		color: var(--textLight);
+	}
+
+	&__trigger {
+		display: flex;
+		align-items: center;
+		gap: 0.9375rem;
+		position: relative;
+		cursor: pointer;
+	}
+
+	&__drop {
+		display: none;
+		flex-direction: column;
+		gap: 5px;
+
+		position: absolute;
+		bottom: -80px;
+		left: 0;
+		z-index: 12;
+		width: 100%;
+		align-items: flex-end;
+		padding: 10px;
+		background-color: var(--body);
+
+		border-radius: var(--radius8);
+		border: 1px solid var(--cardBorder);
 	}
 
 	&__button {
@@ -83,9 +109,18 @@
 			color: var(--filtered);
 		}
 	}
+
+	&.active {
+		.filter-sort__drop {
+			display: flex;
+		}
+	}
 }
 
 .filter-hidden {
+	display: flex;
+	flex-direction: column;
+	gap: rem(20);
 	transition: height 0.3s;
 	max-height: 60vh;
 	overflow: auto;
@@ -100,6 +135,61 @@
 		display: flex;
 		flex-direction: column;
 		gap: rem(20);
+		&_price {
+			& .filter-hidden__content {
+				display: flex;
+				flex-direction: column;
+				gap: rem(50);
+			}
+
+			& #slider {
+				width: 95%;
+				height: 10px;
+				align-self: center;
+				order: 1;
+			}
+
+			& .noUi-tooltip {
+				font-size: var(--font12);
+			}
+
+			& .noUi-handle {
+			}
+
+			& .noUi-handle:before,
+			.noUi-handle:after {
+				background-color: var(--buttonBlock);
+				left: 50%;
+				top: 50%;
+				height: 10px;
+				transform: translateY(-50%);
+			}
+
+			& .noUi-connects {
+				background-color: var(--cardBorder);
+			}
+
+			& .noUi-connect {
+				background-color: var(--buttonBlock);
+			}
+
+			& .noUi-horizontal .noUi-handle {
+				z-index: 2;
+			}
+
+			& .noUi-horizontal .noUi-handle {
+				width: 15px;
+				height: 30px;
+				right: -10px;
+				top: -5px;
+			}
+
+			& .noUi-pips-horizontal {
+				height: 35px;
+				top: -50%;
+				z-index: 1;
+			}
+		}
 	}
 
 	&__title {
@@ -151,7 +241,7 @@
 	}
 
 	&__input {
-		border-bottom: 2px solid var(--text);
+		border-bottom: 1px solid var(--text);
 		padding: rem(5);
 		max-width: rem(100);
 		font-weight: 400;
@@ -160,10 +250,10 @@
 		&:focus {
 			outline: none;
 			&:invalid {
-				border-bottom: 2px solid var(--color-btn);
+				border-bottom: 1px solid var(--color-btn);
 			}
 			&:valid {
-				border-bottom: 2px solid var(--product-available);
+				border-bottom: 1px solid var(--product-available);
 			}
 		}
 	}
@@ -199,10 +289,7 @@
 }
 
 .filter-buttons {
-	position: absolute;
-	left: 0;
-	z-index: -1;
-
+	position: relative;
 	&__button {
 		padding: rem(10) rem(30);
 		border-radius: var(--radius5);
@@ -226,6 +313,16 @@
 				color: var(--c-white);
 			}
 		}
+	}
+
+	&::before {
+		content: ' ';
+		position: absolute;
+		width: 100%;
+		height: 1px;
+		background-color: var(--cardBorder);
+		top: -25%;
+		left: 0;
 	}
 }
 

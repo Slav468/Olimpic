@@ -20,19 +20,39 @@
 				</svg>
 			</div>
 			<div class="filter__sort filter-sort">
-				<div class="filter-sort__text">Сортировать по:</div>
-				<button type="button" class="filter-sort__button">цене</button>
-				<button type="button" class="filter-sort__button filtered">
-					популярности
-				</button>
-				<button type="button" class="filter-sort__button">скидке</button>
+				<div class="filter-sort__trigger trigger">
+					<div class="filter-sort__text">Сортировать по:</div>
+					<svg
+						width="8"
+						height="14"
+						viewBox="0 0 8 14"
+						fill="none"
+						xmlns="http://www.w3.org/2000/svg"
+					>
+						<path
+							d="M1 13L7 7L1 1"
+							stroke="#333333"
+							stroke-width="1"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						/>
+					</svg>
+				</div>
+
+				<div class="filter-sort__buttons filter-sort__drop">
+					<button type="button" class="filter-sort__button">цене</button>
+					<button type="button" class="filter-sort__button filtered">
+						популярности
+					</button>
+					<button type="button" class="filter-sort__button">скидке</button>
+				</div>
 			</div>
 		</div>
 
-		<div class="filter__content filter-hidden scroll-vertical">
-			<div class="filter-hidden__wrapper">
+		<div class="filter__content filter-hidden">
+			<div class="filter-hidden__wrapper scroll-vertical">
 				<!-- Price -->
-				<div class="filter-hidden__item">
+				<div class="filter-hidden__item filter-hidden__item_price">
 					<div class="filter-hidden__title">Цена, <span>BYN</span></div>
 					<div class="filter-hidden__content">
 						<div id="slider"></div>
@@ -699,21 +719,21 @@
 					</div>
 				</div>
 			</div>
-		</div>
 
-		<div class="filter-hidden__buttons filter-buttons">
-			<button
-				class="filter-buttons__button filter-buttons__button_view"
-				type="button"
-			>
-				Показать <span></span>
-			</button>
-			<button
-				class="filter-buttons__button filter-buttons__button_reset"
-				type="button"
-			>
-				Сбросить
-			</button>
+			<div class="filter-hidden__buttons filter-buttons">
+				<button
+					class="filter-buttons__button filter-buttons__button_view"
+					type="button"
+				>
+					Показать <span></span>
+				</button>
+				<button
+					class="filter-buttons__button filter-buttons__button_reset"
+					type="button"
+				>
+					Сбросить
+				</button>
+			</div>
 		</div>
 	</div>
 </div>

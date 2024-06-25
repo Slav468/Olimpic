@@ -283,8 +283,32 @@ document.addEventListener('DOMContentLoaded', () => {
 		});
 	}
 	if (document.querySelector('.filter')) {
-		console.log('yap');
 		openFilter();
+	}
+
+	// Filter sort open
+	if (document.querySelector('.filter-sort')) {
+		const filterSort = document.querySelector('.filter-sort');
+
+		const trigger = filterSort.querySelector('.trigger');
+		trigger.addEventListener('click', e => {
+			filterSort.classList.toggle('active');
+		});
+	}
+
+	// Filtered button active
+	if (document.querySelector('.filter-sort__drop')) {
+		const filterWrapper = document.querySelector('.filter-sort__drop');
+		filterWrapper.addEventListener('click', e => {
+			const target = e.target;
+			if (target.matches('.filter-sort__button')) {
+				const buttons = filterWrapper.children;
+				for (let item of buttons) {
+					item.classList.remove('filtered');
+				}
+				target.classList.add('filtered');
+			}
+		});
 	}
 
 	// Tabs
@@ -415,23 +439,46 @@ $(document).ready(function () {
 });
 
 if (document.getElementById('slider')) {
-	var slider = document.getElementById('slider');
+	const slider = document.getElementById('slider');
+	const inputRangeMin = document.getElementById('minCost');
+	const inputRangeMax = document.getElementById('maxCost');
+	const inputs = [inputRangeMin, inputRangeMax];
 
 	noUiSlider.create(slider, {
-		start: [0, 90],
-		step: 30,
+		start: [0, 10000],
+		behaviour: 'tap',
+		connect: true,
 		range: {
 			min: 0,
-			max: 210,
+			max: 10000,
 		},
-		pips: {
-			mode: 'steps',
-			density: 3,
-			format: wNumb({
-				decimals: 2,
-				prefix: '€',
-			}),
-		},
+		tooltips: [true, wNumb({ decimals: 0 })],
+		format: wNumb({
+			decimals: 0,
+		}),
+	});
+
+	slider.noUiSlider.on('update', function (values, handle) {
+		inputs[handle].value = values[handle];
+	});
+
+	inputs.forEach(function (input, handle) {
+		input.addEventListener('change', function () {
+			slider.noUiSlider.setHandle(handle, this.value);
+		});
+
+		input.addEventListener('keydown', function (e) {
+			let values = slider.noUiSlider.get();
+			let value = Number(values[handle]);
+
+			// [[handle0_down, handle0_up], [handle1_down, handle1_up]]
+			let steps = slider.noUiSlider.steps();
+
+			// [down, up]
+			let step = steps[handle];
+
+			let position;
+		});
 	});
 }
 

@@ -1068,14 +1068,37 @@
 		position: absolute;
 	}
 }
+
 .catalog-drop {
 	&__content {
 		display: none;
 		position: absolute;
-		z-index: 4;
+		z-index: 13;
 		top: 20px;
-		left: 0;
+		left: -335px;
+		max-width: 1700px;
+		width: 100vw;
+
+		@media (max-width: rem(1440)) {
+			left: -340px;
+			width: 99vw;
+		}
+		@media (max-width: rem(1330)) {
+			left: -302px;
+		}
+		@media (max-width: rem(1130)) {
+			left: -279px;
+		}
+		@media (max-width: rem(991)) {
+			z-index: 3;
+			width: 100vw;
+			margin: 0;
+			padding: 0;
+			left: -28px;
+			top: -120px;
+		}
 	}
+
 	&__wrapper {
 		padding: 30px;
 		margin-top: 25px;
@@ -1088,7 +1111,7 @@
 
 #catalog-drop {
 	&:hover {
-		& ~ .catalog-drop__content {
+		& .catalog-drop__content {
 			display: flex;
 		}
 	}
