@@ -434,8 +434,6 @@ $(document).ready(function () {
 	$(document).keyup(function (e) {
 		if (e.keyCode === 27) $('.dialogs, .popup.active, .close, #close').click(); // esc
 	});
-
-	// Range Input
 });
 
 if (document.getElementById('slider')) {

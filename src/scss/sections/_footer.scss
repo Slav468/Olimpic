@@ -3,7 +3,8 @@
 
 	&__inner {
 		.button {
-			display: table;
+			display: flex;
+			align-self: flex-start;
 		}
 	}
 
@@ -59,6 +60,9 @@
 			position: relative;
 			flex: 0 0 20%;
 			min-width: fit-content;
+			display: flex;
+			flex-direction: column;
+			gap: rem(15);
 
 			@media (max-width: $w_mob_tbl) {
 				width: 36%;
@@ -89,7 +93,6 @@
 			}
 
 			.button {
-				margin-top: 15px;
 				@media (max-width: rem(991)) {
 					margin: 0;
 					max-width: 200px;
@@ -228,8 +231,6 @@
 	}
 
 	&__tt {
-		margin-bottom: 27px;
-
 		font-size: var(--font18);
 		font-weight: 600;
 		color: var(--c-white);
@@ -242,15 +243,7 @@
 
 	&__contacts {
 		padding-left: 20px;
-
 		position: relative;
-
-		& + .footer__contacts {
-			margin-top: 25px;
-			@media (max-width: rem(991)) {
-				margin: 0;
-			}
-		}
 
 		&:before {
 			content: '';
@@ -382,7 +375,6 @@
 			align-items: center;
 			justify-content: space-between;
 			width: 100%;
-			max-width: rem(173);
 
 			@media (max-width: $w_mob_tbl) {
 				max-width: none;
@@ -403,7 +395,7 @@
 
 		&-drop {
 			display: none;
-			width: 220px;
+			width: 100%;
 			padding: 15px;
 
 			position: absolute;
@@ -467,9 +459,9 @@
 	}
 
 	&__soc {
-		display: inline-flex;
+		display: flex;
+		gap: rem(15);
 
-		margin-top: 10px;
 		@media (max-width: rem(991)) {
 			margin: 0;
 		}
@@ -488,7 +480,6 @@
 			display: inline-flex;
 			align-items: center;
 			justify-content: center;
-			margin-right: 15px;
 
 			background: var(--color-ic);
 			border: 1px solid var(--color-bred);

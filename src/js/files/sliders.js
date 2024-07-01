@@ -57,7 +57,8 @@ function initSliders() {
 		document.querySelector('.previous-slider') ||
 		document.querySelector('.product-slider') ||
 		document.querySelector('.accompany-slider') ||
-		document.querySelector('.characteristic-slider')
+		document.querySelector('.characteristic-slider') ||
+		document.querySelector('.gallery-slider')
 	) {
 		// Указываем скласс нужного слайдера
 		// Создаем слайдер
@@ -144,6 +145,17 @@ function initSliders() {
 					spaceBetween: 10,
 					slidesPerView: 3,
 				},
+			},
+		});
+
+		const gallerySlider = new Swiper('.gallery-slider', {
+			modules: [Navigation, Pagination, FreeMode, Scrollbar],
+			spaceBetween: 16,
+			slidesPerView: 'auto',
+			freeMode: true,
+			scrollbar: {
+				el: '.gallery__scrollbar',
+				hide: false,
 			},
 		});
 		const historySlider = new Swiper('.history__slider', {

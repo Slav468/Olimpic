@@ -2,15 +2,20 @@
 	&__holder {
 		display: flex;
 		width: 100%;
+		@media (max-width: rem(991)) {
+			width: 100vw;
+		}
 	}
-
 	&__list {
 		display: flex;
 		align-items: center;
 		flex-wrap: wrap;
 		gap: rem(12);
+		@media (max-width: rem(991)) {
+			overflow: auto;
+			flex-wrap: nowrap;
+		}
 	}
-
 	&__link {
 		display: flex;
 		width: fit-content;
@@ -24,8 +29,12 @@
 				color: var(--buttonBlock);
 			}
 		}
-	}
 
+		@media (max-width: rem(991)) {
+			min-width: fit-content;
+			margin-bottom: 5px;
+		}
+	}
 	&__item {
 		padding: 12px 24px;
 		display: flex;

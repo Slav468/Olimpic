@@ -1,0 +1,28 @@
+.gallery {
+	width: 100%;
+	&__title {
+	}
+	&__content {
+		display: flex;
+		width: 100%;
+	}
+	&__slider {
+		position: relative;
+		display: flex;
+		width: 100%;
+	}
+	&__wrapper {
+	}
+	&__slide {
+		width: 185px;
+	}
+	&__slider-item {
+		display: flex;
+
+		& img {
+			max-width: 100%;
+		}
+	}
+	&__scrollbar {
+	}
+}

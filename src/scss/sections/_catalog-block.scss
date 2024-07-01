@@ -1,12 +1,4 @@
 .catalog {
-	// .catalog__container
-
-	&__container {
-	}
-
-	&__inner {
-	}
-
 	&__list {
 		width: 100%;
 		display: grid;
@@ -55,7 +47,7 @@
 			);
 		}
 		@media (max-width: rem(359)) {
-			grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+			grid-template-columns: repeat(auto-fill, minmax(47%, 1fr));
 		}
 	}
 

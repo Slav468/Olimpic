@@ -1006,8 +1006,6 @@
 	display: flex;
 	align-items: center;
 	padding: 17px 28px;
-	margin-bottom: 40px;
-
 	box-sizing: border-box;
 	border: 1px solid var(--color-border2);
 	background: var(--body);
@@ -1018,7 +1016,15 @@
 	}
 	@media (max-width: rem(360)) {
 		padding: rem(15) rem(15);
-		margin-bottom: rem(20);
+	}
+
+	&_wrapper {
+		display: flex;
+		flex-direction: column;
+		gap: 30px;
+		@media (max-width: $w_mob_tbl) {
+			gap: 15px;
+		}
 	}
 
 	&_tw {
@@ -1281,20 +1287,20 @@ img {
 		width: 100vw;
 		margin-left: -28px;
 
-		& > div:first-child {
+		& > *:first-child {
 			margin-left: rem(32);
 		}
-		& > div:last-child {
+		& > *:last-child {
 			margin-right: rem(32);
 		}
 	}
 	@media (max-width: rem(598)) {
 		margin-left: -14px;
 
-		& > div:first-child {
+		& > *:first-child {
 			margin-left: rem(16);
 		}
-		& > div:last-child {
+		& > *:last-child {
 			margin-right: rem(16);
 		}
 	}
