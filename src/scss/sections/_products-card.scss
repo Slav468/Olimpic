@@ -3,6 +3,17 @@
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(rem(320), 1fr));
 		gap: rem(16);
+
+		@media (max-width: 1380px) {
+			grid-template-columns: repeat(auto-fill, minmax(rem(264), 1fr));
+		}
+		@media (max-width: 505px) {
+			grid-template-columns: repeat(2, minmax(rem(164), 1fr));
+		}
+		@media (max-width: 360px) {
+			gap: 0;
+			row-gap: rem(10);
+		}
 	}
 
 	&__item {
@@ -35,12 +46,12 @@
 
 	&__bar-top {
 		position: absolute;
-		width: 100%;
 		top: 12px;
 		left: 15px;
 		z-index: 4;
 
 		display: flex;
+		flex-wrap: wrap;
 		gap: rem(5);
 	}
 
@@ -50,9 +61,14 @@
 		gap: rem(10);
 
 		position: absolute;
-		right: 17px;
+		right: 15px;
 		top: 50px;
 		z-index: 4;
+
+		@media (max-width: 360px) {
+			right: 15px;
+			top: 60px;
+		}
 	}
 
 	&__wrapper {
@@ -78,7 +94,7 @@
 	}
 
 	&__title {
-		max-height: rem(55);
+		max-height: rem(65);
 		overflow: hidden;
 		text-overflow: ellipsis;
 
@@ -88,6 +104,9 @@
 			font-size: var(--font14);
 			line-height: 129%;
 			color: var(--text);
+			@media (max-width: 1200px) {
+				font-size: var(--font12);
+			}
 		}
 		& p {
 			margin: 0;
@@ -95,6 +114,9 @@
 			font-size: var(--font14);
 			line-height: 129%;
 			color: var(--text);
+			@media (max-width: 1200px) {
+				font-size: var(--font12);
+			}
 		}
 
 		&:hover {
@@ -105,11 +127,28 @@
 				color: var(--buttonBlock);
 			}
 		}
+
+		@media (max-width: 360px) {
+			max-height: rem(75);
+		}
 	}
 
 	&__economy {
 		display: flex;
 		gap: rem(12);
+		@media (max-width: 360px) {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 5px;
+		}
+	}
+
+	&__price {
+		@media (max-width: 360px) {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 5px;
+		}
 	}
 
 	&__buttons {
@@ -135,6 +174,12 @@
 		& img {
 			object-fit: contain;
 		}
+	}
+
+	&__link {
+		display: flex;
+		align-items: center;
+		justify-content: center;
 	}
 
 	&__pagination {
@@ -178,6 +223,9 @@
 		font-size: var(--font14);
 		line-height: 150%;
 		color: var(--text);
+		@media (max-width: 1200px) {
+			font-size: var(--font12);
+		}
 	}
 	&__reviews {
 		border-bottom: 1px dotted var(--buttonBlock);
@@ -226,6 +274,9 @@
 	font-weight: 400;
 	font-size: var(--font12);
 	line-height: 100%;
+	@media (max-width: 1200px) {
+		font-size: var(--font10);
+	}
 
 	&_available {
 		color: var(--product-available);
@@ -247,6 +298,9 @@
 
 		font-weight: 500;
 		font-size: var(--font12);
+		@media (max-width: 1200px) {
+			font-size: var(--font10);
+		}
 
 		color: var(--c-white);
 	}
@@ -264,6 +318,9 @@
 		font-weight: 500;
 		font-size: var(--font12);
 		color: var(--textLight);
+		@media (max-width: 1200px) {
+			font-size: var(--font10);
+		}
 	}
 
 	&__summ {
@@ -272,6 +329,9 @@
 		font-weight: 500;
 		font-size: var(--font12);
 		color: var(--textLight);
+		@media (max-width: 1200px) {
+			font-size: var(--font10);
+		}
 	}
 }
 
@@ -286,6 +346,10 @@
 		overflow: hidden;
 
 		background-color: var(--tabs-back);
+
+		@media (max-width: 360px) {
+			display: none;
+		}
 	}
 
 	&__basket {
@@ -303,6 +367,10 @@
 		will-change: color;
 		transition: 0.3s;
 
+		@media (max-width: 360px) {
+			flex: 1 0 calc(50% - 10px);
+		}
+
 		&:hover {
 			background-color: var(--product-available-hover);
 		}
@@ -312,6 +380,9 @@
 			width: 100%;
 			font-weight: 500;
 			font-size: var(--font16);
+			@media (max-width: 1200px) {
+				font-size: var(--font12);
+			}
 		}
 
 		&_inBasket {
@@ -345,6 +416,9 @@
 			&:hover {
 				background-color: var(--product-count-hover);
 			}
+			@media (max-width: 1200px) {
+				font-size: var(--font12);
+			}
 		}
 	}
 
@@ -356,6 +430,9 @@
 		color: var(--textLight);
 		font-weight: 500;
 		font-size: var(--font16);
+		@media (max-width: 1200px) {
+			font-size: var(--font12);
+		}
 	}
 	&__plus {
 		width: calc(100% / 3);
@@ -370,6 +447,9 @@
 			font-size: var(--font16);
 			&:hover {
 				background-color: var(--product-count-hover);
+			}
+			@media (max-width: 1200px) {
+				font-size: var(--font12);
 			}
 		}
 	}
@@ -415,6 +495,10 @@
 		font-size: 14px;
 		line-height: 171%;
 		color: var(--textLight);
+
+		@media (max-width: 1200px) {
+			font-size: var(--font12);
+		}
 	}
 
 	&__text {
@@ -422,6 +506,10 @@
 		font-size: 14px;
 		line-height: 171%;
 		color: var(--textLight);
+
+		@media (max-width: 1200px) {
+			font-size: var(--font12);
+		}
 	}
 
 	&__variable {
@@ -443,18 +531,22 @@
 }
 
 .bar-top {
-	display: flex;
-	flex-wrap: wrap;
-
 	&__text {
+		align-self: center;
 		padding: rem(5) rem(8);
 		text-transform: uppercase;
 		font-weight: 500;
 		font-size: var(--font12);
 		line-height: 100%;
 		color: var(--c-white);
-
 		border-radius: var(--radius3);
+
+		@media (max-width: 1200px) {
+			font-size: var(--font9);
+		}
+		@media (max-width: 360px) {
+			font-size: 8px;
+		}
 	}
 
 	&__timer {
@@ -464,6 +556,9 @@
 		text-transform: uppercase;
 		color: var(--text);
 		background-color: var(--product-timer);
+		@media (max-width: 360px) {
+			font-size: 8px;
+		}
 	}
 
 	&_new {
@@ -524,6 +619,15 @@
 					fill: var(--buttonBlock);
 				}
 			}
+		}
+
+		@media (max-width: 1200px) {
+			height: 30px;
+			width: 30px;
+		}
+		@media (max-width: 360px) {
+			height: 17px;
+			width: 17px;
 		}
 	}
 	&__text {
