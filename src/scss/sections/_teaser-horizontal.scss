@@ -1,6 +1,19 @@
 .teaser {
-	border: 1px solid #f2f2f2;
-	border-radius: 8px;
+	border-top: 1px solid #f2f2f2;
+	border-bottom: 1px solid #f2f2f2;
+	width: 100%;
+	background: var(--sectionBack);
+
+	@media (max-width: 1200px) {
+		width: 100vw;
+		margin-left: -50px;
+	}
+	@media (max-width: 991px) {
+		margin-left: -27px;
+	}
+	@media (max-width: 598px) {
+		margin-left: -14px;
+	}
 
 	&__inner {
 		width: 100%;
@@ -11,12 +24,23 @@
 		justify-content: space-around;
 		align-items: center;
 		overflow: auto;
+
+		@media (max-width: 991px) {
+			gap: rem(20);
+			&.scroll-container {
+				margin: 0;
+			}
+		}
 	}
 
 	&__cell {
-		width: percent(285, 1920);
-		min-width: 225px;
+		width: percent(285, 1700);
+		min-width: 18%;
 		padding: rem(40) 0;
+
+		@media (max-width: 991px) {
+			min-width: 255px;
+		}
 	}
 
 	&__item {

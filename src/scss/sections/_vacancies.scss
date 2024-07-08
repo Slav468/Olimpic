@@ -125,7 +125,7 @@
 
 			font-size: var(--font20);
 			font-weight: 600;
-			color: $textWhite;
+			color: var(--text);
 
 			@media (max-width: rem(360)) {
 				font-size: var(--font18);

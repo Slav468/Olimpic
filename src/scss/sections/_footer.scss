@@ -46,6 +46,10 @@
 				gap: rem(75);
 			}
 
+			@media (max-width: rem(1360)) {
+				flex: 0 0 auto;
+			}
+
 			@media (max-width: $w_mob_tbl) {
 				padding-right: 0;
 				flex: 0 0 rem(150);

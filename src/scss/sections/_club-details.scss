@@ -164,11 +164,9 @@
 	&__tab {
 		overflow: auto;
 		width: 100% !important;
-		margin-bottom: rem(35) !important;
 		margin-left: 0 !important;
 
 		@media (max-width: rem(360)) {
-			margin-bottom: rem(22) !important;
 		}
 		&-title {
 			font-size: rem(16);

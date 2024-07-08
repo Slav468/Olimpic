@@ -213,6 +213,7 @@
 	position: relative;
 	z-index: 3;
 	margin-top: -50px;
+	flex-wrap: nowrap !important;
 
 	@media (max-width: rem(1300)) {
 		margin-top: rem(-15);
@@ -235,7 +236,7 @@
 
 		@media (max-width: rem(1440)) {
 			gap: rem(25);
-			padding: 45px 0;
+			padding: 45px 15px;
 		}
 
 		@media (max-width: $w_mob_tbl) {

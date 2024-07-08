@@ -13,14 +13,19 @@
 	}
 	&__wrapper {
 	}
+
 	&__slide {
-		width: 185px;
+		&.swiper-slide {
+			height: auto;
+			width: auto;
+		}
 	}
 	&__slider-item {
 		display: flex;
 
 		& img {
 			max-width: 100%;
+			width: 185px;
 		}
 	}
 	&__scrollbar {

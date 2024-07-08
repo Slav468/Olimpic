@@ -430,9 +430,9 @@
 
 	& .button-center {
 		margin-top: rem(30);
-		@media (max-width: rem(798)) {
-			display: none;
-		}
+		// @media (max-width: rem(798)) {
+		// 	display: none;
+		// }
 	}
 
 	& .tab_content {

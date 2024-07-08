@@ -162,7 +162,7 @@
 
 			@media (max-width: rem(1300)) {
 				padding: 15px 15px 15px;
-				height: rem(108);
+				height: 130px;
 			}
 		}
 
@@ -176,6 +176,9 @@
 
 		&-name {
 			font-size: var(--font18);
+			height: 73px;
+			overflow: hidden;
+			display: flex;
 
 			@media (max-width: rem(1300)) {
 				font-size: var(--font16);
