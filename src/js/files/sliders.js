@@ -60,7 +60,7 @@ function initSliders() {
 		document.querySelector('.characteristic-slider') ||
 		document.querySelector('.gallery-slider')
 	) {
-		// Указываем скласс нужного слайдера
+		// Указываем класс нужного слайдера
 		// Создаем слайдер
 		const bannerSlider = new Swiper('.js-banner-main-slider', {
 			modules: [Navigation, Pagination, Autoplay],
@@ -100,7 +100,6 @@ function initSliders() {
 			spaceBetween: 16,
 			slidesPerView: 'auto',
 			freeMode: true,
-
 			scrollbar: {
 				el: '.card__scrollbar',
 				hide: false,
@@ -147,7 +146,6 @@ function initSliders() {
 				},
 			},
 		});
-
 		const gallerySlider = new Swiper('.gallery-slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
 			spaceBetween: 16,
@@ -468,7 +466,6 @@ function initSliders() {
 			spaceBetween: 16,
 			slidesPerView: 3,
 			freeMode: true,
-
 			scrollbar: {
 				el: '.directions-slider__scrollbar',
 				hide: false,
@@ -498,7 +495,6 @@ function initSliders() {
 			spaceBetween: 16,
 			slidesPerView: 3,
 			freeMode: true,
-
 			scrollbar: {
 				el: '.projects__scrollbar',
 				hide: false,
@@ -554,7 +550,6 @@ function initSliders() {
 				el: '.product-slider__pagination',
 			},
 		});
-
 		const characteristicSlider = new Swiper('.slider-thumb', {
 			modules: [
 				Navigation,
