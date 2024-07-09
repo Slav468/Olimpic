@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
 	const body = document.querySelector('body');
 	const closeMenu = document.querySelector('.js-close-menu');
 	const backMenu = document.querySelector('.js-back-menu');
-	const listDrop = document.querySelectorAll('.header__menu ul li.drop');
+	const listDrop = document.querySelectorAll('.header__menu ul .drop');
 	const ifoDrop = document.querySelector('.header__info-drp');
 
 	toggle.addEventListener('click', () => {
@@ -43,13 +43,15 @@ document.addEventListener('DOMContentLoaded', () => {
 		body.classList.remove('overfl');
 	});
 
-	const listDropBtn = document.querySelectorAll('.header__menu ul li .ar');
+	const listDropBtn = document.querySelectorAll('.header__menu ul .drop .ar');
 
 	listDropBtn.forEach(el => {
 		el.addEventListener('click', e => {
 			const target = e.currentTarget;
 			target.parentNode.classList.add('op');
 			header.classList.add('drp');
+
+			console.log('click');
 		});
 	});
 
@@ -59,6 +61,11 @@ document.addEventListener('DOMContentLoaded', () => {
 		});
 		header.classList.remove('drp');
 		ifoDrop.classList.remove('opn');
+	});
+
+	const catalogMobileDrop = document.getElementById('catalog-drop');
+	catalogMobileDrop.addEventListener('click', e => {
+		const target = e.currentTarget;
 	});
 
 	const dropDown = document.querySelectorAll('.drop__wrap .ar');

@@ -718,8 +718,8 @@
 				}
 
 				& a {
+					padding: 10px 0;
 					display: block;
-
 					text-transform: uppercase;
 					font-weight: 600;
 					color: var(--color-white);
@@ -733,11 +733,8 @@
 					@media (max-width: rem(991)) {
 						font-weight: 600;
 						font-size: var(--font14);
-					}
-
-					@media (max-width: $w_mob_tbl) {
+						padding: 0;
 						color: var(--color-text);
-
 						position: relative;
 						z-index: 2;
 					}
@@ -813,10 +810,9 @@
 					width: 335px;
 					padding: 20px;
 					display: none;
-					margin-top: 37px;
-
+					margin-top: 15px;
 					position: absolute;
-					top: 0;
+					top: 45px;
 					left: 0;
 					z-index: 3;
 
@@ -852,8 +848,6 @@
 					}
 
 					li {
-						margin-bottom: 19px;
-
 						&:last-of-type {
 							margin-bottom: 0;
 						}
@@ -1074,8 +1068,8 @@
 		display: none;
 		position: absolute;
 		z-index: 13;
-		top: 20px;
-		left: -335px;
+		top: 40px;
+		left: -329px;
 		max-width: 1700px;
 		width: 100vw;
 
@@ -1129,6 +1123,7 @@
 		}
 
 		&__wrapper {
+			padding: 0 !important;
 			display: flex !important;
 			align-items: center;
 			gap: 20px;
@@ -1165,6 +1160,7 @@
 		}
 
 		&__subitem {
+			padding: 0 !important;
 			font-weight: 400 !important;
 			line-height: 100%;
 			color: #929292 !important;

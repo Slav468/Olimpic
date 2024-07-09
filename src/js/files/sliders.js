@@ -575,6 +575,10 @@ function initSliders() {
 			thumbs: {
 				swiper: characteristicSlider,
 			},
+			pagination: {
+				el: '.slider-general__pagination',
+				hide: false,
+			},
 		});
 	}
 }
