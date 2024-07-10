@@ -534,6 +534,7 @@ function initSliders() {
 			slidesPerView: 'auto',
 			freeMode: true,
 			spaceBetween: 16,
+			threshold: 50,
 			pagination: {
 				el: '.product-slider__pagination ',
 			},
@@ -543,9 +544,11 @@ function initSliders() {
 			},
 		});
 		const productSlider = new Swiper('.product-slider', {
-			modules: [Navigation, Pagination, Scrollbar],
+			modules: [Navigation, Pagination, Scrollbar, Mousewheel],
 			slidesPerView: 'auto',
 			spaceBetween: 16,
+			threshold: 5,
+			mousewheel: true,
 			pagination: {
 				el: '.product-slider__pagination',
 			},

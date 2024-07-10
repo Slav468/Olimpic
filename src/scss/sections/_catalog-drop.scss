@@ -1,0 +1,137 @@
+.catalog-drop {
+	&__content {
+		display: none;
+		position: absolute;
+		z-index: 13;
+		top: 40px;
+		left: -329px;
+		max-width: 1700px;
+		width: 100vw;
+
+		@media (max-width: rem(1440)) {
+			left: -340px;
+			width: 99vw;
+		}
+		@media (max-width: rem(1330)) {
+			left: -302px;
+		}
+		@media (max-width: rem(1130)) {
+			left: -279px;
+		}
+		@media (max-width: rem(991)) {
+			z-index: 3;
+			width: 100vw;
+			margin: 0;
+			padding: 0;
+			left: -28px;
+			top: -120px;
+		}
+	}
+
+	&__wrapper {
+		padding: 30px;
+		margin-top: 25px;
+		width: 100%;
+		border-radius: var(--radius5);
+		background: var(--color-white);
+		box-shadow: 0 0 10px rgba(51, 51, 51, 0.2);
+	}
+}
+.drop {
+	&-list {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+		grid-template-rows: auto;
+		gap: 50px;
+
+		@media (max-width: 991px) {
+			grid-template-columns: repeat(1, 1fr);
+			gap: 20px;
+		}
+
+		&__item {
+			display: flex;
+			flex-direction: column;
+
+			&.active {
+				.drop-list__content {
+					height: 100%;
+				}
+			}
+		}
+
+		&__wrap {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+
+		&__svg {
+			width: 7px;
+			height: 7px;
+			transform: rotate(90deg);
+			display: none;
+			@media (max-width: 991px) {
+				display: flex;
+			}
+		}
+
+		&__wrapper {
+			padding: 0 !important;
+			display: flex !important;
+			align-items: center;
+			gap: 20px;
+			cursor: pointer;
+			&:hover {
+				text-decoration: underline;
+				& .drop-list__title {
+					color: var(--color-btn) !important;
+				}
+			}
+		}
+
+		&__img {
+			width: 30px;
+			height: 30px;
+			& img {
+				width: 100%;
+				height: 100%;
+			}
+		}
+
+		&__title {
+			font-weight: 700;
+			font-size: 16px;
+			line-height: 87%;
+			color: var(--text) !important;
+		}
+
+		&__content {
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+			margin-left: 50px;
+			transition: height 0.3s ease-in;
+			@media (max-width: 991px) {
+				overflow: hidden;
+				height: 0;
+			}
+		}
+
+		&__subitem {
+			padding: 0 !important;
+			font-weight: 400 !important;
+			line-height: 100%;
+			color: #929292 !important;
+			text-transform: lowercase !important;
+			cursor: pointer;
+			&::first-letter {
+				text-transform: uppercase;
+			}
+			&:hover {
+				text-decoration: underline;
+				color: var(--color-btn) !important;
+			}
+		}
+	}
+}

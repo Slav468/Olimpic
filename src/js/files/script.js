@@ -357,6 +357,47 @@ document.addEventListener('DOMContentLoaded', () => {
 	if (document.querySelector('.tab')) {
 		eventTabs();
 	}
+
+	// Drop for catalog mobile menu
+	if (document.getElementById('catalog-drop')) {
+		const allSvg = document.querySelectorAll('.drop-list__svg');
+
+		allSvg.forEach(svg => {
+			svg.addEventListener('click', e => {
+				const target = e.currentTarget;
+				const drop = target.closest('.drop-list__item');
+
+				drop.classList.toggle('active');
+
+				console.log(target);
+				console.log(drop);
+			});
+		});
+	}
+
+	// Counter in card
+	if (document.querySelector('.count')) {
+		const countsBlocks = document.querySelectorAll('.count');
+		countsBlocks.forEach(block => {
+			block.addEventListener('click', e => {
+				const target = e.target;
+
+				if (target.closest('.count__minus')) {
+					const counter = target
+						.closest('.count')
+						.querySelector('.count__counter');
+					let num =
+						+counter.textContent > 1
+							? +counter.textContent--
+							: +counter.textContent;
+				}
+				if (target.closest('.count__plus')) {
+					let num = +target.closest('.count').querySelector('.count__counter')
+						.textContent++;
+				}
+			});
+		});
+	}
 });
 
 $(document).ready(function () {
