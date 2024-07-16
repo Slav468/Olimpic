@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+	@@include('html/_head.htm',{})
+	<body>
+		<div id="top"></div>
+
+		<div class="wrapper">
+			@@include('html/_header.htm',{})
+
+			<div class="bread__container">
+				<div class="bread">
+					<ul>
+						<li><a href="#">Главная</a></li>
+						<li><a href="#">Корзина</a></li>
+						<li>Оформление заказа</li>
+					</ul>
+
+					<h1>Оформление заказа</h1>
+				</div>
+			</div>
+
+			<section class="main formalization">
+				<div class="main__container">
+					<div class="main__inner">
+						<div class="main__content">
+							<div class="section-wrap">
+								<form data-form>
+									<div class="form">
+										<!-- Title -->
+										<div data-formTitle class="form__title">
+											Заполните простую форму, и наши менеджеры свяжутся с вами,
+											ответят на любые вопросы и подготовят счет на оплату
+										</div>
+
+										<div class="form__text">* - Обязательные поля</div>
+										<!-- name -->
+										<div class="form__cell" data-formData>
+											<label>Ваше имя*</label>
+											<input type="text" />
+										</div>
+										<!-- phone -->
+										<div class="form__cell" data-formData>
+											<label>Ваш телефон*</label>
+											<input
+												type="tel"
+												class="js-tel"
+												placeholder="+375 (__)___-__-__"
+											/>
+										</div>
+										<!-- Email -->
+										<div class="form__cell" data-formData>
+											<label for="currentResumeEmail">Ваш e-mail*</label>
+											<input
+												type="email"
+												name="email"
+												id="currentResumeEmail"
+												required
+											/>
+										</div>
+										<!-- address -->
+										<div class="form__cell" data-formData>
+											<label>Адрес доставки*</label>
+											<input type="text" />
+										</div>
+										<!-- select -->
+										<div class="form__cell" data-formSelect>
+											<label>Способ доставки*</label>
+											<div class="select">
+												<select>
+													<option value="0">Delivery 1</option>
+													<option value="1">Delivery 2</option>
+													<option value="2">Delivery 3</option>
+												</select>
+											</div>
+										</div>
+										<!-- textarea -->
+										<div class="form__cell" data-textArea>
+											<label>Текст сообщения</label>
+											<textarea
+												rows="5"
+												spellcheck="true"
+												id="textarea"
+												required
+											></textarea>
+										</div>
+										<!-- check box -->
+										<div class="form__cell form__cell-check" data-formCheckbox>
+											<input hidden type="checkbox" id="checSign" />
+											<label for="checSign"
+												>я согласен(а) на
+												<a href="#">обработку персональных данных</a>
+											</label>
+										</div>
+										<!-- captcha -->
+										<div class="form__cell captcha">
+											<label class="captcha__label"
+												>Введите символы на картинке*</label
+											>
+											<div class="captcha__wrap">
+												<div class="captcha__input">
+													<input
+														id=""
+														name=""
+														value=""
+														type="hidden"
+														class="captcha__input-item"
+													/>
+													<input id="" name="" type="text" required="" />
+												</div>
+												<div class="captcha__img">
+													<img src="img/content/captcha.jpg" />
+												</div>
+											</div>
+											<span class="captcha__refresh">
+												<a href="/" rel="nofollow"> Поменять картинку </a>
+											</span>
+										</div>
+										<!-- button -->
+										<div class="form__cell" data-formBtn>
+											<button disabled type="submit" class="button button-prym">
+												Оформить заказ
+											</button>
+										</div>
+									</div>
+								</form>
+							</div>
+						</div>
+						@@include('html/elements/_menu-order.htm',{})
+					</div>
+				</div>
+			</section>
+
+			@@include('html/_footer.htm',{})
+		</div>
+
+		@@include('html/_dialogs.htm',{}) @@include('html/_button-link.htm',{})
+		@@include('html/_js.htm',{})
+	</body>
+</html>

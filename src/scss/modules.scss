@@ -388,6 +388,7 @@
 		display: flex;
 		align-items: flex-start;
 		gap: rem(40);
+		padding-bottom: rem(90);
 		@media (max-width: rem(1300)) {
 			gap: rem(20);
 		}
@@ -412,13 +413,12 @@
 		flex-direction: column;
 		flex-wrap: wrap;
 		box-sizing: border-box;
-		padding-bottom: rem(90);
-
-		// overflow: hidden;
+		overflow: hidden;
 
 		@media (max-width: $w_mob_tbl) {
 			padding-left: 0;
 			width: 100%;
+			overflow: visible;
 		}
 	}
 }
@@ -1562,7 +1562,7 @@ img {
 		flex: 0 0 40%;
 		max-height: rem(35);
 		& img {
-			width: 100%;
+			// width: 100%;
 			object-fit: cover;
 		}
 	}

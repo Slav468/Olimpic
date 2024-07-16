@@ -21,14 +21,10 @@
 	}
 
 	&__tx {
-		flex-basis: 49%;
+		flex: 0 0 35%;
 
 		box-sizing: border-box;
 		color: var(--text);
-
-		@media (max-width: rem(1440)) {
-			flex-basis: 41%;
-		}
 
 		@media (max-width: $w_mob_tbl) {
 			width: 100%;
@@ -137,7 +133,6 @@
 			@media (max-width: rem(1300)) {
 				font-size: rem(14);
 				font-weight: 400;
-
 				line-height: 143%;
 			}
 

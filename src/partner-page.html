@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+	@@include('html/_head.htm',{})
+	<body>
+		<div id="top"></div>
+
+		<div class="wrapper">
+			@@include('html/_header.htm',{})
+
+			<div class="bread__container">
+				<div class="bread">
+					<ul>
+						<li><a href="#">Главная</a></li>
+						<li>Партнеры</li>
+					</ul>
+
+					<h1>Партнеры</h1>
+				</div>
+			</div>
+
+			<section class="main">
+				<div class="main__container">
+					<div class="main__inner">
+						@@include('html/elements/_simple-aside-menu.htm',{})
+						<div class="main__content">
+							<div class="section-wrap">
+								<section class="tab">
+									<div class="tab__wrapper">
+										<ul class="tab__list tab-list scroll-container">
+											<li class="tab-list__item active" data-tab="category1">
+												Category 1
+											</li>
+
+											<li class="tab-list__item" data-tab="category2">
+												Category 2
+											</li>
+
+											<li class="tab-list__item" data-tab="category3">
+												Category 3
+											</li>
+
+											<li class="tab-list__item" data-tab="category4">
+												Category 4
+											</li>
+
+											<li class="tab-list__item" data-tab="category5">
+												Category 4
+											</li>
+										</ul>
+										<div class="tab-content">
+											<div
+												class="tab-content__item active"
+												data-tab="category1"
+											>
+												<div class="tab-content__wrapper">
+													@@include('html/_partner-list.htm',{})
+												</div>
+											</div>
+											<div class="tab-content__item" data-tab="category2">
+												<div class="tab-content__wrapper">
+													@@include('html/_partner-list.htm',{})
+												</div>
+											</div>
+											<div class="tab-content__item" data-tab="category3">
+												<div class="tab-content__wrapper">
+													@@include('html/_partner-list.htm',{})
+												</div>
+											</div>
+											<div class="tab-content__item" data-tab="category4">
+												<div class="tab-content__wrapper">
+													@@include('html/_partner-list.htm',{})
+												</div>
+											</div>
+											<div class="tab-content__item" data-tab="category5">
+												<div class="tab-content__wrapper">
+													@@include('html/_partner-list.htm',{})
+												</div>
+											</div>
+										</div>
+									</div>
+								</section>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			@@include('html/_footer.htm',{})
+		</div>
+
+		@@include('html/_dialogs.htm',{}) @@include('html/_button-link.htm',{})
+		@@include('html/_js.htm',{})
+	</body>
+</html>

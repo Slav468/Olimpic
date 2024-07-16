@@ -487,16 +487,18 @@ $(document).ready(function () {
 if (document.getElementById('slider')) {
 	const slider = document.getElementById('slider');
 	const inputRangeMin = document.getElementById('minCost');
+	const rangeMinValue = +inputRangeMin.getAttribute('min');
 	const inputRangeMax = document.getElementById('maxCost');
+	const rangeMaxValue = +inputRangeMax.getAttribute('max');
 	const inputs = [inputRangeMin, inputRangeMax];
 
 	noUiSlider.create(slider, {
-		start: [0, 10000],
+		start: [rangeMinValue, rangeMaxValue],
 		behaviour: 'tap',
 		connect: true,
 		range: {
-			min: 0,
-			max: 10000,
+			min: rangeMinValue,
+			max: rangeMaxValue,
 		},
 		tooltips: [true, wNumb({ decimals: 0 })],
 		format: wNumb({

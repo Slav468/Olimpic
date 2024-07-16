@@ -27,7 +27,7 @@
 			width: 100%;
 			border: 1px solid var(--color-border2);
 			border-radius: var(--radius8);
-			min-height: 440px;
+			min-height: 498px;
 		}
 
 		&:hover {
@@ -89,6 +89,7 @@
 
 	&__link {
 		height: 100%;
+		width: fit-content;
 		cursor: pointer;
 		display: flex;
 		flex-direction: column;
@@ -98,6 +99,7 @@
 		max-height: rem(65);
 		overflow: hidden;
 		text-overflow: ellipsis;
+		width: fit-content;
 
 		& h3 {
 			margin: 0;
@@ -105,8 +107,15 @@
 			font-size: var(--font14);
 			line-height: 129%;
 			color: var(--text);
+			overflow: hidden;
+			max-height: 40px;
+			width: fit-content;
+
 			@media (max-width: 1200px) {
 				font-size: var(--font12);
+			}
+			@media (max-width: 991px) {
+				max-height: 32px;
 			}
 		}
 		& p {
@@ -115,8 +124,14 @@
 			font-size: var(--font14);
 			line-height: 129%;
 			color: var(--text);
+			max-height: 20px;
+			overflow: hidden;
+			width: fit-content;
 			@media (max-width: 1200px) {
 				font-size: var(--font12);
+			}
+			@media (max-width: 991px) {
+				max-height: 15px;
 			}
 		}
 

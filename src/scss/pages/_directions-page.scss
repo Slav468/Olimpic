@@ -15,9 +15,7 @@
 		justify-content: flex-start;
 		overflow: auto;
 		gap: rem(20);
-		@media (max-width: rem(1440)) {
-			// justify-content: center;
-		}
+
 		@media (max-width: rem(1200)) {
 			gap: rem(16);
 		}
@@ -48,7 +46,6 @@
 
 	.card__cell {
 		width: calc((100% - 40px) / 3);
-		max-width: rem(410);
 		margin: 0;
 		@media (max-width: rem(1440)) {
 			width: calc((100% - 60px) / 3);

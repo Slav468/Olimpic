@@ -238,60 +238,6 @@
 	}
 }
 
-// .rating {
-// 	// .rating__star-wrapper
-
-// 	&__star-wrapper {
-// 	}
-
-// 	// .rating__star
-
-// 	&__star {
-// 	}
-
-// 	// .rating__number
-
-// 	&__number {
-// 	}
-
-// 	// .rating__reviews
-
-// 	&__reviews {
-// 	}
-
-// 	// .rating__reviews-link
-
-// 	&__reviews-link {
-// 	}
-// }
-// .star {
-// 	// .star__back
-
-// 	&__back {
-// 	}
-
-// 	// .star__figure
-
-// 	&__figure {
-// 	}
-// }
-// .bar-right {
-// 	// .bar-right__wrapper
-
-// 	&__wrapper {
-// 	}
-
-// 	// .bar-right__item
-
-// 	&__item {
-// 	}
-
-// 	// .bar-right__text
-
-// 	&__text {
-// 	}
-// }
-
 .characteristic-block {
 	display: flex;
 	flex-direction: column;
@@ -301,6 +247,7 @@
 		font-weight: 600;
 		font-size: var(--font16);
 		color: var(--color-text);
+		line-height: normal;
 		@media (max-width: 1440px) {
 			font-size: var(--font14);
 		}

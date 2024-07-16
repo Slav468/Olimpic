@@ -1,0 +1,33 @@
+.formalization {
+	& .form {
+		display: flex;
+		flex-direction: column;
+		&__title {
+		}
+
+		&__text {
+			align-self: flex-end;
+		}
+
+		&__cell {
+		}
+
+		&__cell-check {
+		}
+
+		& .captcha {
+			&__label {
+			}
+			&__wrap {
+			}
+			&__input {
+			}
+			&__input-item {
+			}
+			&__img {
+			}
+			&__refresh {
+			}
+		}
+	}
+}

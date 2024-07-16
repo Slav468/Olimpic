@@ -13,7 +13,7 @@
 		display: flex;
 		flex-direction: column;
 		flex-wrap: wrap;
-		gap: rem(40);
+		gap: rem(30);
 		@media (max-width: rem(1350)) {
 			gap: rem(50);
 		}
@@ -23,23 +23,46 @@
 		display: flex;
 		flex-direction: column;
 		width: 100%;
+		padding-top: 30px;
+		border-top: 1px solid var(--cardBorder);
 	}
 
 	&-item {
 		display: flex;
 		flex-direction: column;
-		gap: rem(20);
+		gap: rem(30);
 		max-width: rem(368);
 
 		@media (max-width: $w_mob_tbl) {
 			min-width: rem(320);
 			margin-bottom: rem(10);
+			gap: rem(16);
+		}
+	}
+
+	&__form {
+		flex: 1 0 auto;
+		@media (max-width: $w_mob_tbl) {
+			flex: 1 0 100%;
+		}
+
+		& .form__cell {
+			@media (max-width: 798px) {
+				width: 100%;
+			}
 		}
 	}
 
 	&__info {
 		display: flex;
 		flex-direction: column;
+
+		&-description {
+			display: flex;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			gap: rem(30);
+		}
 
 		&-list {
 			display: flex;

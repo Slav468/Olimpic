@@ -11,9 +11,6 @@
 		display: flex;
 		width: 100%;
 	}
-	&__wrapper {
-	}
-
 	&__slide {
 		display: flex;
 		align-items: center;
@@ -29,7 +26,5 @@
 			max-width: 100%;
 			width: 185px;
 		}
-	}
-	&__scrollbar {
 	}
 }

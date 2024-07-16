@@ -137,6 +137,9 @@
 					.directions__content {
 						margin-top: 15px;
 						height: auto;
+						max-height: 60px;
+						overflow: hidden;
+						text-overflow: ellipsis;
 					}
 				}
 			}
