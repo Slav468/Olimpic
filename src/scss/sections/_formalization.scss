@@ -1,32 +1,60 @@
 .formalization {
+	& .main {
+		&__inner {
+			@media (max-width: 1100px) {
+				flex-direction: column-reverse;
+			}
+		}
+	}
 	& .form {
 		display: flex;
 		flex-direction: column;
-		&__title {
-		}
-
+		gap: rem(15);
 		&__text {
 			align-self: flex-end;
 		}
-
 		&__cell {
+			@media (max-width: 498px) {
+				width: 100%;
+			}
 		}
 
 		&__cell-check {
+			margin: 0 !important;
+			& label:before {
+				top: 50% !important;
+				transform: translateY(-50%);
+			}
 		}
 
 		& .captcha {
-			&__label {
+			@media (max-width: 698px) {
+				gap: 10px;
 			}
+
 			&__wrap {
+				@media (max-width: 698px) {
+					flex-direction: row;
+				}
 			}
+
 			&__input {
+				@media (max-width: 698px) {
+					flex: 1 0 50%;
+				}
 			}
-			&__input-item {
+
+			&__refresh {
+				@media (max-width: 698px) {
+					align-self: flex-end;
+				}
 			}
 			&__img {
-			}
-			&__refresh {
+				justify-content: flex-end;
+				max-height: none;
+				@media (max-width: 698px) {
+					flex: 1 0 50%;
+				}
 			}
 		}
 	}
