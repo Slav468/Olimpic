@@ -27,7 +27,7 @@
 			width: 100%;
 			border: 1px solid var(--color-border2);
 			border-radius: var(--radius8);
-			min-height: 498px;
+			min-height: 500px;
 		}
 
 		&:hover {
@@ -38,6 +38,7 @@
 				z-index: 5;
 				box-shadow: 4px 4px 20px 0 rgba(0, 0, 0, 0.15);
 				width: 100%;
+				height: auto;
 			}
 			& .hidden-content {
 				height: 100%;
