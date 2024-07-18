@@ -174,4 +174,13 @@
 
 	&__file-item {
 	}
+
+	&__characteristic {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+		gap: 20px;
+		& .characteristic-block__item {
+			min-width: fit-content;
+		}
+	}
 }

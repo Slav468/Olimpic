@@ -214,6 +214,7 @@
 	z-index: 3;
 	margin-top: -50px;
 	flex-wrap: nowrap !important;
+	overflow: visible !important;
 
 	@media (max-width: rem(1300)) {
 		margin-top: rem(-15);
@@ -223,16 +224,23 @@
 		flex-wrap: nowrap !important;
 	}
 
+	&__inner {
+		box-shadow: 0px 0 15px rgba(0, 0, 0, 0.1);
+		border-radius: var(--radius8);
+		overflow: hidden;
+		@media (max-width: $w_mob_tbl) {
+			box-shadow: none;
+		}
+	}
+
 	&__content {
 		padding: 45px 30px;
 		display: flex;
 		flex-direction: column;
 		gap: rem(40);
 		width: 100%;
-		box-sizing: border-box;
-		box-shadow: 0px 0 15px rgba(0, 0, 0, 0.1);
+
 		background-color: var(--body);
-		border-radius: var(--radius8);
 
 		@media (max-width: rem(1440)) {
 			gap: rem(25);
@@ -241,9 +249,6 @@
 
 		@media (max-width: $w_mob_tbl) {
 			box-shadow: none;
-		}
-
-		@media (max-width: rem(768)) {
 			padding: rem(20) 0 0 0;
 		}
 	}

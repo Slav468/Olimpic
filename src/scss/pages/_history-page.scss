@@ -27,7 +27,7 @@
 		max-height: 500px;
 		height: 100%;
 		overflow: hidden;
-		padding-bottom: rem(40);
+		margin-bottom: rem(40);
 
 		@media (max-width: rem(1440)) {
 			width: 85%;
@@ -66,7 +66,7 @@
 
 	& .js-history-pagination {
 		position: absolute;
-		bottom: -15px;
+		bottom: 5px;
 		left: 50%;
 		transform: translateX(-50%);
 		z-index: 5;

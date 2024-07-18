@@ -416,6 +416,10 @@
 		box-sizing: border-box;
 		overflow: hidden;
 
+		& * [class*='__container'] {
+			padding: 0;
+		}
+
 		@media (max-width: $w_mob_tbl) {
 			padding-left: 0;
 			width: 100%;
