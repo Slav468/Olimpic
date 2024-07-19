@@ -490,6 +490,7 @@ if (document.getElementById('slider')) {
 	const rangeMinValue = +inputRangeMin.getAttribute('min');
 	const inputRangeMax = document.getElementById('maxCost');
 	const rangeMaxValue = +inputRangeMax.getAttribute('max');
+	const pageMaxValue = +inputRangeMax.getAttribute('data-max-value');
 	const inputs = [inputRangeMin, inputRangeMax];
 
 	noUiSlider.create(slider, {
@@ -497,8 +498,8 @@ if (document.getElementById('slider')) {
 		behaviour: 'tap',
 		connect: true,
 		range: {
-			min: rangeMinValue,
-			max: rangeMaxValue,
+			min: 0,
+			max: pageMaxValue,
 		},
 		tooltips: [true, wNumb({ decimals: 0 })],
 		format: wNumb({

@@ -47,6 +47,7 @@
 					/>
 				</svg>
 			</div>
+
 			<div class="filter__sort filter-sort">
 				<div class="filter-sort__trigger trigger">
 					<div class="filter-sort__svg sort-svg">
@@ -97,11 +98,16 @@
 				</div>
 
 				<div class="filter-sort__buttons filter-sort__drop">
-					<button type="button" class="filter-sort__button">цене</button>
+					<button type="button" class="filter-sort__button">
+						цена (убывание)
+					</button>
+					<button type="button" class="filter-sort__button">
+						цена (возрастание)
+					</button>
 					<button type="button" class="filter-sort__button filtered">
 						популярности
 					</button>
-					<button type="button" class="filter-sort__button">скидке</button>
+					<button type="button" class="filter-sort__button">скидка</button>
 				</div>
 			</div>
 		</div>
@@ -120,7 +126,7 @@
 									type="number"
 									class="filter-inputs__input"
 									id="minCost"
-									min="0"
+									min="200"
 								/>
 							</div>
 							<div class="filter-inputs__item">
@@ -131,6 +137,7 @@
 									id="maxCost"
 									min="1"
 									max="1000"
+									data-max-value="20000"
 								/>
 							</div>
 						</div>
