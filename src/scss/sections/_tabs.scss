@@ -183,4 +183,61 @@
 			min-width: fit-content;
 		}
 	}
+	&__reviews {
+	}
+}
+
+.tab-reviews {
+	&__plank {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	&__photo {
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+	}
+
+	&__list {
+	}
+}
+
+.tab-plank {
+	&__title {
+		margin: 0;
+	}
+	&__item {
+		display: flex;
+		align-items: center;
+		gap: 15px;
+	}
+	&__quantity {
+		padding: rem(5);
+		border: 1px solid var(--cardBorder);
+		border-radius: var(--radius5);
+		overflow: hidden;
+	}
+}
+
+.tab-photo {
+	// .tab-photo__item
+	&__title {
+		margin: 0;
+	}
+
+	&__list {
+		display: flex;
+		flex-wrap: nowrap;
+		gap: 16px;
+	}
+
+	&__item {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: rem(125);
+		height: rem(125);
+	}
 }
