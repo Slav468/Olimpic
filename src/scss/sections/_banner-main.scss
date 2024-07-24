@@ -161,9 +161,13 @@
 		&-content {
 			display: flex;
 			flex-direction: column;
+			display: flex;
+			flex-direction: column;
 			justify-content: center;
 			gap: rem(25);
+
 			padding-left: rem(110);
+			box-sizing: border-box;
 			position: relative;
 			z-index: 6;
 
@@ -189,8 +193,8 @@
 			}
 			@media (max-width: rem(568)) {
 				padding-left: rem(30);
-				padding-top: 20%;
-				padding-bottom: 20%;
+				padding-top: 25%;
+				padding-bottom: 15%;
 			}
 
 			@media (max-width: rem(360)) {
