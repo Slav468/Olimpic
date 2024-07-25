@@ -82,6 +82,7 @@
 
 .services-banner {
 	position: relative;
+	margin-bottom: 30px;
 
 	& + .serv-page {
 		padding-top: 30px;
@@ -212,7 +213,7 @@
 	width: 100%;
 	position: relative;
 	z-index: 3;
-	margin-top: -50px;
+	margin-top: -80px;
 	flex-wrap: nowrap !important;
 	overflow: visible !important;
 

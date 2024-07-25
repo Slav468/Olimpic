@@ -353,7 +353,7 @@
 			display: inline-flex;
 			align-items: center;
 			margin-bottom: 0;
-			color: var(--buttonBlock);
+			color: var(--color-btn);
 			font-size: var(--font15);
 
 			@media (max-width: $w_mob_tbl) {
@@ -361,10 +361,10 @@
 			}
 
 			a {
-				color: var(--color-bred);
+				color: var(--textLight);
 
 				&:hover {
-					color: var(--buttonBlock);
+					color: var(--color-btn);
 				}
 			}
 
@@ -378,6 +378,15 @@
 					color: var(--color-text);
 				}
 			}
+		}
+	}
+
+	&_white {
+		& ul li a {
+			color: var(--c-white);
+		}
+		& ul li + li:before {
+			color: var(--c-white);
 		}
 	}
 }
@@ -1066,7 +1075,6 @@
 	&_tw {
 		padding: 0;
 		border-radius: 0;
-		background: var(--body);
 		border: none;
 
 		li {
