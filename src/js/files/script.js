@@ -14,7 +14,6 @@ import '../wNumb.js';
 import * as noUiSlider from 'nouislider';
 import 'nouislider/dist/nouislider.css';
 
-console.log(isMobile, flsModules);
 document.addEventListener('DOMContentLoaded', () => {
 	const EMAIL_PATTERN = new RegExp(/[a-z0-9._%+-]+@[a-z0-9.-]+.[a-z]{2,4}$/);
 	const PHONE_PATTERN = new RegExp(
@@ -50,8 +49,6 @@ document.addEventListener('DOMContentLoaded', () => {
 			const target = e.currentTarget;
 			target.parentNode.classList.add('op');
 			header.classList.add('drp');
-
-			console.log('click');
 		});
 	});
 
@@ -104,8 +101,6 @@ document.addEventListener('DOMContentLoaded', () => {
 				let currentFileName = '';
 				const spanText =
 					e.currentTarget.nextElementSibling.querySelector('span');
-
-				console.log(spanText);
 
 				if (e.currentTarget.files.length > 0) {
 					const fileName = e.currentTarget.files[0].name;
@@ -212,7 +207,6 @@ document.addEventListener('DOMContentLoaded', () => {
 	// 		});
 
 	// 		const result = await response.json();
-	// 		console.log(result);
 	// 	}
 
 	// 	postFormData(formData);
@@ -366,11 +360,7 @@ document.addEventListener('DOMContentLoaded', () => {
 			svg.addEventListener('click', e => {
 				const target = e.currentTarget;
 				const drop = target.closest('.drop-list__item');
-
 				drop.classList.toggle('active');
-
-				console.log(target);
-				console.log(drop);
 			});
 		});
 	}
