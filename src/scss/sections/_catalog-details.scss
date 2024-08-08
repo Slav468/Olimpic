@@ -67,7 +67,7 @@
 				align-items: center;
 				gap: rem(10);
 				cursor: pointer;
-
+				background: rgba(255, 255, 255, 0.9);
 				&:hover {
 					& svg {
 						& path {
@@ -78,7 +78,6 @@
 						color: var(--buttonBlock);
 					}
 				}
-				background: rgba(255, 255, 255, 0.9);
 			}
 		}
 	}

@@ -50,11 +50,6 @@ html {
 	--doc-padding: 40px;
 	--doc-font-size: 16px;
 
-	@media (max-width: $w_mob_tbl) {
-		--doc-padding: 20px;
-		--doc-font-size: 14px !important;
-	}
-
 	// --body: #464646;
 	--body: #ffffff;
 	--headerMenu: #242424;
@@ -150,4 +145,8 @@ html {
 	--radius5: 5px;
 	--radius6: 6px;
 	--radius8: 8px;
+	@media (max-width: $w_mob_tbl) {
+		--doc-padding: 20px;
+		--doc-font-size: 14px !important;
+	}
 }

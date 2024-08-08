@@ -188,23 +188,20 @@
 
 		&-holder {
 			display: none;
+			width: 100%;
+			padding: 10px;
+			position: absolute;
+			top: 50px;
+			left: 0;
+			z-index: 3;
+			background: var(--c-white);
+			border-radius: var(--radius8);
+			border: 1px solid var(--color-border3);
 
 			.opn & {
 				display: flex;
 				flex-direction: column;
 			}
-
-			width: 100%;
-			padding: 10px;
-
-			position: absolute;
-			top: 50px;
-			left: 0;
-			z-index: 3;
-
-			background: var(--c-white);
-			border-radius: var(--radius8);
-			border: 1px solid var(--color-border3);
 
 			& .header-concept__info-item {
 				border: none;

@@ -315,14 +315,12 @@
 		border: 1px solid var(--product-not-available);
 		border-radius: var(--radius3);
 		padding: rem(1) rem(4);
-
 		font-weight: 500;
 		font-size: var(--font12);
+		color: var(--c-white);
 		@media (max-width: 1200px) {
 			font-size: var(--font10);
 		}
-
-		color: var(--c-white);
 	}
 
 	&__description {

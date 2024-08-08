@@ -133,23 +133,19 @@
 			gap: rem(10);
 			@media screen and (min-width: $w_mob_tbl) and (max-width: 1200px) {
 				display: none;
-
-				.opn & {
-					display: flex;
-					flex-direction: column;
-				}
-
 				width: 95%;
 				padding: 15px;
-
 				position: absolute;
 				top: 50px;
 				left: 0;
 				z-index: 3;
-
 				background: var(--c-white);
 				border-radius: var(--radius8);
 				border: 1px solid var(--color-border3);
+				.opn & {
+					display: flex;
+					flex-direction: column;
+				}
 
 				.header__info-item {
 					border: none;
