@@ -272,7 +272,6 @@ document.addEventListener('DOMContentLoaded', () => {
 	}
 
 	// Filter open
-
 	function openFilter() {
 		const filter = document.querySelector('.filter');
 
@@ -524,3 +523,19 @@ if (document.getElementById('slider')) {
 Fancybox.bind('[data-fancybox]', {
 	// Your custom options
 });
+
+// Button hover effect
+// https://codepen.io/kjbrum/pen/wBBLXx
+// function hoverOnMouse(buttons) {
+// 	buttons.forEach(button => {
+// 		button.addEventListener('mouseenter', event => {
+// 			const target = event.currentTarget;
+// 			let parentOffset = target.getBoundingClientRect();
+// 			let relX = event.clientX - parentOffset.x;
+// 			let relY = event.clientY - parentOffset.y;
+// 			const hoverElement = target.querySelector('span');
+// 			hoverElement.style.cssText = `top:${relY}px; left:${relX}px; `;
+// 		});
+// 	});
+// }
+// hoverOnMouse(buttons);
