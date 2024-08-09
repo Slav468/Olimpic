@@ -1,0 +1,41 @@
+[class^='button'] {
+	position: relative;
+	z-index: 1;
+	padding: 15px 100px;
+	display: flex;
+	overflow: hidden;
+	border: 1px solid hsl(226, 70%, 54%);
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.button {
+	background-color: hsl(226, 70%, 54%);
+	color: #ffffff;
+	align-self: flex-start;
+	transition:
+		width 1.5s ease-in,
+		height 1.5s ease-in;
+	& span {
+		position: absolute;
+		display: block;
+		width: 0;
+		height: 0;
+		border-radius: 100%;
+		background-color: rgba(255, 255, 255, 0.2);
+		transition:
+			width 1.5s ease-in,
+			height 1.5s ease-in;
+		transform: translate(-50%, -50%);
+		z-index: -1;
+
+		&:hover {
+			width: 250%;
+			height: 300px;
+		}
+	}
+
+	&:active {
+		background-color: red;
+	}
+}
