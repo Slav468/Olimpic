@@ -1,0 +1,11 @@
+flsStartTemplate/
+package-lock.json
+node_modules/
+phpmailer/
+# .gitignore
+dist/
+Source/
+version.json
+undefined
+**/*.zip
+**/*.rar
