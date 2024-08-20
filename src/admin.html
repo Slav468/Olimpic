@@ -11,30 +11,18 @@
 				<div class="bread">
 					<ul>
 						<li><a href="#">Главная</a></li>
-						<li><a href="#">О клубе</a></li>
-						<li>Администрация</li>
+						<li><a href="#">О компании</a></li>
+						<li>Наши сотрудники</li>
 					</ul>
 
-					<h1>Администрация</h1>
+					<h1>Наши сотрудники</h1>
 				</div>
 			</div>
 
 			<section class="main">
 				<div class="main__container">
 					<div class="main__inner admin__content-page">
-						<div class="main__menu">
-							<div class="menu">
-								<a href="#" class="menu__link">О клубе</a>
-								<a href="#" class="menu__link">История клуба</a>
-								<a href="#" class="menu__link active">Администрация</a>
-								<a href="#" class="menu__link">Сертификаты</a>
-								<a href="#" class="menu__link">Вакансии</a>
-								<a href="#" class="menu__link">Отзывы</a>
-								<a href="#" class="menu__link">Правила клуба</a>
-								<a href="#" class="menu__link">Публичный договор</a>
-								<a href="#" class="menu__link">Политика конфиденциальности</a>
-							</div>
-						</div>
+						@@include('html/elements/_simple-aside-menu.htm',{})
 
 						<div class="main__content">@@include('html/_admin.htm',{})</div>
 					</div>
