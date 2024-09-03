@@ -171,7 +171,7 @@
 			color: var(--text);
 			position: relative;
 			text-transform: uppercase;
-			border: 2px solid var(--color-btn);
+			border: 2px solid var(--buttonBlock);
 			border-radius: var(--radius8);
 			cursor: pointer;
 
@@ -713,6 +713,7 @@
 					font-weight: 600;
 					color: var(--color-white);
 					font-size: var(--font14);
+					text-wrap: nowrap;
 
 					@media (max-width: rem(1130)) {
 						font-weight: 500;
@@ -732,20 +733,24 @@
 				& .ar {
 					width: 7px;
 					height: 7px;
-
-					background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNyIgaGVpZ2h0PSI2IiB2aWV3Qm94PSIwIDAgNyA2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNMi44NDAyNSA1Ljc3ODQ3QzIuODA2NDIgNS43NDQ1NyAyLjY2MTc1IDUuNjE2NTYgMi41NDI3NSA1LjQ5NzMyQzEuNzk0MzMgNC43OTgyNSAwLjU2OTMzMyAyLjk3NDU3IDAuMTk1NDE3IDIuMDIwMDdDMC4xMzUzMzMgMS44NzUxMSAwLjAwODE2NjY3IDEuNTA4NjIgMCAxLjMxMjgxQzAgMS4xMjUxOCAwLjA0MiAwLjk0NjMyMyAwLjEyNzE2NyAwLjc3NTY0NUMwLjI0NjE2NyAwLjU2Mjg4NCAwLjQzMzQxNyAwLjM5MjIwNyAwLjY1NDUgMC4yOTg2ODVDMC44MDc5MTcgMC4yMzg0OCAxLjI2NyAwLjE0NDk1OSAxLjI3NTE3IDAuMTQ0OTU5QzEuNzc3NDIgMC4wNTE0MzY5IDIuNTkzNSAwIDMuNDk1MzMgMEM0LjM1NDU4IDAgNS4xMzc0MiAwLjA1MTQzNjkgNS42NDcyNSAwLjEyODAwOEM1LjY1NTQyIDAuMTM2Nzc1IDYuMjI1OTIgMC4yMzAyOTcgNi40MjEzMyAwLjMzMjU4NkM2Ljc3ODMzIDAuNTIwMjE0IDcgMC44ODY3MDIgNyAxLjI3ODkxVjEuMzEyODFDNi45OTEyNSAxLjU2ODI0IDYuNzY5NTggMi4xMDU0MSA2Ljc2MTQyIDIuMTA1NDFDNi4zODY5MiAzLjAwODQ4IDUuMjIyIDQuNzkwMDYgNC40NDc5MiA1LjUwNjA5QzQuNDQ3OTIgNS41MDYwOSA0LjI0OSA1LjcwNzc1IDQuMTI0NzUgNS43OTU0MkMzLjk0NjI1IDUuOTMyMiAzLjcyNTE3IDYgMy41MDQwOCA2QzMuMjU3MzMgNiAzLjAyNzUgNS45MjM0MyAyLjg0MDI1IDUuNzc4NDdaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K');
-					background-repeat: no-repeat;
-					background-position: center;
 					transition: 0.3s;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					& svg {
+						path {
+							fill: var(--c-white);
+						}
+					}
 
 					@media (max-width: $w_mob_tbl) {
-						height: 20px;
 						z-index: 3;
-
-						filter: brightness(0);
-						background-position: center right;
-
-						background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNSIgaGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgNSA3IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNNSAzLjVMMC41IDAuNDY4OTExVjYuNTMxMDlMNSAzLjVaIiBmaWxsPSIjMzMzMzMzIi8+Cjwvc3ZnPgo=');
+						& svg {
+							transform: rotate(-90deg);
+							path {
+								fill: var(--c-black);
+							}
+						}
 					}
 				}
 
@@ -758,7 +763,7 @@
 
 					&:hover {
 						a {
-							color: var(--color-btn);
+							color: var(--buttonBlock);
 						}
 						& > ul {
 							display: block;
@@ -770,7 +775,11 @@
 
 						.ar {
 							transform: rotate(180deg);
-							background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSI3IiB2aWV3Qm94PSIwIDAgOCA3IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cGF0aCBkPSJNMy4xMjE2IDYuMjc4NDdDMy4wODY4IDYuMjQ0NTcgMi45MzggNi4xMTY1NiAyLjgxNTYgNS45OTczMkMyLjA0NTggNS4yOTgyNSAwLjc4NTc5NSAzLjQ3NDU3IDAuNDAxMTk1IDIuNTIwMDdDMC4zMzkzOTUgMi4zNzUxMSAwLjIwODU5NSAyLjAwODYyIDAuMjAwMTk1IDEuODEyODFDMC4yMDAxOTUgMS42MjUxOCAwLjI0MzM5NSAxLjQ0NjMyIDAuMzMwOTk1IDEuMjc1NjVDMC40NTMzOTUgMS4wNjI4OCAwLjY0NTk5NSAwLjg5MjIwNyAwLjg3MzM5NSAwLjc5ODY4NUMxLjAzMTIgMC43Mzg0OCAxLjUwMzQgMC42NDQ5NTkgMS41MTE4IDAuNjQ0OTU5QzIuMDI4NCAwLjU1MTQzNyAyLjg2NzggMC41IDMuNzk1NCAwLjVDNC42NzkxOSAwLjUgNS40ODQ0IDAuNTUxNDM3IDYuMDA4NzkgMC42MjgwMDhDNi4wMTcxOSAwLjYzNjc3NSA2LjYwNCAwLjczMDI5NyA2LjgwNSAwLjgzMjU4NkM3LjE3MjE5IDEuMDIwMjEgNy40MDAyIDEuMzg2NyA3LjQwMDIgMS43Nzg5MVYxLjgxMjgxQzcuMzkxMTkgMi4wNjgyNCA3LjE2MzE5IDIuNjA1NDEgNy4xNTQ3OSAyLjYwNTQxQzYuNzY5NTkgMy41MDg0OCA1LjU3MTM5IDUuMjkwMDYgNC43NzUyIDYuMDA2MDlDNC43NzUyIDYuMDA2MDkgNC41NzA2IDYuMjA3NzUgNC40NDI4IDYuMjk1NDJDNC4yNTkyIDYuNDMyMiA0LjAzMTggNi41IDMuODA0MzkgNi41QzMuNTUwNiA2LjUgMy4zMTQyIDYuNDIzNDMgMy4xMjE2IDYuMjc4NDdaIiBmaWxsPSIjRUQwMDA2Ii8+Cjwvc3ZnPgo=');
+							& svg {
+								path {
+									fill: var(--buttonBlock);
+								}
+							}
 						}
 					}
 				}
@@ -877,7 +886,7 @@
 							font-weight: 600 !important;
 
 							&:hover {
-								color: var(--color-btn) !important;
+								color: var(--buttonBlock) !important;
 							}
 						}
 

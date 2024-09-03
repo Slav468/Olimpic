@@ -1,0 +1,173 @@
+.service {
+	width: 100%;
+
+	&__content {
+		position: relative;
+	}
+
+	&__list {
+		width: 100%;
+		display: flex;
+		flex-wrap: wrap;
+		gap: rem(20);
+	}
+
+	&__cell {
+		width: calc((100% - rem(60)) / 4);
+		height: rem(391);
+		border-radius: var(--radius8);
+		border: 1px solid $borderCard;
+		margin-bottom: rem(5);
+		overflow: hidden;
+		display: flex;
+		flex-direction: column;
+		gap: rem(20);
+
+		@media (max-width: rem(1440)) {
+			width: calc((100% - 40px) / 3);
+		}
+		@media (max-width: rem(1000)) {
+			width: calc((100% - 20px) / 2);
+		}
+
+		@media (max-width: rem(598)) {
+			width: 100%;
+		}
+
+		img {
+			display: flex;
+			width: 100%;
+			transition: 0.3s;
+			object-fit: cover;
+		}
+
+		&:hover {
+			box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+		}
+	}
+
+	&__img {
+		&-wrap {
+			width: 100%;
+			height: percent(216, 391);
+			overflow: hidden;
+			display: flex;
+		}
+	}
+
+	&__link {
+		display: flex;
+		width: 100%;
+	}
+
+	&__item {
+		&-wrap {
+			padding: 0 rem(14);
+			overflow: hidden;
+			width: 100%;
+			height: auto;
+			display: flex;
+			flex-direction: column;
+			gap: rem(10);
+			align-self: flex-start;
+			border-radius: var(--radius8);
+
+			@media (max-width: rem(1300)) {
+				padding: rem(16) rem(14) rem(8);
+				gap: rem(8);
+			}
+			& h3 {
+				margin: 0;
+				font-size: rem(16);
+				font-weight: 600;
+				line-height: 19.5px;
+
+				display: inline-flex;
+				height: rem(40);
+				overflow: hidden;
+				@media (max-width: rem(1440)) {
+					font-size: rem(14);
+				}
+			}
+			& .text_card {
+				max-height: rem(100);
+				overflow: hidden;
+				text-overflow: ellipsis;
+				@media (max-width: rem(991)) {
+					max-height: rem(95);
+				}
+			}
+
+			& .price {
+				@media (max-width: rem(598)) {
+					align-self: center;
+				}
+			}
+		}
+	}
+
+	&__buttons {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: rem(20);
+		margin-bottom: rem(20);
+		& .button {
+			padding: rem(11) rem(23);
+			min-height: rem(40);
+			font-weight: 600;
+			font-size: rem(14);
+		}
+		& .button:first-child {
+			width: percent(148, 410);
+		}
+	}
+
+	& .button {
+		@media (max-width: rem(1440)) {
+			font-size: var(--font12);
+		}
+	}
+
+	& .btn_card {
+		align-self: center;
+		margin-bottom: rem(16);
+		@media (max-width: rem(1440)) {
+		}
+	}
+
+	&__descr {
+		display: flex;
+		flex-direction: column;
+		gap: rem(30);
+		@media (max-width: rem(991)) {
+			order: -1;
+		}
+	}
+
+	&__title {
+		margin: 0;
+		font-weight: 500;
+		font-size: var(--font22);
+
+		@media (max-width: rem(1440)) {
+			font-size: var(--font18);
+		}
+		@media (max-width: rem(991)) {
+			display: none;
+		}
+	}
+
+	&__text {
+		font-weight: 400;
+		font-size: var(--font16);
+		line-height: 137%;
+
+		@media (max-width: rem(1440)) {
+			font-size: var(--font14);
+		}
+		@media (max-width: rem(360)) {
+			font-size: var(--font12);
+		}
+	}
+}

@@ -243,21 +243,20 @@
 	}
 
 	&__menu {
-		width: 305px;
-		background-color: var(--menu);
-		flex-shrink: 0;
-		border: 1px solid var(--menuBorder);
-		border-radius: var(--radius8);
-
-		@media (max-width: $w_tab) {
-			width: 100%;
-		}
-
-		@media (max-width: $w_mob_tbl) {
-		}
+		display: flex;
 
 		.accordion {
-			border: none;
+			position: sticky;
+			min-height: 40px;
+			width: 305px;
+			background-color: var(--menu);
+			flex-shrink: 0;
+			border: 1px solid var(--menuBorder);
+			border-radius: var(--radius8);
+
+			@media (max-width: $w_tab) {
+				width: 100%;
+			}
 
 			&__title {
 				font-size: rem(14);

@@ -299,6 +299,12 @@
 		@media (max-width: rem(420)) {
 			gap: rem(20);
 		}
+
+		& .price {
+			flex-direction: column;
+			gap: 0;
+			align-items: flex-start;
+		}
 	}
 
 	&__details-img {

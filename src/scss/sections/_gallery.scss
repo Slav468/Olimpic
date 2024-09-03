@@ -10,21 +10,24 @@
 		position: relative;
 		display: flex;
 		width: 100%;
+		height: rem(120);
 	}
 	&__slide {
 		display: flex;
 		align-items: center;
-		&.swiper-slide {
-			height: auto;
-			width: auto;
-		}
+		width: 185px;
+		height: auto;
 	}
 	&__slider-item {
 		display: flex;
+		justify-content: center;
+		height: 100%;
+		width: 100%;
 
 		& img {
+			display: flex;
 			max-width: 100%;
-			width: 185px;
+			object-fit: contain;
 		}
 	}
 }

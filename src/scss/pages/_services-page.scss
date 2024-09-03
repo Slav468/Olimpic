@@ -83,6 +83,9 @@
 .services-banner {
 	position: relative;
 	margin-bottom: 30px;
+	@media (max-width: $tablet) {
+		margin-bottom: rem(15);
+	}
 
 	& + .serv-page {
 		padding-top: 30px;
@@ -213,13 +216,9 @@
 	width: 100%;
 	position: relative;
 	z-index: 3;
-	margin-top: -80px;
 	flex-wrap: nowrap !important;
 	overflow: visible !important;
 
-	@media (max-width: rem(1300)) {
-		margin-top: rem(-15);
-	}
 	@media (max-width: rem(991)) {
 		margin: 0;
 		flex-wrap: nowrap !important;
@@ -286,6 +285,9 @@
 			justify-content: center;
 			gap: rem(20);
 		}
+		@media (max-width: rem(450)) {
+			flex-direction: column;
+		}
 		@media (max-width: rem(360)) {
 			padding: rem(20) rem(0);
 			& .button {
@@ -326,12 +328,16 @@
 		}
 
 		&-price {
-			// padding: 0 20px;
 			box-sizing: border-box;
-
 			font-weight: 600;
 			white-space: nowrap;
 			color: var(--color-text);
+
+			& .price {
+				flex-direction: column;
+				gap: 0;
+				align-items: flex-start;
+			}
 
 			@media (max-width: $w_mob_tbl) {
 				padding: 20px 0;

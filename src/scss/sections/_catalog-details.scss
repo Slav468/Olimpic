@@ -10,6 +10,15 @@
 		margin: 0;
 	}
 
+	& .teaser {
+		&__row {
+			justify-content: space-around;
+		}
+		&__cell {
+			width: percent(255, 1700);
+		}
+	}
+
 	& .rating {
 		&__reviews-link {
 			@media (max-width: 1200px) {

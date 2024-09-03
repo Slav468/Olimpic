@@ -1,4 +1,4 @@
-// base
+// Base
 @import '_header';
 @import '_header-concept';
 @import '_banner-main';
@@ -27,8 +27,7 @@
 @import '_news';
 @import '_news-page';
 @import '_map';
-@import '_halls';
-@import '_hall-universal';
+@import '_project-details';
 @import '_vacancies';
 @import '_contacts';
 @import '_corporate';
@@ -40,6 +39,7 @@
 @import '_gallery';
 @import '_partners-page';
 @import '_projects-page';
+@import '_projectsStyle';
 @import '_formalization';
 
 // Olympic 2
@@ -51,6 +51,7 @@
 @import '_directions-concept';
 @import '_directions-slider';
 @import '_services-concept';
+@import '_service';
 @import '_sectionForm.scss';
 
 // Catalog
@@ -63,7 +64,7 @@
 @import '_accompany';
 @import '_basket-page';
 
-// General Scss
+// Elements
 @import '_mobile-menu';
 @import '_button-link';
 @import '_aside-menu';

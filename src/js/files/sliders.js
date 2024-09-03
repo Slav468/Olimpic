@@ -80,7 +80,6 @@ function initSliders() {
 		});
 		const conceptBannerSlider = new Swiper('.js-banner-concept-slider', {
 			modules: [Navigation, Pagination, Autoplay],
-			spaceBetween: 1,
 			slidesPerView: 1,
 			navigation: {
 				nextEl: '.js-banner-concept-slider-next',
@@ -268,38 +267,12 @@ function initSliders() {
 		});
 		const partnersSlider = new Swiper('.partners__slider', {
 			modules: [Navigation, Pagination, FreeMode, Scrollbar],
-			slidesPerView: 2,
+			slidesPerView: 'auto',
 			freeMode: true,
 			spaceBetween: 16,
 			scrollbar: {
 				el: '.partners__scrollbar',
 				hide: false,
-			},
-			breakpoints: {
-				1400: {
-					spaceBetween: 16,
-					slidesPerView: 7,
-				},
-				1301: {
-					spaceBetween: 16,
-					slidesPerView: 5,
-				},
-				1201: {
-					spaceBetween: 16,
-					slidesPerView: 4,
-				},
-				991: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-				860: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-				450: {
-					spaceBetween: 8,
-					slidesPerView: 2,
-				},
 			},
 		});
 		const reviewsSwiper = new Swiper('.reviews-main__slider', {
@@ -314,20 +287,12 @@ function initSliders() {
 			breakpoints: {
 				1401: {
 					spaceBetween: 16,
-					slidesPerView: 3,
+					slidesPerView: 2,
 				},
 				1201: {
 					slidesPerView: 2,
 				},
-				991: {
-					slidesPerView: 2,
-				},
-				860: {
-					spaceBetween: 16,
-					slidesPerView: 2,
-				},
 				450: {
-					spaceBetween: 8,
 					slidesPerView: 1,
 				},
 			},
@@ -413,20 +378,6 @@ function initSliders() {
 			scrollbar: {
 				el: '.trainer__scrollbar',
 				hide: false,
-			},
-			breakpoints: {
-				1301: {
-					spaceBetween: 34,
-					slidesPerView: 4,
-				},
-				1201: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
-				991: {
-					spaceBetween: 16,
-					slidesPerView: 3,
-				},
 			},
 		});
 		const clubCardSlider = new Swiper('.club-card__slider', {
@@ -548,7 +499,7 @@ function initSliders() {
 			slidesPerView: 'auto',
 			spaceBetween: 16,
 			threshold: 5,
-			mousewheel: true,
+			// mousewheel: true,
 			pagination: {
 				el: '.product-slider__pagination',
 			},

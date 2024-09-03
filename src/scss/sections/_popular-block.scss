@@ -1,4 +1,30 @@
 .popular-link {
+	&_request {
+		& .popular-link {
+			&__button {
+				display: flex;
+				width: fit-content;
+				border: 1px solid var(--buttonBlock);
+				background-color: var(--buttonBlock);
+				color: var(--c-white);
+				border-radius: var(--radius8);
+				& a {
+					padding: 13px 24px;
+				}
+				&:hover {
+					border: 1px solid var(--cardBorder);
+					background-color: var(--c-white);
+					& .button {
+						color: var(--buttonBlock);
+					}
+				}
+			}
+			&__text {
+				text-decoration: underline;
+			}
+		}
+	}
+
 	&__holder {
 		display: flex;
 		width: 100%;
@@ -33,6 +59,27 @@
 		@media (max-width: rem(991)) {
 			min-width: fit-content;
 			margin-bottom: 5px;
+		}
+	}
+	&__button {
+		display: flex;
+		width: fit-content;
+		border: 1px solid var(--buttonBlock);
+		background-color: var(--buttonBlock);
+		color: var(--c-white);
+		border-radius: var(--radius8);
+		& a {
+			padding: 18px 24px;
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 140%;
+		}
+		&:hover {
+			border: 1px solid var(--cardBorder);
+			background-color: var(--c-white);
+			& a {
+				color: var(--buttonBlock);
+			}
 		}
 	}
 	&__item {

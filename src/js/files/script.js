@@ -539,3 +539,40 @@ Fancybox.bind('[data-fancybox]', {
 // 	});
 // }
 // hoverOnMouse(buttons);
+
+// jQuery(document).ready(function ($) {
+// 	var $window = $(window), // Основное окно
+// 		$target = $('#fixed_scroll'), // Блок, который нужно фиксировать при прокрутке
+// 		$bottom = $('#footer'), // Нижний блок, за который нельзя заходить
+// 		$top = $target.offset().top, // Определяем координаты верха нужного блока
+// 		$height = $top + $target.outerHeight(), // Определяем координаты низа $target блока // Блок, который нужно фиксировать при прокрутке
+// 		$bottom = $bottom.offset().top; // Определяем координаты низа нижнего блока // Нижний блок, за который нельзя заходить
+
+// 	$window.on('scroll', function () {
+// 		// Как далеко вниз прокрутили страницу
+// 		var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+// 		// Если прокрутили скролл ниже макушки нужного блока, но не ниже нижнего блока, включаем ему фиксацию
+// 		if (scrollTop > $top && scrollTop + $height < $bottom) {
+// 			$target.css({
+// 				position: 'fixed',
+// 				top: '0px',
+// 				//width : '1%', // Может пригодиться, если блок не имеет чёткого width
+// 			});
+
+// 			// Докрутили до низа
+// 		} else if (scrollTop > $top && scrollTop + $height > $bottom) {
+// 			// Координата верха: куда нельзя заходить - минус верх - минус высота блока рекламы
+// 			var top = $bottom - scrollTop - $height;
+
+// 			$target.css({
+// 				position: 'fixed',
+// 				top: top,
+// 			});
+// 		}
+// 		// Иначе возвращаем всё назад
+// 		else {
+// 			$target.attr('style', '');
+// 		}
+// 	});
+// });

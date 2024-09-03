@@ -2,10 +2,8 @@
 	&__row {
 		display: flex;
 		gap: rem(20);
-		@media (max-width: rem(1300)) {
-			flex-direction: column;
-			margin-bottom: rem(70);
-			gap: rem(16);
+		@media (max-width: 1470px) {
+			flex-direction: column-reverse;
 		}
 	}
 
@@ -19,11 +17,7 @@
 		& .button {
 			width: fit-content;
 			@media (max-width: rem(1300)) {
-				margin-top: 15px;
-				position: absolute;
-				left: 50%;
-				transform: translateX(-50%);
-				bottom: 0;
+				align-self: center;
 			}
 
 			@media (max-width: rem(991)) {
@@ -32,12 +26,8 @@
 			}
 		}
 	}
-	.directions {
-		// &__row {
-		// 	display: flex;
-		// 	flex-wrap: wrap;
-		// }
 
+	.directions {
 		&__cell {
 			width: 25%;
 			padding: 0 10px;
@@ -55,28 +45,6 @@
 			gap: rem(20);
 		}
 
-		&__list {
-			display: flex;
-			flex-direction: column;
-			flex-wrap: wrap;
-			gap: rem(10);
-
-			@media (max-width: $w_mob_tbl) {
-				flex-wrap: nowrap;
-				justify-content: flex-start;
-				flex-direction: row;
-				overflow: auto;
-			}
-			&-wrap {
-				display: flex;
-				width: 100%;
-				gap: rem(20);
-				@media (max-width: rem(991)) {
-					width: fit-content;
-				}
-			}
-		}
-
 		&__item {
 			padding: 0 0 rem(15) rem(15);
 			height: rem(220);
@@ -89,23 +57,13 @@
 			box-sizing: border-box;
 			transition: 0.3s;
 			border-radius: var(--radius8);
-
-			@media (max-width: rem(1440)) {
-				height: rem(185);
-			}
-
-			@media (min-width: rem(320)) {
-				width: rem(330);
-				margin-bottom: rem(5);
-			}
-			@media (min-width: rem(992)) {
-				width: calc((100% - 20px) / 2);
-			}
+			grid-column: span 4;
 
 			&.small {
-				@media (min-width: rem(320)) {
-					width: rem(330);
-				}
+				grid-column: span 2;
+				// @media (min-width: rem(320)) {
+				// 	width: rem(330);
+				// }
 
 				& a {
 					z-index: 5;
@@ -295,5 +253,30 @@
 				}
 			}
 		}
+	}
+}
+
+#service-concept {
+	display: grid;
+	grid-template-columns: repeat(8, 1fr);
+	grid-template-rows: repeat(2, 1fr);
+	gap: 20px;
+
+	& .directions__item {
+		@media (max-width: rem(991)) {
+			min-width: rem(553);
+			margin-bottom: rem(5);
+		}
+	}
+	& .directions__item.small {
+		@media (max-width: rem(991)) {
+			min-width: rem(266);
+		}
+	}
+
+	@media (max-width: rem(991)) {
+		display: flex;
+		flex-wrap: nowrap;
+		overflow: auto;
 	}
 }

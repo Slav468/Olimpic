@@ -57,6 +57,21 @@
 		height: 100%;
 		overflow: hidden;
 		position: relative;
+		min-height: rem(710);
+		@media (max-width: rem(1300)) {
+			min-height: 685px;
+		}
+		@media (max-width: rem(991)) {
+			min-height: 583px;
+		}
+		@media (max-width: rem(768)) {
+			min-height: 404px;
+		}
+
+		@media (max-width: rem(568)) {
+			min-height: fit-content;
+			height: 100%;
+		}
 
 		.swiper-button-pagination {
 			width: 100%;
@@ -100,25 +115,8 @@
 			position: relative;
 			overflow: hidden;
 			height: 100%;
-			min-height: rem(710);
-
 			display: flex;
 			align-items: center;
-
-			@media (max-width: rem(1300)) {
-				min-height: 685px;
-			}
-			@media (max-width: rem(991)) {
-				min-height: 583px;
-			}
-			@media (max-width: rem(768)) {
-				min-height: 404px;
-			}
-
-			@media (max-width: rem(568)) {
-				min-height: fit-content;
-				height: 100%;
-			}
 
 			&:before {
 				content: '';
@@ -131,7 +129,7 @@
 				left: 0;
 				z-index: 2;
 
-				background: rgba(0, 0, 0, 0.6);
+				background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0, #000 100%);
 			}
 		}
 
@@ -159,12 +157,14 @@
 		}
 
 		&-content {
+			width: 100%;
 			display: flex;
 			flex-direction: column;
 			justify-content: center;
 			gap: rem(25);
 
 			padding-left: rem(110);
+			padding-right: rem(40);
 			box-sizing: border-box;
 			position: relative;
 			z-index: 6;
@@ -187,6 +187,8 @@
 
 			@media (max-width: $w_mob_tbl) {
 				padding-left: rem(70);
+				padding-right: rem(30);
+				width: 100%;
 				align-self: center;
 			}
 			@media (max-width: rem(568)) {
@@ -262,35 +264,6 @@
 				gap: rem(15);
 			}
 		}
-
-		// .button {
-		// 	position: absolute;
-		// 	bottom: rem(161);
-		// 	left: rem(62);
-		// 	z-index: 5;
-		// 	@media (max-width: rem(1440)) {
-		// 		left: rem(35);
-		// 		bottom: rem(155);
-		// 	}
-
-		// 	@media (max-width: rem(1300)) {
-		// 		bottom: 20%;
-		// 	}
-		// 	@media (max-width: rem(1097)) {
-		// 		bottom: 15%;
-		// 	}
-		// 	@media (max-width: rem(530)) {
-		// 		bottom: 25%;
-		// 	}
-		// 	@media (max-width: rem(360)) {
-		// 		padding: rem(5) rem(15);
-		// 		font-weight: 700;
-		// 		font-size: 14px;
-		// 		line-height: 129%;
-		// 		bottom: 15%;
-		// 		left: 4%;
-		// 	}
-		// }
 	}
 
 	&__img {

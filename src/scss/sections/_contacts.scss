@@ -23,8 +23,8 @@
 		display: flex;
 		flex-direction: column;
 		width: 100%;
-		padding-top: 30px;
-		border-top: 1px solid var(--cardBorder);
+		margin-top: 65px;
+		// border-top: 1px solid var(--cardBorder);
 	}
 
 	&-item {
@@ -41,15 +41,29 @@
 	}
 
 	&__form {
-		flex: 1 0 auto;
-		@media (max-width: $w_mob_tbl) {
-			flex: 1 0 100%;
+		width: percent(490, 1700);
+
+		& .form {
+			display: flex;
+			flex-direction: column;
+			gap: rem(10);
+		}
+
+		& [data-formTitle] {
+			text-align: start;
 		}
 
 		& .form__cell {
 			@media (max-width: 798px) {
 				width: 100%;
 			}
+		}
+		@media (max-width: 1200px) {
+			width: 50%;
+		}
+
+		@media (max-width: 991px) {
+			width: 100%;
 		}
 	}
 
@@ -59,9 +73,20 @@
 
 		&-description {
 			display: flex;
-			justify-content: space-between;
-			flex-wrap: wrap;
-			gap: rem(30);
+			gap: rem(45);
+			width: 100%;
+			@media (max-width: 991px) {
+				flex-direction: column;
+			}
+			@media (max-width: 698px) {
+				gap: 20px;
+			}
+		}
+
+		&-wrapper {
+			display: flex;
+			flex-direction: column;
+			flex: 0 0 50%;
 		}
 
 		&-list {
@@ -104,11 +129,14 @@
 		}
 
 		&-tx {
-			max-width: 680px;
 			font-size: var(--font18);
 
 			@media (max-width: $w_mob_tbl) {
 				font-size: var(--font14);
+				width: 47%;
+			}
+			@media (max-width: 698px) {
+				width: 100%;
 			}
 			@media (max-width: rem(360)) {
 				font-size: var(--font12);
@@ -149,6 +177,43 @@
 				font-size: var(--font18);
 				@media (max-width: rem(1440)) {
 					font-size: var(--font16);
+				}
+			}
+		}
+	}
+
+	&-info {
+		&__wrapper {
+			@media (max-width: 991px) {
+				display: flex;
+				justify-content: space-between;
+				gap: 10px;
+				width: 100%;
+				& .contacts__group {
+					margin: 0;
+					width: 48%;
+				}
+				& .contacts__info-list {
+					width: 100%;
+				}
+				& .contacts-item {
+					width: 100%;
+					min-width: 0;
+				}
+			}
+			@media (max-width: 698px) {
+				flex-direction: column;
+				gap: 20px;
+				& .contacts__group {
+					margin: 0;
+					width: 100%;
+				}
+				& .contacts__info-list {
+					width: 100%;
+				}
+				& .contacts-item {
+					width: 100%;
+					min-width: 0;
 				}
 			}
 		}

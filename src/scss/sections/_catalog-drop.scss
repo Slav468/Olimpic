@@ -85,7 +85,7 @@
 			&:hover {
 				text-decoration: underline;
 				& .drop-list__title {
-					color: var(--color-btn) !important;
+					color: var(--buttonBlock) !important;
 				}
 			}
 		}
@@ -130,7 +130,7 @@
 			}
 			&:hover {
 				text-decoration: underline;
-				color: var(--color-btn) !important;
+				color: var(--buttonBlock) !important;
 			}
 		}
 	}

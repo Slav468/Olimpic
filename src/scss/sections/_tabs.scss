@@ -11,6 +11,40 @@
 		width: 100%;
 		overflow: auto;
 	}
+
+	&_button {
+		& .tab-list {
+			gap: 0.75rem;
+			&__item {
+				background-color: transparent;
+				border: 1px solid var(--buttonBlock);
+				border-radius: var(--radius8);
+				color: var(--textLight);
+				height: fit-content;
+				width: fit-content;
+				padding: rem(12) rem(24);
+				font-size: var(--font15);
+				font-weight: 400;
+				line-height: 167%;
+				overflow: hidden;
+
+				&:hover {
+					color: var(--buttonBlock);
+					border: 1px solid var(--menuBorder);
+				}
+
+				&.active {
+					color: var(--c-white);
+					background: var(--buttonBlock);
+					border: 1px solid var(--menuBorder);
+
+					&::before {
+						content: none;
+					}
+				}
+			}
+		}
+	}
 }
 
 .tab-list {
@@ -23,6 +57,7 @@
 		align-items: center;
 		justify-content: center;
 		padding: 5px 15px;
+		margin: rem(5) 0;
 		background-color: var(--tabs-back);
 		border: 1px solid var(--menuBorder);
 		cursor: pointer;

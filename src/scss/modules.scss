@@ -50,11 +50,11 @@
 
 	&-prym {
 		color: var(--color-white);
-		background-color: var(--color-btn);
+		background-color: var(--buttonBlock);
 		border-radius: var(--radius5);
 
 		&:hover {
-			background: var(--color-hov);
+			background-color: var(--buttonBlockHover);
 		}
 	}
 
@@ -84,7 +84,6 @@
 		align-items: center;
 		justify-content: center;
 		margin-top: 60px;
-
 		text-align: center;
 
 		@media (max-width: $w_mob_tbl) {
@@ -103,11 +102,11 @@
 	}
 
 	&-wh {
-		background: var(--c-white);
-		color: var(--color-btn);
+		color: var(--buttonBlock);
+		background-color: var(--c-white);
 
 		&:hover {
-			background: var(--color-btn);
+			background-color: var(--buttonBlock);
 			color: var(--c-white);
 			box-shadow: 0px 4px 10px 0px rgba(146, 146, 146, 0.4);
 		}
@@ -353,7 +352,7 @@
 			display: inline-flex;
 			align-items: center;
 			margin-bottom: 0;
-			color: var(--color-btn);
+			color: var(--buttonBlock);
 			font-size: var(--font15);
 
 			@media (max-width: $w_mob_tbl) {
@@ -364,7 +363,7 @@
 				color: var(--textLight);
 
 				&:hover {
-					color: var(--color-btn);
+					color: var(--buttonBlock);
 				}
 			}
 
@@ -1206,6 +1205,14 @@ img {
 			font-size: var(--font14);
 		}
 	}
+
+	&_card {
+		font-size: var(--font14);
+		font-weight: 400;
+		line-height: 20px;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
 }
 
 .checkbox {
@@ -1348,12 +1355,12 @@ img {
 	&-content {
 		display: flex;
 		flex-direction: column;
+		justify-content: flex-end;
 		height: 100%;
 		transition: height 0.3s;
 
 		&__text {
 			margin: 15px 0;
-			padding: 0 rem(20);
 			& p {
 				margin: 0;
 				font-weight: 400;
@@ -1377,14 +1384,12 @@ img {
 			display: flex;
 			flex-direction: column;
 			margin-bottom: rem(30);
-			padding: 0 10px;
+			padding: 0 rem(10) 0 rem(30);
 		}
 
-		&__list-wrap {
-		}
 		&__title {
 			font-weight: 600;
-			padding: rem(15) rem(10) 0 rem(10);
+			padding: rem(15) rem(10) rem(15) rem(30);
 			display: flex;
 			justify-content: space-between;
 			align-items: center;
@@ -1392,9 +1397,6 @@ img {
 
 		&__list-title {
 			font-weight: 600;
-		}
-
-		&__list {
 		}
 
 		&__list-item {
@@ -1418,7 +1420,7 @@ img {
 			display: flex;
 			align-items: center;
 			justify-content: space-between;
-			padding: rem(30) rem(30);
+			padding: rem(26) rem(30);
 			@media (max-width: rem(991)) {
 				flex-direction: row;
 				padding: rem(15) rem(15);
@@ -1478,15 +1480,13 @@ img {
 			}
 		}
 
-		&__price-button {
-		}
-
 		&__button {
 			position: relative !important;
 			z-index: 10 !important;
 			display: flex !important;
 			align-items: center !important;
 			justify-content: center !important;
+			padding: 10px 20px;
 			@media (max-width: rem(1300)) {
 				font-size: var(--font13);
 				font-weight: 500;
@@ -1500,6 +1500,7 @@ img {
 			}
 		}
 	}
+
 	&:hover {
 		box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 
@@ -1522,11 +1523,11 @@ img {
 		}
 
 		.card__content {
-			height: 100%;
+			height: auto;
 		}
 
 		.card__bottom {
-			max-height: 100%;
+			min-height: 100%;
 			height: auto;
 		}
 	}
@@ -1628,7 +1629,7 @@ img {
 			& a {
 				& svg {
 					& path {
-						fill: var(--color-btn);
+						fill: var(--buttonBlock);
 					}
 				}
 			}
@@ -1649,4 +1650,15 @@ img {
 .filtered {
 	font-weight: 500;
 	color: var(--filtered);
+}
+
+.divider {
+	display: flex;
+	height: auto;
+	width: 1px;
+	background-color: var(--cardBorder);
+}
+
+.svg-fill {
+	fill: var(--buttonBlock);
 }

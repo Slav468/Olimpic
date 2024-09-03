@@ -1,4 +1,4 @@
-.halls {
+.projects {
 	&__row {
 		display: flex;
 		flex-wrap: wrap;
@@ -20,8 +20,8 @@
 	}
 
 	&__cell {
-		width: calc((100% - 50px) / 3);
-		aspect-ratio: 550 / 350;
+		width: calc((100% - 40px) / 3);
+		aspect-ratio: 553 / 356;
 		height: 100%;
 		margin-bottom: 5px;
 		box-sizing: border-box;

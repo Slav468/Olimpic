@@ -15,29 +15,19 @@
 	}
 
 	&__slider {
+		height: rem(265);
 		@media (max-width: rem(1440)) {
-			.swiper-slide {
-				height: rem(215);
-			}
+			height: rem(215);
 		}
 		@media (max-width: rem(1300)) {
-			.swiper-slide {
-				height: rem(235);
-			}
-		}
-
-		@media (max-width: $w_mob_tbl) {
-			.swiper-slide {
-				width: 280px;
-			}
+			height: rem(235);
 		}
 
 		&-item {
-			display: block;
-			height: 100%;
-
+			display: flex;
 			position: relative;
 			overflow: hidden;
+			height: 100%;
 			border-radius: var(--radius8);
 
 			img {
@@ -46,6 +36,17 @@
 				object-fit: cover;
 				transition: 0.3s;
 			}
+		}
+	}
+
+	&__slide {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: auto;
+
+		@media (max-width: $w_mob_tbl) {
+			width: 280px;
 		}
 	}
 

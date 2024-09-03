@@ -32,6 +32,9 @@
 		max-height: rem(535);
 		height: 100%;
 		box-sizing: border-box;
+		&:hover {
+			box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+		}
 
 		@media (max-width: $w_mob_tbl) {
 			width: 284px;

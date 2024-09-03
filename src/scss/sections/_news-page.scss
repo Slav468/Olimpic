@@ -41,6 +41,9 @@
 		border-radius: var(--radius8);
 		overflow: hidden;
 		background-color: #fff;
+		&:hover {
+			box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+		}
 		@media (max-width: rem(1200)) {
 			width: calc((100% - 16px * 2) / 3);
 		}

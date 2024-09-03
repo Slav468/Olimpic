@@ -370,6 +370,10 @@
 		border: 1px solid var(--color-bg2);
 		border-radius: var(--radius8);
 		transition: 0.3s;
+
+		&:hover {
+			box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+		}
 		@media (max-width: rem(1440)) {
 			padding: rem(10);
 			gap: rem(0);
