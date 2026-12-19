@@ -1,0 +1,122 @@
+.club-details {
+	&__inner {
+	}
+	&-content {
+		margin: 0 !important;
+	}
+	&__wrapper {
+		@media (max-width: rem(650)) {
+		}
+	}
+
+	&__content {
+		display: flex;
+		flex-direction: column;
+		gap: clamp(30px, 2%, 50px);
+	}
+
+	&__info {
+		display: flex;
+		gap: rem(35);
+		@media (max-width: rem(650)) {
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+		}
+	}
+
+	&__title {
+		margin: 0;
+		align-self: center;
+		font-weight: 600;
+		font-size: rem(24);
+	}
+
+	&__ab {
+		margin: 0 !important;
+		display: flex;
+		flex-direction: column;
+		@media (max-width: rem(991)) {
+			align-items: center;
+			justify-content: center;
+		}
+	}
+
+	&__tab {
+		text-align: center;
+		flex-wrap: nowrap !important;
+		&-title {
+			font-size: rem(16);
+			line-height: rem(24);
+			font-weight: 600;
+		}
+		@media (max-width: rem(991)) {
+			display: flex;
+			align-items: center;
+			justify-content: space-evenly;
+			gap: rem(20) rem(10);
+		}
+		& li {
+			@media (max-width: rem(991)) {
+				white-space: wrap !important;
+			}
+		}
+		& li:last-child {
+			text-wrap: nowrap;
+		}
+	}
+
+	&__all {
+		display: flex;
+		flex-direction: column;
+	}
+
+	&__list-ul {
+		line-height: rem(24);
+		font-size: rem(16);
+		p {
+			font-weight: 500;
+			font-size: rem(16) !important;
+		}
+		ul {
+			font-weight: 500;
+			li {
+				list-style-type: disc;
+			}
+		}
+	}
+
+	&__cost {
+		padding-top: rem(50);
+		display: flex;
+		flex-direction: column;
+		gap: rem(10);
+	}
+
+	&__price {
+		color: rgba(21, 54, 201, 1);
+		font-size: 35px;
+		font-weight: 700;
+		line-height: 24px;
+		text-align: left;
+		span {
+			font-size: rem(36);
+			font-weight: 800;
+		}
+	}
+
+	&__total {
+		margin: 0 !important;
+
+		font-size: rem(20);
+		font-weight: 600;
+	}
+
+	&__button {
+		padding-top: rem(35);
+	}
+
+	&__btn {
+		width: rem(180);
+	}
+}

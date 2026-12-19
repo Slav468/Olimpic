@@ -1,0 +1,96 @@
+.contacts {
+	padding-bottom: 0;
+	padding-top: 0;
+
+	&__inner {
+		padding-bottom: rem(70);
+	}
+
+	color: var(--color-text2);
+	&-wrap {
+		display: flex;
+		flex-wrap: wrap;
+		gap: rem(230);
+		@media (max-width: rem(1350)) {
+			gap: rem(50);
+		}
+	}
+
+	&__group {
+		display: flex;
+		flex-direction: column;
+	}
+
+	&__info {
+		display: flex;
+		flex-direction: column;
+
+		&-list {
+			padding: 0 15px;
+
+			box-sizing: border-box;
+
+			@media (max-width: $w_mob_tbl) {
+				width: 100%;
+
+				& + .contacts__info-list {
+					margin-top: 20px;
+					padding-top: 20px;
+					border-top: 1px solid var(--color-border2);
+				}
+			}
+		}
+
+		&-title {
+			margin-bottom: 15px;
+
+			font-size: var(--font20);
+			font-weight: 600;
+			color: var(--color-text);
+		}
+
+		&-pos {
+			padding-left: 40px;
+			width: 100%;
+			display: block;
+			font-size: var(--font13);
+			color: var(--color-text2);
+		}
+
+		&-tx {
+			max-width: 680px;
+			font-size: var(--font18);
+
+			@media (max-width: $w_mob_tbl) {
+				font-size: var(--font14);
+			}
+		}
+
+		&-item {
+			display: flex;
+			align-items: center;
+			flex-wrap: wrap;
+			font-size: var(--font18);
+
+			@media (max-width: $w_mob_tbl) {
+				font-size: var(--font14);
+			}
+
+			img {
+				margin-right: 23px;
+			}
+
+			a {
+				color: var(--color-border);
+
+				&:hover {
+					color: var(--c-ye);
+				}
+			}
+
+			& + .contacts__info-item {
+				margin-top: 20px;
+			}
+		}
+	}
+}

@@ -1,0 +1,36 @@
+.directions {
+	padding: rem(60) 0;
+	&__holder {
+		position: relative;
+		& p {
+			padding-bottom: rem(20);
+			font-weight: 500;
+			font-size: var(--font16);
+			line-height: 175%;
+			color: #333;
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-button-prev,
+			.swiper-button-next {
+				display: none !important;
+			}
+
+			.swiper-slide {
+				width: 284px;
+			}
+		}
+	}
+
+	&__slider {
+		position: relative;
+
+		overflow: hidden;
+	}
+
+	&-item {
+		&__menu {
+			padding-top: rem(35);
+		}
+	}
+}

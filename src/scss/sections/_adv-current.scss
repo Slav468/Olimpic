@@ -1,0 +1,62 @@
+.adv {
+	padding: rem(60) 0;
+	background: var(--color-bg);
+
+	&__row {
+		display: flex;
+		margin: 0;
+		@include adaptiveValue('gap', 120, 10);
+		@media (max-width: rem(1500)) {
+			gap: rem(20);
+		}
+
+		@media (max-width: rem(1190)) {
+			overflow: auto;
+			flex-wrap: inherit;
+			padding-bottom: 10px;
+
+			&::-webkit-scrollbar {
+				width: 0;
+			}
+		}
+	}
+
+	&__cell {
+		width: 25%;
+		padding: 0;
+		box-sizing: border-box;
+
+		@media (max-width: rem(1190)) {
+			width: 284px;
+			flex: 0 0 284px;
+		}
+	}
+
+	&__item {
+		text-align: center;
+		display: flex;
+		flex-direction: column;
+		gap: rem(15);
+		& p {
+			text-align: center;
+		}
+	}
+
+	&__ic {
+		width: rem(50);
+		align-self: center;
+	}
+
+	&__tx {
+		margin-top: 0;
+		height: rem(50);
+
+		font-weight: 600;
+		font-size: var(--font18);
+		color: var(--color-text);
+
+		@media (max-width: $w_mob_tbl) {
+			font-size: var(--font16);
+		}
+	}
+}

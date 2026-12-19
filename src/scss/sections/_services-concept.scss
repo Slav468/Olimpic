@@ -1,0 +1,158 @@
+.service-concept {
+	&__content {
+		position: relative;
+
+		.swiper-button-pagination {
+			display: none;
+
+			@media (max-width: $w_mob_tbl) {
+				display: block;
+			}
+		}
+	}
+
+	&__main {
+		display: flex;
+		& .container {
+			padding-left: rem(90);
+			@include adaptiveValue('padding-left', 90, 0);
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			& .container {
+				display: none;
+			}
+		}
+	}
+
+	&__slider {
+		padding-left: rem(20);
+	}
+
+	&__row {
+		display: flex;
+		gap: rem(30);
+		flex-wrap: wrap;
+
+		@media (max-width: $w_mob_tbl) {
+			overflow: auto;
+			flex-wrap: inherit;
+			padding-bottom: 10px;
+			gap: rem(20);
+
+			&::-webkit-scrollbar {
+				width: 0;
+			}
+		}
+	}
+
+	&__cell {
+		@include adaptiveValue('width', 410, 280);
+		border-radius: var(--radius8);
+		border: 1px solid $borderCard;
+		box-sizing: border-box;
+
+		@media (max-width: rem(1200)) {
+			flex: 0 0 300px;
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			flex: 0 0 280px;
+		}
+	}
+
+	&__item {
+		display: flex;
+		flex-direction: column;
+
+		position: relative;
+		overflow: hidden;
+
+		cursor: pointer;
+		box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.15);
+		img {
+			width: 100%;
+			height: 100%;
+
+			object-fit: cover;
+			transition: 0.3s;
+		}
+
+		&:hover {
+			img {
+				transform: scale(1.03);
+			}
+		}
+
+		&-wrap {
+			padding: rem(25) rem(14);
+			overflow: hidden;
+			width: 100%;
+
+			display: flex;
+			flex-direction: column;
+			gap: rem(15);
+
+			bottom: rem(-7);
+			border: 1px solid $borderCard;
+			border-radius: var(--radius8);
+			background-color: #fff;
+			& h3 {
+				margin: 0;
+
+				font-size: 16px;
+				font-weight: 600;
+				line-height: 19.5px;
+				color: rgba(51, 51, 51, 1);
+			}
+			& p:first-child {
+				font-size: 14px;
+				font-weight: 400;
+				line-height: 20px;
+				text-align: left;
+			}
+			& a {
+				max-width: rem(150);
+				align-self: center;
+			}
+
+			& p.cost {
+				color: rgba(51, 51, 51, 1);
+
+				font-size: 16px;
+				font-weight: 600;
+				line-height: 19.5px;
+
+				& del {
+					font-size: 14px;
+					font-weight: 500;
+					line-height: 22px;
+				}
+			}
+		}
+
+		& h3 {
+			margin: 0;
+
+			font-family: var(--font-family);
+			font-weight: 500;
+			font-size: var(--font12);
+			color: #929292;
+		}
+
+		& p {
+			font-weight: 500;
+			font-size: var(--font14);
+
+			color: var(----color-bred);
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			height: 230px;
+		}
+	}
+
+	&__descr {
+		@include adaptiveValue('padding', 30, 10);
+	}
+}

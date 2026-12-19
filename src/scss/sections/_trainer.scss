@@ -1,0 +1,100 @@
+.trainer {
+	padding: rem(60) 0;
+
+	&__content {
+		position: relative;
+
+		.swiper-button-pagination {
+			display: none;
+
+			@media (max-width: $w_mob_tbl) {
+				display: block;
+			}
+		}
+	}
+
+	&__inner {
+		width: 100%;
+	}
+
+	&__slider {
+		width: 100%;
+	}
+
+	&__row {
+		max-width: 100%;
+		display: flex;
+		justify-content: space-between;
+
+		@include adaptiveValue('gap', 30, 10);
+
+		@media (max-width: $w_mob_tbl) {
+			overflow-x: scroll;
+			// flex-wrap: inherit;
+			height: 300px;
+
+			&::-webkit-scrollbar {
+				width: 0;
+			}
+		}
+	}
+
+	&__img {
+		display: flex;
+
+		width: 100%;
+
+		object-fit: cover;
+		transition: 0.3s;
+	}
+	&__wrap {
+		padding: rem(14) rem(14);
+		overflow: hidden;
+		width: 100%;
+		height: rem(100);
+
+		display: flex;
+		flex-direction: column;
+		gap: rem(15);
+		position: absolute;
+		bottom: rem(-7);
+		border: 1px solid $borderCard;
+		border-radius: var(--radius8);
+		background-color: #fff;
+
+		@media (max-width: $w_mob_tbl) {
+			bottom: 0;
+		}
+	}
+
+	&__cell {
+		max-width: rem(400);
+		display: flex;
+		flex-direction: column;
+		position: relative;
+		aspect-ratio: 400 / 375;
+
+		border-radius: var(--radius8);
+		border: 1px solid $borderCard;
+		box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.15);
+
+		@media (max-width: $w_mob_tbl) {
+			width: 284px;
+			width: rem(275);
+			flex: 0 0 284px;
+		}
+		& h3 {
+			margin: 0;
+			font-family: var(--font-family);
+			font-weight: 500;
+			font-size: var(--font12);
+			color: #929292;
+		}
+
+		& p {
+			font-weight: 500;
+			font-size: var(--font14);
+			color: var(----color-bred);
+		}
+	}
+}

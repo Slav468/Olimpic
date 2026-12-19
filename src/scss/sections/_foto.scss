@@ -1,0 +1,55 @@
+.foto {
+	padding: rem(60) 0;
+
+	&__content {
+		position: relative;
+
+		.swiper-button-pagination {
+			display: none;
+
+			@media (max-width: $w_mob_tbl) {
+				display: block;
+			}
+		}
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-button-next,
+			.swiper-button-prev {
+				display: none !important;
+			}
+		}
+	}
+
+	&__slider {
+		overflow: hidden;
+
+		@media (max-width: $w_mob_tbl) {
+			.swiper-slide {
+				width: 280px;
+			}
+		}
+
+		&-item {
+			display: block;
+			height: 265px;
+
+			position: relative;
+			overflow: hidden;
+			border-radius: var(--radius8);
+
+			img {
+				width: 100%;
+				height: 100%;
+
+				object-fit: cover;
+				transition: 0.3s;
+			}
+
+			&:hover {
+				img {
+					transform: scale(1.05);
+				}
+			}
+		}
+	}
+}
